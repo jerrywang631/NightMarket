@@ -84,6 +84,14 @@ def register_voucher_routes(app, service):
     def get_voucher_session(session_id):
         return service.get_session(session_id)
 
+    @app.route("/api/v1/voucher-adventure/sessions/<session_id>/practice", methods=["PUT"])
+    @app.route("/api/v1/voucher-adventure/sessions/<session_id>/offers/<offer_instance_id>/start", methods=["POST"])
+    @endpoint
+    def update_voucher_practice(session_id, offer_instance_id=None):
+        body = json_body()
+        limiter.check("state", request_identity(body, session_id), 120)
+        return service.update_practice(session_id, body, request.headers.get("Idempotency-Key"), offer_instance_id)
+
     @app.route(
         "/api/v1/voucher-adventure/sessions/<session_id>/offers/"
         "<offer_instance_id>/reveal",

@@ -98,6 +98,7 @@ class SQLiteVoucherSessionRepository(VoucherSessionRepository):
     def initialize(self):
         connection = self.connect()
         try:
+            connection.execute("BEGIN IMMEDIATE")
             connection.execute(
                 """CREATE TABLE IF NOT EXISTS voucher_schema_migrations (
                        version TEXT PRIMARY KEY,
@@ -112,7 +113,13 @@ class SQLiteVoucherSessionRepository(VoucherSessionRepository):
                 if applied:
                     continue
                 with open(migration_path, encoding="utf-8") as migration_file:
-                    connection.executescript(migration_file.read())
+                    # executescript commits implicitly. Keep DDL and its version marker atomic.
+                    statement = ""
+                    for line in migration_file:
+                        statement += line
+                        if sqlite3.complete_statement(statement):
+                            connection.execute(statement)
+                            statement = ""
                 connection.execute(
                     "INSERT INTO voucher_schema_migrations (version, applied_at) VALUES (?, ?)",
                     (version, _utc_now()),
@@ -144,6 +151,7 @@ class PostgresVoucherSessionRepository(VoucherSessionRepository):
         connection = self.connect()
         try:
             with connection.cursor() as cursor:
+                cursor.execute("SELECT pg_advisory_xact_lock(hashtext('voucher_schema_migrations'))")
                 cursor.execute(
                     """CREATE TABLE IF NOT EXISTS voucher_schema_migrations (
                            version TEXT PRIMARY KEY,
@@ -188,6 +196,8 @@ def create_voucher_repository(database_url=None, sqlite_path=None):
                 "002_voucher_content_v1",
                 os.path.join(migrations_dir, "002_voucher_content_v1.postgres.sql"),
             ),
+            ("003_voucher_practice", os.path.join(migrations_dir, "003_voucher_practice.postgres.sql")),
+            ("004_voucher_required_questions", os.path.join(migrations_dir, "004_voucher_required_questions.sql")),
         ]
         return PostgresVoucherSessionRepository(
             database_url,
@@ -208,5 +218,7 @@ def create_voucher_repository(database_url=None, sqlite_path=None):
             "002_voucher_content_v1",
             os.path.join(migrations_dir, "002_voucher_content_v1.sqlite.sql"),
         ),
+        ("003_voucher_practice", os.path.join(migrations_dir, "003_voucher_practice.sqlite.sql")),
+        ("004_voucher_required_questions", os.path.join(migrations_dir, "004_voucher_required_questions.sql")),
     ]
     return SQLiteVoucherSessionRepository(sqlite_path, migrations)

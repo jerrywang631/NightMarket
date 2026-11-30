@@ -21,6 +21,8 @@ from .errors import VoucherAPIError
 
 DIFFICULTIES = {"easy", "medium", "hard"}
 EVENT_TYPES = {
+    "HINT_REVEALED",
+    "POJ_VIEWED",
     "ENGLISH_SUPPORT_USED",
     "AUDIO_REPLAYED",
     "SESSION_STARTED",
@@ -151,6 +153,7 @@ class VoucherAdventureService:
         return session
 
     def _active_session(self, transaction, session_id, now):
+        self.repository.lock_key(transaction, f"practice:{session_id}")
         self._expire_sessions(transaction, now)
         session = self._session(transaction, session_id)
         if session["status"] != "ACTIVE":
@@ -173,6 +176,9 @@ class VoucherAdventureService:
             raise VoucherAPIError(
                 400, "INVALID_DIFFICULTY", "difficulty must be easy, medium, or hard"
             )
+        flexible = body.get("practice_settings", False)
+        if type(flexible) is not bool:
+            raise VoucherAPIError(400, "INVALID_PRACTICE_SETTINGS", "practice_settings must be boolean")
         version_supported = content_version in SUPPORTED_CONTENT_VERSIONS
         version_enabled_for_review = (
             self.allow_unreleased and content_version in UNRELEASED_CONTENT_VERSIONS
@@ -189,6 +195,8 @@ class VoucherAdventureService:
             "difficulty": difficulty,
             "content_version": content_version,
         }
+        if flexible:
+            payload["practice_settings"] = True
         now = self._now()
         with self.repository.transaction() as transaction:
             key, digest, replay = self._idempotent_begin(
@@ -240,6 +248,9 @@ class VoucherAdventureService:
                 ),
             )
 
+            if flexible:
+                transaction.execute("UPDATE voucher_sessions SET practice_difficulty = ? WHERE session_id = ?",
+                                    (difficulty, session_id))
             offers = ordered_offer_definitions(content_version, seed)
             response_vendors = []
             selected_bundle_prices = []
@@ -295,37 +306,14 @@ class VoucherAdventureService:
                 questions = build_questions(
                     offer, variant_key, content_version=content_version
                 )
-                if difficulty != "hard":
+                if flexible or difficulty != "hard":
                     questions = [
                         question
                         for question in questions
                         if question["skill"] != "TRANSFER"
                     ]
                 for question in questions:
-                    transaction.execute(
-                        """INSERT INTO voucher_session_questions
-                           (question_instance_id, session_id, offer_instance_id,
-                            skill, prompt_en, answer_unit, order_index,
-                            correct_answer, rule_hint, formula_hint,
-                            correct_feedback, misconceptions_json, source_variant)
-                           VALUES (?, ?, ?, ?, ?, 'MONEY_CENTS', ?, ?, ?, ?, ?, ?, ?)""",
-                        (
-                            prefixed_uuid("vqi"),
-                            session_id,
-                            offer_instance_id,
-                            question["skill"],
-                            question["prompt_en"],
-                            question["order"],
-                            question["answer"],
-                            question["rule_hint"],
-                            question["formula_hint"],
-                            question["correct_feedback"],
-                            json.dumps(
-                                question["misconceptions"], separators=(",", ":")
-                            ),
-                            question.get("source_variant"),
-                        ),
-                    )
+                    self._insert_question(transaction, session_id, offer_instance_id, question)
                 response_vendors.append(
                     {
                         "vendor_id": offer["vendor_id"],
@@ -357,15 +345,152 @@ class VoucherAdventureService:
                 "difficulty": difficulty,
                 "identity_mode": "MVP/DEVELOPMENT_IDENTITY",
                 "time_limit_seconds": 90 if difficulty == "hard" else None,
+                "supports_hint_events": True,
                 "shopping_bonus": {
                     "vendor_target": vendor_target,
                     "required_for_completion": False,
                 },
                 "vendors": response_vendors,
             }
+            if flexible:
+                response["practice"] = self._practice_state(transaction, self._session(transaction, session_id))
             return self._idempotent_finish(
                 transaction, key, "CREATE_SESSION", digest, response, 201
             )
+
+    @staticmethod
+    def _insert_question(transaction, session_id, offer_instance_id, question):
+        transaction.execute(
+            """INSERT INTO voucher_session_questions
+               (question_instance_id, session_id, offer_instance_id,
+                skill, prompt_en, answer_unit, order_index,
+                correct_answer, rule_hint, formula_hint,
+                correct_feedback, misconceptions_json, source_variant)
+               VALUES (?, ?, ?, ?, ?, 'MONEY_CENTS', ?, ?, ?, ?, ?, ?, ?)""",
+            (
+                prefixed_uuid("vqi"),
+                session_id,
+                offer_instance_id,
+                question["skill"],
+                question["prompt_en"],
+                question["order"],
+                question["answer"],
+                question["rule_hint"],
+                question["formula_hint"],
+                question["correct_feedback"],
+                json.dumps(
+                    question["misconceptions"], separators=(",", ":")
+                ),
+                question.get("source_variant"),
+            ),
+        )
+
+    def _practice_state(self, transaction, session):
+        offers = transaction.all(
+            "SELECT * FROM voucher_session_offers WHERE session_id = ? ORDER BY display_order",
+            (session["session_id"],),
+        )
+        stalls = []
+        for offer in offers:
+            stall = {"offer_instance_id": offer["offer_instance_id"], "vendor_id": offer["vendor_id"],
+                     "locked_difficulty": offer["locked_difficulty"], "completed": bool(offer["resolved_at"])}
+            if offer["revealed_at"]:
+                stall["offer"] = self._offer_public(transaction, offer)
+            stalls.append(stall)
+        return {
+            "supports_unfinished": True,
+            "default_difficulty": session["practice_difficulty"],
+            "revision": session["practice_revision"],
+            "speed_bonus_eligible": session["difficulty"] == "hard" and session["timer_state"] != "FORFEITED",
+            "stalls": stalls,
+        }
+
+    def _set_stall_difficulty(self, transaction, session, offer, target):
+        oid = offer["offer_instance_id"]
+        transaction.execute("UPDATE voucher_session_offers SET locked_difficulty = ? WHERE offer_instance_id = ?",
+                            (target, oid))
+        if target == "hard":
+            # Reuse a suspended transfer and its attempts when the player returns to Hard.
+            existing = transaction.one("SELECT 1 FROM voucher_session_questions WHERE offer_instance_id = ? AND skill = 'TRANSFER'", (oid,))
+            if not existing:
+                version = session["content_version"]
+                definition = get_offer_definition(version, offer["offer_id"])
+                for question in build_questions(definition, offer["price_variant"], content_version=version):
+                    if question["skill"] == "TRANSFER":
+                        self._insert_question(transaction, session["session_id"], oid, question)
+        elif offer["revealed_at"]:
+            transaction.execute(
+                """UPDATE voucher_session_offers SET resolved_at = ? WHERE offer_instance_id = ?
+                   AND resolved_at IS NULL AND NOT EXISTS (
+                       SELECT 1 FROM voucher_required_questions WHERE offer_instance_id = ? AND completed_at IS NULL
+                   )""", (iso(self._now()), oid, oid),
+            )
+
+    def update_practice(self, session_id, body, idempotency_key, offer_instance_id=None):
+        starting = offer_instance_id is not None
+        operation = f"START:{session_id}:{offer_instance_id}" if starting else f"PRACTICE:{session_id}"
+        revision = body.get("expected_revision")
+        if type(revision) is not int or revision < 0:
+            raise VoucherAPIError(400, "INVALID_REVISION", "expected_revision must be a non-negative integer")
+        target = body.get("difficulty")
+        if not starting and target not in DIFFICULTIES:
+            raise VoucherAPIError(400, "INVALID_DIFFICULTY", "Choose easy, medium, or hard")
+        with self.repository.transaction() as transaction:
+            key, digest, replay = self._idempotent_begin(transaction, idempotency_key, operation, body)
+            if replay:
+                return replay
+            session = self._active_session(transaction, session_id, self._now())
+            if not session["practice_difficulty"]:
+                raise VoucherAPIError(409, "FIXED_DIFFICULTY", "Session uses fixed difficulty")
+            state = self._practice_state(transaction, session)
+            if starting:
+                offer = transaction.one(
+                    "SELECT * FROM voucher_session_offers WHERE session_id = ? AND offer_instance_id = ?",
+                    (session_id, offer_instance_id),
+                )
+                if not offer:
+                    raise VoucherAPIError(404, "OFFER_NOT_FOUND", "Offer does not belong to this session")
+                if offer["locked_difficulty"]:
+                    return self._idempotent_finish(transaction, key, operation, digest, state)
+            if revision != state["revision"]:
+                raise VoucherAPIError(409, "STALE_PRACTICE_REVISION", "Practice settings changed", {"practice": state})
+            if starting:
+                self._set_stall_difficulty(transaction, session, offer, state["default_difficulty"])
+            else:
+                unfinished = body.get("scope") == "unfinished"
+                affected = [stall for stall in state["stalls"] if not stall["completed"]
+                            and (unfinished or not stall["locked_difficulty"])
+                            and (stall["locked_difficulty"] or state["default_difficulty"]) != target]
+                if unfinished and body.get("expected_affected", len(affected)) != len(affected):
+                    raise VoucherAPIError(409, "STALE_PRACTICE_REVISION", "Stall progress changed", {"practice": state})
+                if not affected:
+                    if target == state["default_difficulty"]:
+                        return self._idempotent_finish(transaction, key, operation, digest, state)
+                    code = "ALL_STALLS_COMPLETED" if unfinished else "ALL_STALLS_STARTED"
+                    raise VoucherAPIError(409, code, "No eligible stall needs this change", {"practice": state})
+                if unfinished:
+                    opened = transaction.all(
+                        """SELECT * FROM voucher_session_offers WHERE session_id = ? AND resolved_at IS NULL
+                           AND locked_difficulty IS NOT NULL AND locked_difficulty <> ?""", (session_id, target),
+                    )
+                    for stall in opened:
+                        self._set_stall_difficulty(transaction, session, stall, target)
+                transaction.execute("UPDATE voucher_sessions SET practice_difficulty = ? WHERE session_id = ?",
+                                    (target, session_id))
+                if state["speed_bonus_eligible"] and target != "hard":
+                    transaction.execute(
+                        "UPDATE voucher_sessions SET timer_state = 'FORFEITED', remaining_ms = 0 WHERE session_id = ?",
+                        (session_id,),
+                    )
+            transaction.execute("UPDATE voucher_sessions SET practice_revision = practice_revision + 1 WHERE session_id = ?",
+                                (session_id,))
+            state = self._practice_state(transaction, self._session(transaction, session_id))
+            return self._idempotent_finish(transaction, key, operation, digest, state)
+
+    @staticmethod
+    def _require_started(session, offer):
+        if session["practice_difficulty"] and not offer["locked_difficulty"]:
+            raise VoucherAPIError(409, "OFFER_NOT_STARTED", "Open this stall before continuing")
 
     @staticmethod
     def _question_public(question):
@@ -375,11 +500,14 @@ class VoucherAdventureService:
             "prompt_en": question["prompt_en"],
             "answer_unit": question["answer_unit"],
             "order": question["order_index"],
+            "completed": bool(question["completed_at"]),
+            "attempt_count": question["attempt_count"],
+            "first_try_correct": bool(question["first_try_correct"]),
         }
 
     def _offer_public(self, transaction, offer, include_progress=True):
         questions = transaction.all(
-            """SELECT * FROM voucher_session_questions
+            """SELECT * FROM voucher_required_questions
                WHERE offer_instance_id = ? ORDER BY order_index""",
             (offer["offer_instance_id"],),
         )
@@ -421,7 +549,7 @@ class VoucherAdventureService:
         return data
 
     def _apply_optional_checkpoint(self, transaction, session, body, now):
-        if "remaining_ms" not in body or session["difficulty"] != "hard":
+        if "remaining_ms" not in body or session["difficulty"] != "hard" or session["timer_state"] == "FORFEITED":
             return session
         submitted = body.get("remaining_ms")
         if not isinstance(submitted, int) or submitted < 0:
@@ -486,6 +614,7 @@ class VoucherAdventureService:
                 raise VoucherAPIError(
                     404, "OFFER_NOT_FOUND", "Offer does not belong to this session"
                 )
+            self._require_started(session, offer)
             if body.get("dialogue_node_id") != offer["dialogue_offer_node_id"]:
                 raise VoucherAPIError(
                     400, "INVALID_REVEAL_NODE", "dialogue_node_id is not the offer node"
@@ -606,10 +735,11 @@ class VoucherAdventureService:
             if replay:
                 return replay
             session = self._active_session(transaction, session_id, now)
+            self.repository.lock_key(transaction, f"question:{question_id}")
             question = transaction.one(
                 """SELECT q.*, o.revealed_at, o.resolved_at, o.bundle_price_cents,
-                          o.bundle_size, o.offer_instance_id
-                   FROM voucher_session_questions q
+                          o.bundle_size, o.offer_instance_id, o.locked_difficulty
+                   FROM voucher_required_questions q
                    JOIN voucher_session_offers o
                      ON o.offer_instance_id = q.offer_instance_id
                    WHERE q.session_id = ? AND q.question_instance_id = ?""",
@@ -630,7 +760,7 @@ class VoucherAdventureService:
                     409, "QUESTION_ALREADY_COMPLETED", "Question was already completed"
                 )
             current = transaction.one(
-                """SELECT question_instance_id FROM voucher_session_questions
+                """SELECT question_instance_id FROM voucher_required_questions
                    WHERE offer_instance_id = ? AND completed_at IS NULL
                    ORDER BY order_index LIMIT 1""",
                 (question["offer_instance_id"],),
@@ -661,7 +791,8 @@ class VoucherAdventureService:
                     "answer_unit does not match the question",
                 )
             english_support = bool(body.get("english_support_used", False))
-            if session["difficulty"] == "hard" and english_support:
+            difficulty = question["locked_difficulty"] or session["difficulty"]
+            if difficulty == "hard" and english_support:
                 raise VoucherAPIError(
                     400,
                     "ENGLISH_SUPPORT_NOT_ALLOWED",
@@ -670,7 +801,7 @@ class VoucherAdventureService:
             self._apply_optional_checkpoint(transaction, session, body, now)
             correct, misconception, feedback_level, feedback_en = self._feedback(
                 question,
-                session["difficulty"],
+                difficulty,
                 body["attempt_number"],
                 body["answer"],
                 session["content_version"],
@@ -729,7 +860,7 @@ class VoucherAdventureService:
             offer_resolved = None
             if correct:
                 next_question = transaction.one(
-                    """SELECT question_instance_id FROM voucher_session_questions
+                    """SELECT question_instance_id FROM voucher_required_questions
                        WHERE offer_instance_id = ? AND completed_at IS NULL
                        ORDER BY order_index LIMIT 1""",
                     (question["offer_instance_id"],),
@@ -903,6 +1034,8 @@ class VoucherAdventureService:
     ):
         if session["difficulty"] != "hard":
             return {"state": "NOT_APPLICABLE", "remaining_ms": None, "accepted": True}
+        if session["timer_state"] == "FORFEITED":
+            return {"state": "FORFEITED", "remaining_ms": 0, "accepted": False}
         previous_client_time = session["timer_client_event_at"]
         if previous_client_time and occurred_at <= parse_time(
             previous_client_time, "timer_client_event_at"
@@ -982,6 +1115,20 @@ class VoucherAdventureService:
         session["last_checkpoint_at"] = iso(now)
         return {"state": state, "remaining_ms": remaining, "accepted": True}
 
+    @staticmethod
+    def _hint_levels(transaction, session_id):
+        rows = transaction.all(
+            """SELECT metadata_json FROM voucher_session_events
+               WHERE session_id = ? AND event_type = 'HINT_REVEALED'""",
+            (session_id,),
+        )
+        levels = {}
+        for row in rows:
+            hint = json.loads(row["metadata_json"])
+            question_id = hint["question_instance_id"]
+            levels[question_id] = max(levels.get(question_id, 0), hint["hint_level"])
+        return levels
+
     def record_event(self, session_id, body, idempotency_key):
         body = body or {}
         event_id = body.get("event_id")
@@ -1018,7 +1165,7 @@ class VoucherAdventureService:
             offer_instance_id = body.get("offer_instance_id")
             if offer_instance_id:
                 offer = transaction.one(
-                    """SELECT offer_instance_id FROM voucher_session_offers
+                    """SELECT offer_instance_id, locked_difficulty FROM voucher_session_offers
                        WHERE session_id = ? AND offer_instance_id = ?""",
                     (session_id, offer_instance_id),
                 )
@@ -1028,12 +1175,40 @@ class VoucherAdventureService:
                         "INVALID_EVENT_OFFER",
                         "Offer does not belong to the session",
                     )
+                self._require_started(session, offer)
+            if event_type in {"HINT_REVEALED", "POJ_VIEWED"} and not offer_instance_id:
+                raise VoucherAPIError(400, "OFFER_ID_REQUIRED", "offer_instance_id is required")
+            if event_type == "HINT_REVEALED":
+                question_id = metadata.get("question_instance_id")
+                level = metadata.get("hint_level")
+                limit = {"easy": 3, "medium": 2, "hard": 1}[offer["locked_difficulty"] or session["difficulty"]]
+                if not isinstance(question_id, str) or not question_id:
+                    raise VoucherAPIError(400, "QUESTION_ID_REQUIRED", "question_instance_id is required")
+                if type(level) is not int or not 1 <= level <= limit:
+                    raise VoucherAPIError(400, "INVALID_HINT_LEVEL", "Hint exceeds this difficulty's budget")
+                self.repository.lock_key(transaction, f"question:{question_id}")
+                current = transaction.one(
+                    """SELECT q.question_instance_id FROM voucher_required_questions q
+                       JOIN voucher_session_offers o ON q.offer_instance_id = o.offer_instance_id
+                       WHERE q.session_id = ? AND q.offer_instance_id = ? AND o.revealed_at IS NOT NULL
+                         AND q.completed_at IS NULL ORDER BY q.order_index LIMIT 1""",
+                    (session_id, offer_instance_id),
+                )
+                if not current or current["question_instance_id"] != question_id:
+                    raise VoucherAPIError(409, "QUESTION_NOT_AVAILABLE", "Hint is for the current question")
+                previous = self._hint_levels(transaction, session_id).get(question_id, 0)
+                if level <= previous:
+                    return self._idempotent_finish(transaction, key, operation, digest, {
+                        "event_id": event_id, "recorded": False
+                    })
+                if level != previous + 1:
+                    raise VoucherAPIError(409, "UNEXPECTED_HINT_LEVEL", "Reveal hints in order")
             if event_type == "ENGLISH_SUPPORT_USED":
                 if not offer_instance_id:
                     raise VoucherAPIError(
                         400, "OFFER_ID_REQUIRED", "offer_instance_id is required"
                     )
-                if session["difficulty"] == "hard":
+                if (offer["locked_difficulty"] or session["difficulty"]) == "hard":
                     raise VoucherAPIError(
                         400,
                         "ENGLISH_SUPPORT_NOT_ALLOWED",
@@ -1071,7 +1246,7 @@ class VoucherAdventureService:
 
     def _completion_summary(self, transaction, session):
         questions = transaction.all(
-            "SELECT * FROM voucher_session_questions WHERE session_id = ?",
+            "SELECT * FROM voucher_required_questions WHERE session_id = ?",
             (session["session_id"],),
         )
         learning = {}
@@ -1090,19 +1265,24 @@ class VoucherAdventureService:
                 1 for question in selected if question["first_try_correct"] == 1
             )
         english = transaction.one(
-            """SELECT COUNT(DISTINCT offer_instance_id) AS count
-               FROM voucher_session_events
-               WHERE session_id = ? AND event_type = 'ENGLISH_SUPPORT_USED'""",
+            """SELECT COUNT(DISTINCT CASE WHEN event_type = 'ENGLISH_SUPPORT_USED'
+                          THEN offer_instance_id END) AS count,
+                      COUNT(DISTINCT CASE WHEN event_type = 'HINT_REVEALED'
+                          THEN offer_instance_id END) AS hinted
+               FROM voucher_session_events WHERE session_id = ?""",
             (session["session_id"],),
         )
         learning["english_support_vendor_count"] = english["count"]
+        if session["practice_difficulty"]:
+            learning["transfer_required"] = sum(q["skill"] == "TRANSFER" for q in questions)
+        learning["hint_vendor_count"] = english["hinted"]
 
         basket = self._basket_data(transaction, session)
         purchased_vendor_count = len({item["vendor_id"] for item in basket["items"]})
         vendor_target = {"easy": 0, "medium": 2, "hard": 3}[session["difficulty"]]
         speed_completed = (
             session["difficulty"] == "hard"
-            and session["timer_state"] != "NOT_STARTED"
+            and session["timer_state"] not in ("NOT_STARTED", "FORFEITED")
             and session["remaining_ms"] is not None
             and session["remaining_ms"] > 0
         )
@@ -1135,6 +1315,7 @@ class VoucherAdventureService:
             )
             if replay:
                 return replay
+            self.repository.lock_key(transaction, f"practice:{session_id}")
             session = self._session(transaction, session_id)
             if session["status"] not in ("ACTIVE", "COMPLETED"):
                 raise VoucherAPIError(
@@ -1177,7 +1358,7 @@ class VoucherAdventureService:
                     ),
                 )
             remaining = transaction.all(
-                """SELECT question_instance_id FROM voucher_session_questions
+                """SELECT question_instance_id FROM voucher_required_questions
                    WHERE session_id = ? AND completed_at IS NULL
                    ORDER BY question_instance_id""",
                 (session_id,),
@@ -1224,6 +1405,7 @@ class VoucherAdventureService:
             )
             if replay:
                 return replay
+            self.repository.lock_key(transaction, f"practice:{session_id}")
             session = self._session(transaction, session_id)
             if session["status"] == "COMPLETED":
                 raise VoucherAPIError(
@@ -1244,6 +1426,7 @@ class VoucherAdventureService:
     def get_session(self, session_id):
         now = self._now()
         with self.repository.transaction() as transaction:
+            self.repository.lock_key(transaction, f"practice:{session_id}")
             self._expire_sessions(transaction, now)
             session = self._session(transaction, session_id)
             offers = transaction.all(
@@ -1303,6 +1486,8 @@ class VoucherAdventureService:
                 """SELECT
                        SUM(CASE WHEN event_type = 'AUDIO_REPLAYED' THEN 1 ELSE 0 END)
                            AS audio_replay_count,
+                       SUM(CASE WHEN event_type = 'POJ_VIEWED' THEN 1 ELSE 0 END)
+                           AS poj_view_count,
                        COUNT(DISTINCT CASE WHEN event_type = 'ENGLISH_SUPPORT_USED'
                                            THEN offer_instance_id END)
                            AS english_support_vendor_count
@@ -1316,6 +1501,7 @@ class VoucherAdventureService:
                 "difficulty": session["difficulty"],
                 "session_status": session["status"],
                 "identity_mode": session["identity_mode"],
+                "supports_hint_events": True,
                 "seed": session["seed"],
                 "expires_at": session["expires_at"],
                 "timer": {
@@ -1333,8 +1519,12 @@ class VoucherAdventureService:
                     ]
                     or 0,
                     "audio_replay_count": event_summary["audio_replay_count"] or 0,
+                    "poj_view_count": event_summary["poj_view_count"] or 0,
+                    "hint_levels": self._hint_levels(transaction, session_id),
                 },
             }
+            if session["practice_difficulty"]:
+                response["practice"] = self._practice_state(transaction, session)
             if session["status"] == "COMPLETED":
                 learning, shopping, _ = self._completion_summary(transaction, session)
                 response["result"] = {"learning": learning, "shopping": shopping}
@@ -1342,6 +1532,7 @@ class VoucherAdventureService:
 
     def render_dialogue(self, session_id, node_id, base_node):
         with self.repository.transaction() as transaction:
+            self.repository.lock_key(transaction, f"practice:{session_id}")
             session = self._session(transaction, session_id)
             if session["status"] in ("ABANDONED", "EXPIRED"):
                 raise VoucherAPIError(
@@ -1359,6 +1550,7 @@ class VoucherAdventureService:
                     "DIALOGUE_NOT_IN_SESSION",
                     "Dialogue node is not part of this session",
                 )
+            self._require_started(session, offer)
             definition = get_offer_definition(
                 session["content_version"], offer["offer_id"]
             )

@@ -518,3 +518,255 @@ def test_session_dialogue_metadata_is_dynamic(voucher_service):
         "offer_id": offer["offer_id"],
     }
     assert rendered["dialogue"]["audio"].startswith("/audio-clips/")
+
+@pytest.mark.parametrize("difficulty,limit", [("easy", 3), ("medium", 2), ("hard", 1)])
+def test_hint_levels_and_poj_are_independent_of_answers(voucher_service, difficulty, limit):
+    service = voucher_service
+    session, _ = create_session(service, difficulty)
+    sid = session["session_id"]
+    vendor = session["vendors"][0]
+    offer, _ = reveal(service, session, vendor)
+    first, second = [q["question_instance_id"] for q in offer["questions"][:2]]
+
+    def event(key, kind, question=None, level=None):
+        return service.record_event(sid, {
+            "event_id": key, "event_type": kind, "offer_instance_id": offer["offer_instance_id"],
+            "occurred_at": "2025-01-01T00:00:00Z",
+            "metadata": {"question_instance_id": question, "hint_level": level},
+        }, key)
+
+    event("poj", "POJ_VIEWED")
+    event("audio", "AUDIO_REPLAYED")
+    with pytest.raises(VoucherAPIError):
+        event("future", "HINT_REVEALED", second, 1)
+    with pytest.raises(VoucherAPIError):
+        event("skip", "HINT_REVEALED", first, 2)
+    for level in range(1, limit + 1):
+        key = f"hint-{level}"
+        assert event(key, "HINT_REVEALED", first, level) == event(key, "HINT_REVEALED", first, level)
+    assert event("duplicate", "HINT_REVEALED", first, limit)[0]["recorded"] is False
+    with pytest.raises(VoucherAPIError):
+        event("over-limit", "HINT_REVEALED", first, limit + 1)
+    answer_current_question(service, sid, offer["offer_instance_id"], "first")
+    event("next", "HINT_REVEALED", second, 1)
+    usage = service.get_session(sid)[0]["help_usage"]
+    assert usage["hint_levels"] == {first: limit, second: 1}
+    assert usage["audio_replay_count"] == usage["poj_view_count"] == 1
+    assert usage["english_support_vendor_count"] == 0
+    assert session["supports_hint_events"] is True
+    for index, stall in enumerate(session["vendors"]):
+        if index:
+            reveal(service, session, stall, key=f"open-{index}")
+        solve_offer(service, sid, stall["offer_instance_id"], f"finish-{index}")
+    result, _ = service.complete_session(sid, {"basket_revision": 0}, "done")
+    assert result["learning"]["hint_vendor_count"] == 1
+    assert result["learning"]["rule_first_try"] == 5
+
+
+@pytest.mark.parametrize("opening,levels,target", [
+    ("hard", ["hard", "hard", "medium", "easy", "easy"], 3),
+    ("easy", ["easy", "hard", "medium", "hard", "medium"], 0),
+])
+def test_mixed_practice_preserves_offers_hints_basket_and_completion(voucher_service, opening, levels, target):
+    svc = voucher_service
+    session, _ = svc.create_session(dict(player_id="mixed", content_version="v1", difficulty=opening,
+                                         practice_settings=True), "create")
+    sid = session["session_id"]
+    state = session["practice"]
+    vendors = sorted(session["vendors"], key=lambda item: item["vendor_id"])
+    before = svc.repository.fetch_all(
+        "SELECT offer_instance_id, offer_id, price_variant, base_price_cents FROM voucher_session_offers ORDER BY offer_id"
+    )
+    core_ids = svc.repository.fetch_all(
+        "SELECT question_instance_id FROM voucher_session_questions ORDER BY question_instance_id"
+    )
+    basket = None
+    for i, (vendor, level) in enumerate(zip(vendors, levels)):
+        oid = vendor["offer_instance_id"]
+        if level != state["default_difficulty"]:
+            body = {"difficulty": level, "expected_revision": state["revision"]}
+            state, _ = svc.update_practice(sid, body, f"change-{i}")
+            assert svc.update_practice(sid, body, f"change-{i}")[0] == state
+            assert state["speed_bonus_eligible"] is False
+        if i == 0:
+            with pytest.raises(VoucherAPIError, match="Open this stall"):
+                reveal(svc, session, vendor)
+        body = {"expected_revision": state["revision"]}
+        state, _ = svc.update_practice(sid, body, f"start-{i}", oid)
+        assert svc.update_practice(sid, body, f"revisit-{i}", oid)[0] == state
+        opened, _ = reveal(svc, session, vendor, f"reveal-{i}")
+        assert len(opened["questions"]) == (3 if level == "hard" else 2)
+        qid = opened["questions"][0]["question_instance_id"]
+        cap = {"hard": 1, "medium": 2, "easy": 3}[level]
+        for n in range(1, cap + 2):
+            key = f"hint-{i}-{n}"
+            event = {"event_id": key, "event_type": "HINT_REVEALED", "offer_instance_id": oid,
+                     "occurred_at": "2025-01-01T00:00:00Z", "metadata": {"question_instance_id": qid, "hint_level": n}}
+            if n <= cap:
+                svc.record_event(sid, event, key)
+            else:
+                with pytest.raises(VoucherAPIError) as too_many:
+                    svc.record_event(sid, event, key)
+                assert too_many.value.code == "INVALID_HINT_LEVEL"
+        if i == len(vendors) - 1:
+            with pytest.raises(VoucherAPIError) as unfinished:
+                svc.complete_session(sid, {"basket_revision": 1}, "incomplete")
+            assert unfinished.value.code == "LEARNING_INCOMPLETE"
+        solve_offer(svc, sid, oid, f"solve-{i}")
+        if i == 0:
+            basket, _ = svc.update_basket(sid, {"client_revision": 1, "items": [
+                {"offer_instance_id": oid, "quantity": opened["bundle_size"]}]}, "basket")
+        restored, _ = svc.get_session(sid)
+        assert restored["basket"] == basket
+        assert restored["help_usage"]["hint_levels"][qid] == cap
+        assert restored["practice"]["revision"] == state["revision"]
+        assert next(s for s in restored["practice"]["stalls"] if s["offer_instance_id"] == oid)["completed"]
+    with pytest.raises(VoucherAPIError) as full:
+        svc.update_practice(sid, {"difficulty": "hard", "expected_revision": state["revision"]}, "full")
+    assert full.value.code == "ALL_STALLS_STARTED"
+    assert svc.repository.fetch_all(
+        "SELECT offer_instance_id, offer_id, price_variant, base_price_cents FROM voucher_session_offers ORDER BY offer_id"
+    ) == before
+    assert svc.repository.fetch_all(
+        "SELECT question_instance_id FROM voucher_session_questions WHERE skill != 'TRANSFER' ORDER BY question_instance_id"
+    ) == core_ids
+    result, _ = svc.complete_session(sid, {"basket_revision": 1}, "finish")
+    assert result["learning"]["transfer_completed"] == result["learning"]["transfer_required"] == 2
+    assert result["learning"]["rule_completed"] == result["learning"]["price_completed"] == 5
+    assert result["shopping"]["vendor_target"] == target
+    assert not result["shopping"]["speed_bonus_completed"]
+
+
+def test_practice_change_races_greeting_and_never_restarts_timer(voucher_service):
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Barrier
+
+    svc = voucher_service
+    session, _ = svc.create_session(dict(player_id="race", difficulty="hard", content_version="v1",
+                                         practice_settings=True), "create")
+    sid = session["session_id"]
+    oid = session["vendors"][0]["offer_instance_id"]
+    barrier = Barrier(2)
+
+    def submit(opening):
+        barrier.wait()
+        try:
+            return svc.update_practice(sid, {"expected_revision": 0, "difficulty": "medium"},
+                                       "start" if opening else "switch", oid if opening else None)[0]
+        except VoucherAPIError as error:
+            assert error.code == "STALE_PRACTICE_REVISION"
+            assert error.details["practice"]["revision"] == 1
+            return None
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        start, switch = list(pool.map(submit, (True, False)))
+    assert (start is None) != (switch is None)
+    if start:
+        svc.update_practice(sid, {"expected_revision": 1, "difficulty": "medium"}, "switch")
+    else:
+        svc.update_practice(sid, {"expected_revision": 1, "difficulty": "medium"}, "start", oid)
+    state, _ = svc.update_practice(sid, {"expected_revision": 2, "difficulty": "hard"}, "switch-back")
+    assert not state["speed_bonus_eligible"]
+    assert next(s for s in state["stalls"] if s["offer_instance_id"] == oid)["locked_difficulty"] == (
+        "hard" if start else "medium")
+    svc.record_event(sid, {"event_id": "late", "event_type": "TIMER_CHECKPOINT",
+                          "occurred_at": "2025-01-01T00:00:00Z", "metadata": {"remaining_ms": 90000}}, "late")
+    assert svc.get_session(sid)[0]["timer"]["remaining_ms"] == 0
+
+
+def test_preexisting_session_survives_practice_migration(tmp_path):
+    from voucher_adventure.repository import SQLiteVoucherSessionRepository
+
+    path = str(tmp_path / "migrated.db")
+    migrations = create_voucher_repository(sqlite_path=str(tmp_path / "schema.db")).migrations
+    old = SQLiteVoucherSessionRepository(path, migrations[:2])
+    with old.transaction() as tx:
+        tx.execute("""INSERT INTO voucher_sessions(session_id, player_id, content_version, difficulty, seed, status,
+                      identity_mode, created_at, updated_at, expires_at, timer_state, basket_revision)
+                      VALUES ('legacy','old','v1','hard',42,'ACTIVE','MVP','2025','2025','2099','RUNNING',3)""")
+    updated = VoucherAdventureService(SQLiteVoucherSessionRepository(path, migrations))
+    restored = updated.get_session("legacy")[0]
+    assert "practice" not in restored and restored["difficulty"] == "hard"
+    assert restored["basket"]["client_revision"] == 3
+    with pytest.raises(VoucherAPIError) as fixed:
+        updated.update_practice("legacy", {"expected_revision": 0, "difficulty": "easy"}, "switch")
+    assert fixed.value.code == "FIXED_DIFFICULTY"
+
+def test_unfinished_switch_preserves_history_and_unlocks_purchase(voucher_service):
+    svc = voucher_service
+    session, _ = svc.create_session(dict(player_id="unfinished", content_version="v1", difficulty="easy",
+                                         practice_settings=True), "create")
+    sid = session["session_id"]
+    state = session["practice"]
+    vendors = session["vendors"]
+
+    def start(i):
+        nonlocal state
+        oid = vendors[i]["offer_instance_id"]
+        state, _ = svc.update_practice(sid, {"expected_revision": state["revision"]}, f"start{i}", oid)
+        return oid
+
+    def change(target, count, key):
+        nonlocal state
+        body = {"scope": "unfinished", "difficulty": target, "expected_affected": count,
+                "expected_revision": state["revision"]}
+        state, _ = svc.update_practice(sid, body, key)
+        assert svc.update_practice(sid, body, key)[0] == state
+
+    def stall(i):
+        return next(row for row in state["stalls"] if row["offer_instance_id"] == vendors[i]["offer_instance_id"])
+
+    def hint(oid, qid, level):
+        key = f"hint-{qid}-{level}"
+        return svc.record_event(sid, dict(event_id=key, event_type="HINT_REVEALED", offer_instance_id=oid,
+                                occurred_at="2026-01-01T00:00:00Z",
+                                metadata=dict(question_instance_id=qid, hint_level=level)), key)
+
+    done = start(0)
+    reveal(svc, session, vendors[0], "first")
+    solve_offer(svc, sid, done, "done")
+    active = start(1)
+    opened, _ = reveal(svc, session, vendors[1], "second")
+    answer_current_question(svc, sid, active, "core-1")
+    qid = opened["questions"][1]["question_instance_id"]
+    for n in (1, 2, 3):
+        hint(active, qid, n)
+    for i in (2, 3, 4):
+        start(i)  # All five greetings already opened.
+    change("hard", 4, "up")
+    assert stall(0)["completed"] and stall(0)["locked_difficulty"] == "easy"
+    assert stall(2)["locked_difficulty"] == "hard" and "offer" not in stall(2)
+    questions = stall(1)["offer"]["questions"]
+    assert len(questions) == 3 and questions[0]["completed"] and questions[1]["question_instance_id"] == qid
+    transfer = questions[2]["question_instance_id"]
+    assert svc.get_session(sid)[0]["help_usage"]["hint_levels"][qid] == 3
+    change("medium", 4, "down-before-transfer")
+    assert len(stall(1)["offer"]["questions"]) == 2 and not stall(1)["completed"]
+    change("hard", 4, "back-to-hard")
+    assert stall(1)["offer"]["questions"][2]["question_instance_id"] == transfer
+    answer_current_question(svc, sid, active, "core-2")
+    answer = svc.repository.fetch_one("SELECT correct_answer FROM voucher_session_questions WHERE question_instance_id=?",
+                                      (transfer,))["correct_answer"]
+    wrong = dict(session_id=sid, question_instance_id=transfer, answer=answer+1,
+                 answer_unit="MONEY_CENTS", attempt_number=1)
+    svc.submit_attempt(wrong, "wrong-transfer")
+    hint(active, transfer, 1)
+    change("easy", 4, "skip")
+    assert stall(1)["completed"] and stall(1)["offer"]["offer_resolved"]
+    assert stall(1)["locked_difficulty"] == "easy" and len(stall(1)["offer"]["questions"]) == 2
+    basket, _ = svc.update_basket(sid, {"client_revision": 1, "items": [
+        {"offer_instance_id": active, "quantity": opened["bundle_size"]}]}, "buy")
+    assert basket["spent_cents"] == stall(1)["offer"]["offer_resolved"]["bundle_price_cents"]
+    with pytest.raises(VoucherAPIError):
+        svc.submit_attempt(dict(wrong, answer=answer, attempt_number=2), "waived-transfer")
+    for i in (2, 3, 4):
+        offer, _ = reveal(svc, session, vendors[i], f"last-{i}")
+        assert len(offer["questions"]) == 2
+        for _ in range(2):
+            answer_current_question(svc, sid, vendors[i]["offer_instance_id"], f"final-{i}")
+    result, _ = svc.complete_session(sid, {"basket_revision": 1}, "finish")
+    assert result["learning"]["transfer_required"] == result["learning"]["transfer_completed"] == 0
+    assert result["learning"]["rule_completed"] == result["learning"]["price_completed"] == 5
+    restored, _ = svc.get_session(sid)
+    assert restored["help_usage"]["hint_levels"][transfer] == 1
+    assert any(a["question_instance_id"] == transfer and not a["correct"] for a in restored["attempts"])

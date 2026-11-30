@@ -87,3 +87,22 @@ def test_reveal_http_does_not_leak_answer(voucher_http):
     data = response.get_json()["data"]
     assert "bundle_price_cents" not in data
     assert all("answer" not in question for question in data["questions"])
+
+
+def test_practice_is_negotiated_and_stale_response_can_refresh_ui(voucher_http):
+    client, _ = voucher_http
+    root = "/api/v1/voucher-adventure/sessions"
+    session = client.post(root, headers={"Idempotency-Key": "create"}, json={
+        "player_id": "mixed", "difficulty": "hard", "content_version": "v1", "practice_settings": True,
+    }).get_json()["data"]
+    url = f"{root}/{session['session_id']}"
+    oid = session["vendors"][0]["offer_instance_id"]
+    state = client.post(f"{url}/offers/{oid}/start", json={"expected_revision": 0},
+                        headers={"Idempotency-Key": "open"}).get_json()["data"]
+    stale = client.put(f"{url}/practice", json={"expected_revision": 0, "difficulty": "easy"},
+                       headers={"Idempotency-Key": "change"})
+    assert stale.status_code == 409 and stale.get_json()["practice"] == state
+    saved = client.put(f"{url}/practice", json={"expected_revision": 1, "difficulty": "easy"},
+                       headers={"Idempotency-Key": "change"}).get_json()["data"]
+    assert saved == client.get(url).get_json()["data"]["practice"]
+    assert saved["revision"] == 2 and not saved["speed_bonus_eligible"]

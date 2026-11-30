@@ -233,6 +233,11 @@ POST /api/v1/voucher-adventure/sessions/{session_id}/events
 Supported types:
 
 - `ENGLISH_SUPPORT_USED`
+- `HINT_REVEALED` requires an offer instance ID and metadata containing the current
+  `question_instance_id` and one-based `hint_level`. Reveal levels in order,
+  up to three for Easy, two for Medium and one for Hard. Retry using the same
+  event ID, timestamp and idempotency key. Hints leave answer attempts and rewards intact.
+- `POJ_VIEWED` records opening a POJ transcript at a specific offer.
 - `AUDIO_REPLAYED`
 - `SESSION_STARTED`
 - `SESSION_PAUSED`
@@ -271,6 +276,11 @@ submitted `answer` and `feedback_en` are omitted. Once that question is
 completed, its attempt history includes those fields for review.
 
 Sessions expire after seven days. Completed sessions remain readable.
+
+Session creation and restore advertise `supports_hint_events`. Restore returns
+`help_usage.hint_levels` keyed by question instance ID, plus `poj_view_count`
+and `audio_replay_count`. Completion returns `learning.hint_vendor_count`.
+Older clients can continue reporting `ENGLISH_SUPPORT_USED` separately.
 
 ## Complete or abandon
 
@@ -329,3 +339,17 @@ py -3.11 generate_voucher_v1_review.py --generate-audio
 B/C audio was generated with `facebook/mms-tts-nan` using the POJ line as
 input and has now been approved. Offer-node audio and all Variant A audio are
 the released baseline recordings.
+
+
+## Changing practice difficulty in the market
+
+Clients opt in by sending `"practice_settings": true` at session creation. A supporting server includes
+`practice` on create and restore, with `default_difficulty`, `revision`, `speed_bonus_eligible`, and
+`stalls` containing `offer_instance_id` and nullable `locked_difficulty`. If absent, use the fixed-difficulty flow.
+
+Both writes require an Idempotency-Key and an integer `expected_revision`. The response data is the practice snapshot.
+
+- POST `/api/v1/voucher-adventure/sessions/{id}/offers/{offer_instance_id}/start` before the first greeting. A revisit returns the existing lock. Starting Hard adds one transfer question for the original price variant.
+- PUT `/api/v1/voucher-adventure/sessions/{id}/practice` with `difficulty`, `scope: "unfinished"`, and `expected_affected` equal to the number of unfinished stalls whose difficulty would change. A supporting snapshot advertises `supports_unfinished: true`. For older clients that omit the scope, changes still affect unopened stalls only. On a stale revision or count, HTTP 409 includes the current snapshot. GET the session to recover a lost response.
+- Each stall snapshot identifies its vendor, current difficulty, and completion. Revealed stalls also include the current offer, required questions, attempt counts, and completion flags. A solved offer includes purchase prices. Unopened stalls use the session default on first visit.
+- Switching preserves completed stalls, core answers, attempts, hint events, original prices, the basket and the opening shopping goal. Hard adds one transfer to each unfinished stall on opening or retuning it. Leaving Hard waives the unfinished transfer and resolves an offer immediately if both core questions are complete. Its historical attempts remain available, while waived transfers are excluded from completion and scoring. A Hard start permanently forfeits the speed bonus upon leaving Hard.
