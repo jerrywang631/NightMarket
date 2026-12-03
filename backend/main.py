@@ -686,6 +686,8 @@ class App:
             nodes = self.dialogue_manager.get_nodes_for_npc(npc_id)
             dialogues = {}
             for node in nodes:
+                if node[0] in dialogues:
+                    continue  # a line with several parents has one row per parent
                 d = self.dialogue_manager.get_dialogue(node[0])
                 if d:
                     audio_binary = ""

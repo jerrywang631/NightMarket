@@ -56,7 +56,10 @@ function renderDialogueTree() {
         return;
     }
     const rootNodes = dialogueNodes.filter(n => n.parent_node_id === 'n_000');
-    container.innerHTML = rootNodes.map(node => renderNode(node, 0)).join('') + 
+    // A line can be reached from several lines (one dialogue_nodes row per parent).
+    // It is drawn in full once; its other parents show a link to it.
+    const rendered = new Set();
+    container.innerHTML = rootNodes.map(node => renderNode(node, 0, rendered)).join('') +
         '<button onclick="addRootNode()" class="btn" style="margin-top: 8px;">+ Add Root Node</button>';
     
     setTimeout(() => restoreExpandedStates(), 0);
@@ -74,11 +77,45 @@ function restoreExpandedStates() {
     });
 }
 
-function renderNode(node, depth) {
+function parentCount(nodeId) {
+    return dialogueNodes.filter(n => n.node_id === nodeId).length;
+}
+
+function jumpToNode(nodeId) {
+    const card = document.getElementById('node-card-' + nodeId);
+    if (!card) return;
+    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    card.style.outline = '1px solid var(--accent)';
+    setTimeout(() => { card.style.outline = ''; }, 1500);
+}
+
+function renderNodeLink(node, depth) {
+    const preview = (node.dialogue || {}).dialogue || '(empty)';
+    const margin = Math.min(depth * 16, 48);
+    return `
+        <div style="margin-left: ${margin}px;">
+            ${depth > 0 ? '<div style="border-left: 1px solid var(--hidden); margin-left: 8px; padding-left: 8px;">' : ''}
+            <div class="node-card" onclick="jumpToNode('${node.node_id}')" title="Shown in full above; click to jump there" style="cursor: pointer; opacity: 0.7;">
+                <div class="node-header">
+                    <span style="color: var(--subtext); font-size: 10px;">↪</span>
+                    <span class="mono node-id">${node.node_id}</span>
+                    <span class="node-preview">${preview.substring(0, 50)}${preview.length > 50 ? '...' : ''}</span>
+                    <span class="subtext" style="font-size: 10px; margin-left: auto;">shared line, shown above</span>
+                </div>
+            </div>
+            ${depth > 0 ? '</div>' : ''}
+        </div>
+    `;
+}
+
+function renderNode(node, depth, rendered) {
+    if (rendered.has(node.node_id)) return renderNodeLink(node, depth);
+    rendered.add(node.node_id);
     const children = dialogueNodes.filter(n => n.parent_node_id === node.node_id);
     const dialogue = node.dialogue || {};
     const preview = dialogue.dialogue || '(empty)';
     const hasChildren = children.length > 0;
+    const parents = parentCount(node.node_id);
     const margin = Math.min(depth * 16, 48);
     const audioBinary = dialogue.audio_src?.audio_binary;
     const hasAudio = audioBinary && audioBinary.length > 0;
@@ -102,6 +139,7 @@ function renderNode(node, depth) {
                     ${hasChildren ? '<span style="color: var(--subtext); font-size: 8px;">▼</span>' : '<span style="color: var(--subtext); font-size: 8px;">○</span>'}
                     <span class="mono node-id" onclick="event.stopPropagation(); copyId('${node.node_id}', event)" title="Click to copy" style="cursor:pointer;">${node.node_id}</span>
                     <span class="node-preview">${preview.substring(0, 50)}${preview.length > 50 ? '...' : ''}</span>
+                    ${parents > 1 ? `<span class="subtext" style="font-size: 10px;" title="Reached from ${parents} lines">${parents} parents</span>` : ''}
                     <span id="save-status-${node.node_id}" class="subtext" style="font-size: 10px; margin-left: auto; min-width: 60px; text-align: right;"></span>
                     <div class="node-actions">
                         <button onclick="event.stopPropagation(); addChildNode('${node.node_id}')" class="link">+ Child</button>
@@ -154,7 +192,7 @@ function renderNode(node, depth) {
                     <div id="options-${node.node_id}"></div>
                 </div>
             </div>
-            ${hasChildren ? children.map(c => renderNode(c, depth + 1)).join('') : ''}
+            ${hasChildren ? children.map(c => renderNode(c, depth + 1, rendered)).join('') : ''}
             ${depth > 0 ? '</div>' : ''}
         </div>
     `;
@@ -283,7 +321,11 @@ async function deleteNode(nodeId) {
         alert('Cannot delete node with child nodes. Delete child nodes first.');
         return;
     }
-    if (!confirm('Delete node?')) return;
+    const parents = parentCount(nodeId);
+    const message = parents > 1
+        ? `This line is reached from ${parents} lines. Deleting it removes it from all of them. Delete node?`
+        : 'Delete node?';
+    if (!confirm(message)) return;
     try {
         await API.dialogue.deleteNode(nodeId);
     } catch (e) {
