@@ -44,9 +44,10 @@ TABLES = {
     """,
     "dialogue_nodes": """
         CREATE TABLE IF NOT EXISTS dialogue_nodes (
-            node_id TEXT PRIMARY KEY,
-            parent_node_id TEXT,
-            npc_id TEXT
+            node_id TEXT NOT NULL,
+            parent_node_id TEXT NOT NULL,
+            npc_id TEXT,
+            PRIMARY KEY (node_id, parent_node_id)
         )
     """,
     "dialogues": """
