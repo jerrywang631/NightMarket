@@ -24,8 +24,7 @@ class Challenge_Manager(Hok_DB):
 
     def get_challenge(self, challenge_id):
         """Returns full details + requirements for a specific challenge."""
-        command = "SELECT * FROM challenges WHERE challenge_id='%s'" % challenge_id
-        rows = self.db.get_data(command)
+        rows = self.db.get_data("SELECT * FROM challenges WHERE challenge_id = ?", (challenge_id,))
         if not rows:
             return None
 
@@ -41,8 +40,8 @@ class Challenge_Manager(Hok_DB):
 
     def _get_requirements(self, challenge_id):
         """Internal helper to fetch and format requirements for a challenge."""
-        command = "SELECT * FROM challenge_requirements WHERE challenge_id='%s'" % challenge_id
-        rows = self.db.get_data(command)
+        rows = self.db.get_data(
+            "SELECT * FROM challenge_requirements WHERE challenge_id = ?", (challenge_id,))
         if not rows:
             return {}
 
@@ -66,8 +65,7 @@ class Challenge_Manager(Hok_DB):
 
     def _get_challenge_type(self, challenge_id):
         """Internal helper to get challenge type."""
-        command = "SELECT type FROM challenges WHERE challenge_id='%s'" % challenge_id
-        rows = self.db.get_data(command)
+        rows = self.db.get_data("SELECT type FROM challenges WHERE challenge_id = ?", (challenge_id,))
         return rows[0][0] if rows else None
 
     # ── User Challenge Actions ────────────────────────────────────────
@@ -103,8 +101,8 @@ class Challenge_Manager(Hok_DB):
 
     def get_active_challenge(self, user_id):
         """Returns the user's currently active challenge or None."""
-        command = "SELECT * FROM user_challenges WHERE user_id='%s' AND status='active'" % user_id
-        rows = self.db.get_data(command)
+        rows = self.db.get_data(
+            "SELECT * FROM user_challenges WHERE user_id = ? AND status = 'active'", (user_id,))
         if not rows:
             return None
         row = rows[0]
@@ -124,9 +122,9 @@ class Challenge_Manager(Hok_DB):
 
         # Check for duplicate only if challenge_id is provided
         if challenge_id:
-            command = "SELECT * FROM inventory WHERE user_id='%s' AND item_id='%s' AND challenge_id='%s'" % (
-                user_id, item_id, challenge_id)
-            existing = self.db.get_data(command)
+            existing = self.db.get_data(
+                "SELECT * FROM inventory WHERE user_id = ? AND item_id = ? AND challenge_id = ?",
+                (user_id, item_id, challenge_id))
             if existing:
                 return None, "Item already in inventory for this challenge"
 
@@ -148,8 +146,7 @@ class Challenge_Manager(Hok_DB):
         """Returns all inventory items for a user along with their active challenge."""
         active = self.get_active_challenge(user_id)
 
-        command = "SELECT * FROM inventory WHERE user_id='%s'" % user_id
-        rows = self.db.get_data(command)
+        rows = self.db.get_data("SELECT * FROM inventory WHERE user_id = ?", (user_id,))
         items = [
             {
                 "item_id": row[1],
@@ -208,9 +205,9 @@ class Challenge_Manager(Hok_DB):
             required = set(requirements.get("required_items", []))
 
             # Check inventory for collected items
-            command = "SELECT item_id FROM inventory WHERE user_id='%s' AND challenge_id='%s'" % (
-                user_id, challenge_id)
-            collected = set(row[0] for row in self.db.get_data(command))
+            collected = set(row[0] for row in self.db.get_data(
+                "SELECT item_id FROM inventory WHERE user_id = ? AND challenge_id = ?",
+                (user_id, challenge_id)))
 
             missing = required - collected
             if missing:
@@ -227,9 +224,9 @@ class Challenge_Manager(Hok_DB):
     def _complete_challenge(self, user_id, challenge_id):
         """Marks a challenge as completed in user_challenges."""
         now = datetime.now(timezone.utc).isoformat()
-        command = "UPDATE user_challenges SET status='completed', completed_at='%s' " \
-                  "WHERE user_id='%s' AND challenge_id='%s'" % (now, user_id, challenge_id)
         conn = self.db.get_connection()
-        conn.execute(command)
+        conn.execute(
+            "UPDATE user_challenges SET status = 'completed', completed_at = ? "
+            "WHERE user_id = ? AND challenge_id = ?", (now, user_id, challenge_id))
         conn.commit()
         conn.close()

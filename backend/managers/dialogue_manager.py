@@ -121,15 +121,13 @@ class Dialogue_Manager(Hok_DB):
         return {"npc_id": npc_id, "root_node_ids": root_node_ids}
 
     def get_root_nodes(self, npc_id):
-        command = (
-            "SELECT node_id FROM dialogue_nodes "
-            "WHERE parent_node_id='%s' AND npc_id='%s'" % ("n_000", npc_id)
+        return self.db.get_data(
+            "SELECT node_id FROM dialogue_nodes WHERE parent_node_id = 'n_000' AND npc_id = ?",
+            (npc_id,),
         )
-        return self.db.get_data(command)
 
     def get_node_options(self, node_id):
-        command = "SELECT * FROM options WHERE node_id='%s'" % node_id
-        return self.db.get_data(command)
+        return self.db.get_data("SELECT * FROM options WHERE node_id = ?", (node_id,))
 
     def get_option_translation(self, option_id):
         """(translation_HAN, translation_POJ, audio_clip) of an option, "" when unset."""
@@ -141,22 +139,18 @@ class Dialogue_Manager(Hok_DB):
         return tuple(v or "" for v in rows[0]) if rows else ("", "", "")
 
     def get_option_events(self, option_id):
-        command = "SELECT * FROM events WHERE option_id='%s'" % option_id
-        return self.db.get_data(command)
+        return self.db.get_data("SELECT * FROM events WHERE option_id = ?", (option_id,))
 
     def get_next_nodes(self, parent_node_id):
-        command = (
-            "SELECT * FROM dialogue_nodes WHERE parent_node_id='%s'" % parent_node_id
+        return self.db.get_data(
+            "SELECT * FROM dialogue_nodes WHERE parent_node_id = ?", (parent_node_id,)
         )
-        return self.db.get_data(command)
 
     def get_dialogue(self, node_id):
-        command = "SELECT * FROM dialogues WHERE node_id='%s'" % node_id
-        return self.db.get_data(command)
+        return self.db.get_data("SELECT * FROM dialogues WHERE node_id = ?", (node_id,))
 
     def get_key_words(self, dialogue_id):
-        command = "SELECT * FROM words WHERE dialogue_id='%s'" % dialogue_id
-        return self.db.get_data(command)
+        return self.db.get_data("SELECT * FROM words WHERE dialogue_id = ?", (dialogue_id,))
 
     def get_all_npcs(self):
         command = "SELECT * FROM npcs"
@@ -178,8 +172,7 @@ class Dialogue_Manager(Hok_DB):
         return {"message": "NPC deleted"}, True
 
     def get_nodes_for_npc(self, npc_id):
-        command = "SELECT * FROM dialogue_nodes WHERE npc_id='%s'" % npc_id
-        return self.db.get_data(command)
+        return self.db.get_data("SELECT * FROM dialogue_nodes WHERE npc_id = ?", (npc_id,))
 
     def create_node(self, node_id, parent_node_id, npc_id):
         self.db.insert(
@@ -199,7 +192,7 @@ class Dialogue_Manager(Hok_DB):
 
     def delete_node(self, node_id):
         children = self.db.get_data(
-            "SELECT node_id FROM dialogue_nodes WHERE parent_node_id = '%s'" % node_id
+            "SELECT node_id FROM dialogue_nodes WHERE parent_node_id = ?", (node_id,)
         )
         if children:
             return {"error": "Cannot delete node with child nodes"}, False

@@ -27,12 +27,10 @@ class Vendor_Manager(Hok_DB):
         }
         
     def get_vendor(self, vendor_id):
-        command = "SELECT * FROM vendors WHERE vendor_id='%s'" % vendor_id
-        return self.db.get_data(command)
+        return self.db.get_data("SELECT * FROM vendors WHERE vendor_id = ?", (vendor_id,))
 
     def get_items(self, vendor_id):
-        command = "SELECT * FROM items WHERE vendor_id='%s'" % vendor_id
-        return self.db.get_data(command)
+        return self.db.get_data("SELECT * FROM items WHERE vendor_id = ?", (vendor_id,))
 
     def get_all_vendors(self):
         command = "SELECT * FROM vendors"
