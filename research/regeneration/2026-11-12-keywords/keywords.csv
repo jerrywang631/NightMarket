@@ -1,0 +1,28 @@
+﻿word_id,node_id,词,做法,现在的释义,建议的释义,句子,说明请问,你决定,Excuse me / May I ask,,Where did you buy it?,请问 挂在 'Where did you buy it?' 上，句子里没有'请问'的意思。建议从这句删掉（n_l0_pb_root 那句已经有 Excuse me 能点）
+w_l0_005,n_l0_pb_where,在哪里买,改释义,Where to buy,Where did you buy / Where to buy,Where did you buy it?,
+w_l0_006,n_l0_v1_greet,老板好,你决定,Hello boss / Hello vendor (lāu-pán hó),,Hi.,问候已改成 Hi. / 你好，老板好 对不上了。可删掉，或把这个词改成 你好
+w_l0_011,n_l0_v1_howmany,你要几个,改释义,How many do you want?,How many would you like / How many do you want?,How many would you like?,
+w_l0_012,n_l0_v1_purchase,请慢用,改释义,Please enjoy your meal / Bon appétit,Enjoy / Please enjoy your meal / Bon appétit,Here you go! Enjoy!,句子是 Here you go! Enjoy!
+w_l0_008,n_l0_v1_tryone,试吃,改释义,Try eati
+w_l0_004,n_l0_pb_where,ng / Taste test,try one / Try eating / Taste test,This is pineapple cake! Would you like to try one?,
+w_l1_001,n_l1_v1_greet,老板好,你决定,Hello vendor / Hello boss (lāu-pán hó),,"Hello, how can i help you?","这句是商家说的 'Hello, how can i help you?'，老板好 是客人对老板说的。建议删掉或改成 你好"
+w_l2_003,n_l2_v1_order,来两个吧,改释义,I'll take two,I will take two / I'll take two,"I will take two then, thank you.",
+w_l2_006,n_l2_v2_discount,打七折,改释义,30% off (70% of original price),30% discount / 30% off (70% of original price),"But if you buy a box of six, there is a 30% discount!",注意：括号里的内容会被当成读音显示在 tooltip 里，原来就是这样
+w_l2_007,n_l2_v2_discount,一盒,改释义,One box,a box / One box,"But if you buy a box of six, there is a 30% discount!",
+w_l2_010,n_l2_v3_greet,做活动,改释义,Running a promotion / Having a deal,have a deal / Running a promotion / Having a deal,Would you like to try some? We have a deal today!,
+w_l2_012,n_l2_v4_bargain,可以便宜点吗,改释义,Can it be cheaper? (khó-í pîn-gî tiám-á bô?),Can it be a little cheaper? / Can it be cheaper? (khó-í pîn-gî tiám-á bô?),Can it be a little cheaper?,
+w_l2_014,n_l2_v4_order,没关系,改句子,No worries / It's okay (bô-kuan-hē),,I will take one.,"句子英文漏了 No worries（汉字是 没关系，我要一个。）。建议把 n_l2_v4_order 英文改回 'No worries, I will take one.'，和选项一致；汉字和配音不用动"
+w_l2_013,n_l2_v4_reject,不行,改句子,Cannot / Not possible (put-hâng),,This is already the best price.,"句子英文漏了 不行（汉字是 不行，这已经是最便宜的价格了！）。建议把 n_l2_v4_reject 英文改成 'Sorry, I cannot. This is already the best price.'，释义加上 'I cannot'；汉字和配音不用动"
+w_l3_013,n_l3_v1_sauce_options,原味照烧酱,改释义,Original teriyaki sauce,original sauce / Original teriyaki sauce,"We have original sauce, wasabi, or Thai sweet chili sauce!",
+w_l3_005,n_l3_v2_prep_note,先蒸过再炸,改释义,Steam first then fry,"steam it first, then fry it / Steam first then fry","Watch closely — we steam it first, then fry it until golden!",
+w_l3_002,n_l3_v3_decline,不用了，谢谢,你决定,"No thank you (put-iong-ah, tsia-tsia)",,It sounds delicious but I am too full.,这句是 'It sounds delicious but I am too full.'，没有 No thank you。可删掉，或改挂到真正说'不用了，谢谢'的那句
+w_l3_006,n_l3_v5_allergen_ask,这个里面有...吗,改释义,Does this contain...?,Does this contain / Does this contain...?,Does this contain beef? I am allergic to beef.,去掉省略号才能匹配
+w_l3_007,n_l3_v5_allergen_ask,过敏,改释义,Allergy (kòo-bín),allergic / Allergy (kòo-bín),Does this contain beef? I am allergic to beef.,注意：这句里 allergic 在 'I am allergic to beef' 里面，长词组优先，所以 过敏 还是点不到；要单独点到就得删掉 我对牛肉过敏 这个词组
+w_l4_009,n_l4_v1_ice_ask,几分冰,改释义,How much ice?,What ice level / How much ice?,What ice level would you like.,
+w_l4_002,n_l4_v1_large,大杯,改释义,Large size,Large / Large size,Large please.,
+w_l4_003,n_l4_v1_sugar_ask,几分糖,改释义,How many percent sugar?,What sugar level / How many percent sugar?,What sugar level would you like?,
+w_l4_014,n_l4_v1_topping_ask,加什么料,改释义,What topping to add?,Which topping / What topping to add?,Which topping would you like?,
+w_l4_017,n_l4_v2_explain,豆花,你决定,Tofu Pudding (tāu-hue),,Which topping would you like?,英文已改短成 'Which topping would you like?'，没有提到豆花（汉字/POJ 还是旧的长句，本来就要重新翻译）。可删掉，或把英文改回带 tofu pudding 的说法
+w_l4_018,n_l4_v2_red_bean,多放一点,改释义,Add a little more,add more / Add a little more,Red bean please and add more syrup.,
+w_l4_019,n_l4_v2_taro,少放点,改释义,A little less please,less syrup / A little less please,Taro please and less syrup.,
+w_l4_022,n_l4_v3_explain,剉冰,你决定,Shaved Ice (Tshuah-ping),,What toppings would you like?,同 豆花：英文已改短成 'What toppings would you like?'，没提到剉冰。可删掉，或把英文改回带 shaved ice 的说法

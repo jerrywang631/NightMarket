@@ -1,0 +1,34 @@
+﻿顺序,摊位,步骤,说话人,ID,英文,汉字,POJ,音频,秒数,备注
+1,Voucher Guide,开场介绍,NPC,n_va_guide_intro,"Want to try the Voucher Adventure? Listen to five vendors, understand each offer, and work out the price. Then use your $40 voucher to shop.",欲試看覓代用券挑戰無？聽五個頭家介紹特價，了解優惠的意思，閣算出價數。了後用四十箍的代用券買物件。,"Beh chhì-khòaⁿ-māi tāi-iōng-kǹg thiáu-chiàn bô? Thiaⁿ gō͘ ê thâu-ke kài-siāu te̍k-kè, liáu-kái iu-hūi ê ì-sù, koh sǹg-chhut kè-siàu. Liáu-āu ēng sì-cha̍p kho͘ ê tāi-iōng-kǹg bé mi̍h-kiāⁿ.",n_va_guide_intro.wav,11.4,
+2,Voucher Guide,开场按钮,PLAYER（按钮）,o_va_guide_enter,Enter Voucher Adventure,進入代用券挑戰,,,,只显示英文和汉字，没有 POJ 和音频
+3,Voucher Guide,开场按钮,PLAYER（按钮）,o_va_guide_later,Maybe later,後擺才來,,,,只显示英文和汉字，没有 POJ 和音频
+4,Pepper Bun Vendor,报价（价格 A）,NPC,n_va_v1_greet,Fresh pepper buns are $8 each.,新鮮的胡椒餅，一個八箍。,"Sin-chhiⁿ ê hô͘-chio-piáⁿ, chi̍t ê peh kho͘.",n_va_v1_greet.wav,3.2,每局随机抽 A/B/C 其中一个；这一档原价 $8，优惠后 $12
+5,Pepper Bun Vendor,报价（价格 B）,NPC,n_va_v1_greet_B,Fresh pepper buns are $10 each.,新鮮的胡椒餅，一個十箍。,"Sin-chhiⁿ ê hô͘-chio-piáⁿ, chi̍t ê cha̍p kho͘.",n_va_v1_greet_B.wav,2.6,每局随机抽 A/B/C 其中一个；这一档原价 $10，优惠后 $15
+6,Pepper Bun Vendor,报价（价格 C）,NPC,n_va_v1_greet_C,Fresh pepper buns are $12 each.,新鮮的胡椒餅，一個十二箍。,"Sin-chhiⁿ ê hô͘-chio-piáⁿ, chi̍t ê cha̍p-jī kho͘.",n_va_v1_greet_C.wav,3.8,每局随机抽 A/B/C 其中一个；这一档原价 $12，优惠后 $18
+7,Pepper Bun Vendor,问优惠（按钮）,PLAYER（按钮）,o_va_v1_ask_offer,Do you have a special offer today?,今仔日有特價無？,,,,A/B/C 三档同一句；只显示英文和汉字，没有 POJ 和音频
+8,Pepper Bun Vendor,说明优惠,NPC,n_va_v1_offer,Yeah—the second one is half price.,有，第二個半價。,"Ū, tē-jī ê pòaⁿ-kè.",n_va_v1_offer.wav,1.7,优惠：Second item half price / 第二個半價；A/B/C 三档共用这句和这段音频
+9,Pepper Bun Vendor,确认（按钮）,PLAYER（按钮）,o_va_v1_confirm_offer,Thanks. I'll work out the price.,多謝，我來算看覓。,,,,A/B/C 三档同一句；只显示英文和汉字，没有 POJ 和音频；按下后进入算价题（题目只有英文）
+10,Chicken Wing Rice Roll Vendor,报价（价格 A）,NPC,n_va_v2_greet,Chicken wing rice rolls are normally $10 each.,雞翅包飯原價一個十箍。,Ke-si̍t pau-pn̄g goân-kè chi̍t ê cha̍p kho͘.,n_va_v2_greet.wav,3.5,每局随机抽 A/B/C 其中一个；这一档原价 $10，优惠后 $8
+11,Chicken Wing Rice Roll Vendor,报价（价格 B）,NPC,n_va_v2_greet_B,Chicken wing rice rolls are normally $20 each.,雞翅包飯原價一個二十箍。,Ke-si̍t pau-pn̄g goân-kè chi̍t ê jī-cha̍p kho͘.,n_va_v2_greet_B.wav,3.6,每局随机抽 A/B/C 其中一个；这一档原价 $20，优惠后 $16
+12,Chicken Wing Rice Roll Vendor,报价（价格 C）,NPC,n_va_v2_greet_C,Chicken wing rice rolls are normally $30 each.,雞翅包飯原價一個三十箍。,Ke-si̍t pau-pn̄g goân-kè chi̍t ê saⁿ-cha̍p kho͘.,n_va_v2_greet_C.wav,2.7,每局随机抽 A/B/C 其中一个；这一档原价 $30，优惠后 $24
+13,Chicken Wing Rice Roll Vendor,问优惠（按钮）,PLAYER（按钮）,o_va_v2_ask_offer,Do you have a special offer today?,今仔日有特價無？,,,,A/B/C 三档同一句；只显示英文和汉字，没有 POJ 和音频
+14,Chicken Wing Rice Roll Vendor,说明优惠,NPC,n_va_v2_offer,They're 20% off today.,今仔日減兩成。,Kin-á-ji̍t kiám nn̄g-siâⁿ.,n_va_v2_offer.wav,1.6,优惠：20% off / 減兩成；A/B/C 三档共用这句和这段音频
+15,Chicken Wing Rice Roll Vendor,确认（按钮）,PLAYER（按钮）,o_va_v2_confirm_offer,Thanks. I'll work out the price.,多謝，我來算看覓。,,,,A/B/C 三档同一句；只显示英文和汉字，没有 POJ 和音频；按下后进入算价题（题目只有英文）
+16,Hsinchu Pork Ball Vendor,报价（价格 A）,NPC,n_va_v3_greet,Hsinchu pork balls are normally $10 each.,新竹貢丸原價一個十箍。,Sin-tek kòng-oân goân-kè chi̍t ê cha̍p kho͘.,n_va_v3_greet.wav,2.6,每局随机抽 A/B/C 其中一个；这一档原价 $10，优惠后 $7
+17,Hsinchu Pork Ball Vendor,报价（价格 B）,NPC,n_va_v3_greet_B,Hsinchu pork balls are normally $20 each.,新竹貢丸原價一個二十箍。,Sin-tek kòng-oân goân-kè chi̍t ê jī-cha̍p kho͘.,n_va_v3_greet_B.wav,3.8,每局随机抽 A/B/C 其中一个；这一档原价 $20，优惠后 $14
+18,Hsinchu Pork Ball Vendor,报价（价格 C）,NPC,n_va_v3_greet_C,Hsinchu pork balls are normally $30 each.,新竹貢丸原價一個三十箍。,Sin-tek kòng-oân goân-kè chi̍t ê saⁿ-cha̍p kho͘.,n_va_v3_greet_C.wav,2.9,每局随机抽 A/B/C 其中一个；这一档原价 $30，优惠后 $21
+19,Hsinchu Pork Ball Vendor,问优惠（按钮）,PLAYER（按钮）,o_va_v3_ask_offer,Do you have a special offer today?,今仔日有特價無？,,,,A/B/C 三档同一句；只显示英文和汉字，没有 POJ 和音频
+20,Hsinchu Pork Ball Vendor,说明优惠,NPC,n_va_v3_offer,They're 30% off today.,今仔日減三成。,Kin-á-ji̍t kiám saⁿ-siâⁿ.,n_va_v3_offer.wav,1.9,优惠：30% off / 減三成；A/B/C 三档共用这句和这段音频
+21,Hsinchu Pork Ball Vendor,确认（按钮）,PLAYER（按钮）,o_va_v3_confirm_offer,Thanks. I'll work out the price.,多謝，我來算看覓。,,,,A/B/C 三档同一句；只显示英文和汉字，没有 POJ 和音频；按下后进入算价题（题目只有英文）
+22,Tube Rice Pudding Vendor,报价（价格 A）,NPC,n_va_v4_greet,Tube rice puddings are $6 each.,筒仔米糕一個六箍。,Tâng-á-bí-ko chi̍t ê la̍k kho͘.,n_va_v4_greet.wav,1.7,每局随机抽 A/B/C 其中一个；这一档原价 $6，优惠后 $6
+23,Tube Rice Pudding Vendor,报价（价格 B）,NPC,n_va_v4_greet_B,Tube rice puddings are $8 each.,筒仔米糕一個八箍。,Tâng-á-bí-ko chi̍t ê peh kho͘.,n_va_v4_greet_B.wav,2.0,每局随机抽 A/B/C 其中一个；这一档原价 $8，优惠后 $8
+24,Tube Rice Pudding Vendor,报价（价格 C）,NPC,n_va_v4_greet_C,Tube rice puddings are $10 each.,筒仔米糕一個十箍。,Tâng-á-bí-ko chi̍t ê cha̍p kho͘.,n_va_v4_greet_C.wav,2.1,每局随机抽 A/B/C 其中一个；这一档原价 $10，优惠后 $10
+25,Tube Rice Pudding Vendor,问优惠（按钮）,PLAYER（按钮）,o_va_v4_ask_offer,"If I buy two, is there a special offer?",若買兩個，有特價無？,,,,A/B/C 三档同一句；只显示英文和汉字，没有 POJ 和音频
+26,Tube Rice Pudding Vendor,说明优惠,NPC,n_va_v4_offer,"Yeah—buy one, get one free.",有，買一個送一個。,"Ū, bé chi̍t ê sàng chi̍t ê.",n_va_v4_offer.wav,2.1,"优惠：Buy one, get one free / 買一個送一個；A/B/C 三档共用这句和这段音频"
+27,Tube Rice Pudding Vendor,确认（按钮）,PLAYER（按钮）,o_va_v4_confirm_offer,Thanks. I'll work out the total price.,多謝，我來算總價。,,,,A/B/C 三档同一句；只显示英文和汉字，没有 POJ 和音频；按下后进入算价题（题目只有英文）
+28,Steamed Taro Cake Vendor,报价（价格 A）,NPC,n_va_v5_greet,Steamed taro cakes are $5 each.,芋粿巧一個五箍。,Ō͘-kóe-khiáu chi̍t ê gō͘ kho͘.,n_va_v5_greet.wav,1.6,每局随机抽 A/B/C 其中一个；这一档原价 $5，优惠后 $3
+29,Steamed Taro Cake Vendor,报价（价格 B）,NPC,n_va_v5_greet_B,Steamed taro cakes are $7 each.,芋粿巧一個七箍。,Ō͘-kóe-khiáu chi̍t ê chhit kho͘.,n_va_v5_greet_B.wav,1.6,每局随机抽 A/B/C 其中一个；这一档原价 $7，优惠后 $5
+30,Steamed Taro Cake Vendor,报价（价格 C）,NPC,n_va_v5_greet_C,Steamed taro cakes are $9 each.,芋粿巧一個九箍。,Ō͘-kóe-khiáu chi̍t ê káu kho͘.,n_va_v5_greet_C.wav,2.0,每局随机抽 A/B/C 其中一个；这一档原价 $9，优惠后 $7
+31,Steamed Taro Cake Vendor,问优惠（按钮）,PLAYER（按钮）,o_va_v5_ask_offer,Do you have a special offer today?,今仔日有特價無？,,,,A/B/C 三档同一句；只显示英文和汉字，没有 POJ 和音频
+32,Steamed Taro Cake Vendor,说明优惠,NPC,n_va_v5_offer,Today they're $2 off each.,今仔日一個減兩箍。,Kin-á-ji̍t chi̍t ê kiám nn̄g kho͘.,n_va_v5_offer.wav,1.9,优惠：$2 off / 一個減兩箍；A/B/C 三档共用这句和这段音频
+33,Steamed Taro Cake Vendor,确认（按钮）,PLAYER（按钮）,o_va_v5_confirm_offer,Thanks. I'll work out the price.,多謝，我來算看覓。,,,,A/B/C 三档同一句；只显示英文和汉字，没有 POJ 和音频；按下后进入算价题（题目只有英文）

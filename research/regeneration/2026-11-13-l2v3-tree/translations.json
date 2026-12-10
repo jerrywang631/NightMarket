@@ -1,0 +1,54 @@
+{
+  "n_l2_v3_explain": {
+    "han": "这是新竹贡丸，用猪肉捶成肉泥做的。",
+    "poj": "Che sī Sin-tek kòng-oân, iōng ti-bah tùi--leh chò--ê."
+  },
+  "n_l2_v3_name": {
+    "han": "名字来自台语的“摃”，就是捶打的意思。",
+    "poj": "Hō-miâ sī ùi Tâi-gí ê “kòng” lâi--ê, tio̍h sī kòng-thûi ê ì-sù."
+  },
+  "n_l2_v3_like": {
+    "han": "据说是福建一位孝子为盲眼的母亲做的。",
+    "poj": "Thiaⁿ-kóng sī Hok-kiàn chi̍t ūi iú-hàu kiáⁿ ūi sit-bêng ê lāu-bú chò--ê."
+  },
+  "n_l2_v3_story2": {
+    "han": "清代传到了台湾。",
+    "poj": "Chheng-tiâu thoân kàu Tâi-oân."
+  },
+  "n_l2_v3_order": {
+    "han": "因为新竹的贡丸最出名！",
+    "poj": "In-ūi Sin-tek ê kòng-oân siōng chhut-miâ!",
+    "model_poj": "In-ūi Sin-tek ê kó͘-tó͘ siōng chhut-miâ!"
+  },
+  "n_l2_v3_taste": {
+    "han": "来，尝尝看！",
+    "poj": "Lâi, chia̍h-chia̍h--leh!"
+  },
+  "o_l2_v3_003": {
+    "han": "这是什么？",
+    "poj": "Che sī siáⁿ-mih?"
+  },
+  "o_l2_v3_004": {
+    "han": "这背后有故事吗？",
+    "poj": "Che pōe-āu ū kò͘-sū--bô?"
+  },
+  "o_1783715242014": {
+    "han": "请问我可以试一点吗？",
+    "poj": "Chhiáⁿ-mn̄g góa ē-sái chhì chi̍t-tiám-á--bô?"
+  },
+  "o_l2_v3_002": {
+    "han": "太感人了。为什么叫新竹贡丸？",
+    "poj": "Thài kám-tōng--neh. Sī-án-chóaⁿ kiò Sin-tek kòng-oân?",
+    "model_poj": "Thài kám-tōng--neh. Sī-án-chóaⁿ kiò Sin-tek ko-oân?"
+  },
+  "o_1783715620822": {
+    "han": "我要一份。",
+    "poj": "Góa beh chi̍t hūn.",
+    "model_poj": "Góa beh chi̍t tiuⁿ."
+  },
+  "o_l2_v3_005": {
+    "han": "好好吃！我要一份。",
+    "poj": "Chin hó-chia̍h! Góa beh chi̍t hūn.",
+    "model_poj": "Hó-hó chia̍h! Góa beh chi̍t tè."
+  }
+}

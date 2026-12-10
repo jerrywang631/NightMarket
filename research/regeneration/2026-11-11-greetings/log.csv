@@ -1,0 +1,22 @@
+﻿node_id,english,source_text,old_poj,new_poj,status,seconds
+n_l0_v1_greet,Hi.,你好。,Hó.,Lí hó.,ok,13.2
+n_l3_v2_greet,What can i get you.,欲食啥物？,Thâu-ke hó!,beh chia̍h siáⁿ-mih?,ok,67.9
+n_l1_v2_greet,Hello!,你好！,Thâu-ke hó!,Lí hó!,ok,76.4
+n_l1_v3_greet,Hello!,你好！,Thâu-ke hó!,Lí hó!,ok,39.8
+n_l2_v1_greet,Hello!,你好！,Thâu-ke hó!,Lí hó!,ok,36.9
+n_l2_v5_greet,Hello!,你好！,Thâu-ke hó!,Lí hó!,ok,37.8
+n_l3_v1_greet,Hello.,你好。,Thâu-ke hó!,Lí hó.,ok,40.0
+n_l3_v3_greet,Hello!,你好！,Thâu-ke hó!,Lí hó!,ok,39.6
+n_l1_v1_price,$5 for one or $12 for three.,五箍一個或十二箍三個。,"Gō͘ tè chi̍t ê, cha̍p-jī tè saⁿ ê.","Gō͘ kho͘ chi̍t ê, á-sī cha̍p-jī kho͘ saⁿ ê.",ok,20.7
+n_l1_v2_price,$5 for one or $12 for three.,五箍一個或十二箍三個。,"Gō͘ tè chi̍t ê, cha̍p-jī tè saⁿ ê.","Gō͘ kho͘ chi̍t ê, á-sī cha̍p-jī kho͘ saⁿ ê.",ok,17.3
+n_l1_v3_price,$5 for one or $12 for three.,五箍一個或十二箍三個。,"Gō͘ tè chi̍t ê, cha̍p-jī tè saⁿ ê.","Gō͘ kho͘ chi̍t ê, á-sī cha̍p-jī kho͘ saⁿ ê.",ok,18.0
+n_l2_v1_price,$6 for one.,一個賣六箍。,la̍k tè chi̍t tè.,Chi̍t ê bē la̍k kho͘.,ok,11.7
+n_l2_v2_original,Original price is $7 each.,原本一個七箍。,Goân-liōng sī chhit kho͘.,Goân-pún chi̍t ê chhit kho͘.,ok,13.1
+n_l2_v4_greet,Greetings.,你好。,Thâu-ke hó!,Lí hó.,ok,7.7
+n_l2_v4_price,8 dollars for one.,一個賣八箍。,Pat-tōaⁿ chi̍t tè.,Chi̍t ê bē peh kho͘.,ok,13.5
+n_l2_v5_accept,Okay fine! 5 dollars You have a good eye.,好吧！給你五箍。你很會買東西！,Hó--lah! Hō͘ lí gō͘ tè. Lí chin gâu bé mi̍h-kiāⁿ!,Hó--lah! Hō͘ lí gō͘ kho͘. Lí chiok gâu bé mi̍h-kiāⁿ--ê!,ok,19.5
+n_l2_v5_price,$6 for one.,一個賣六箍。,la̍k tè chi̍t tè.,Chi̍t ê bē la̍k kho͘.,ok,11.2
+n_l3_v5_greet,Greetings.,你好。,Thâu-ke hó!,Lí hó.,ok,7.5
+n_l4_v1_greet,Greetings.,你好。,Thâu-ke hó!,Lí hó.,ok,7.4
+n_l4_v2_greet,Greetings.,你好。,Thâu-ke hó!,Lí hó.,ok,7.4
+n_l4_v3_greet,Hey.,嘿！,Thâu-ke hó!,Heh!,ok,6.8

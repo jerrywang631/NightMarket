@@ -1,0 +1,17 @@
+﻿node_id,source,input,poj,flags,seconds
+n_l0_pb_answer,english,This is pineapple cake.,Che sī ông-lâi-kóe.,,89.4
+n_l0_pb_answer,chinese,這是鳳梨酥。,Che sī ông-lâi-so͘.,,80.0
+n_l4_v2_greet,english,Greetings.,"chiū-kūn kóng-gī, chhiáⁿ-lâi chia chē.",,120.6
+n_l4_v2_greet,chinese,老板好！,Lāu-pô--ah!,,65.3
+n_l0_pb_point,english,Over there at that stall!,Tī hit pêⁿ-á--neh!,,70.0
+n_l0_pb_point,chinese,彼爿的擔仔位，,"hit pêng ê tàⁿ-á-ūi,",,84.7
+n_l1_v3_price,english,$5 for one or $12 for three.,"chi̍t tiuⁿ gō͘ kho͘,saⁿ tiuⁿ cha̍p-jī kho͘",no_spaces,137.8
+n_l1_v3_price,chinese,五块一个或十二块三个。,"Gō͘ kho͘ chi̍t ê, ia̍h-sī cha̍p-jī kho͘ saⁿ ê.",,157.6
+n_l3_v5_allergen_ask,english,Does this contain beef? I am allergic to beef.,"Che kám ū gû-bah, góa kiaⁿ-gû.",,103.3
+n_l3_v5_allergen_ask,chinese,这个里面有牛肉吗？我对牛肉过敏。,Chit ê lāi-té ū gû-bah--hoⁿ? Góa tùi gû-bah kòe-bín.,,156.6
+n_l4_v1_large,english,Large please.,tōa pâi--ê,,55.7
+n_l4_v1_large,chinese,大杯！,tōa-poe!,,52.0
+n_l4_v2_red_bean,english,Red bean please and add more syrup.,âng-chhài-thâu chhiáⁿ koh ke thia̍p chiú-kóa.,,132.2
+n_l4_v2_red_bean,chinese,加红豆！然后多放一点糖水！,Ke âng-tāu! Jî-chhiáⁿ ke pàng chi̍t-tiám thn̂g-chúi!,,149.2
+n_l1_v2_explain,english,This is red bean pancake!,Che sī âng-chhài-kóe--neh!,,90.7
+n_l1_v2_explain,chinese,这是红豆饼！,Che sī âng-tāu-piáⁿ!,,89.3

@@ -1,0 +1,6266 @@
+[
+ {
+  "tokens": [
+   [
+    "chhiáⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chioh",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mn̄g",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siáⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mih",
+    false
+   ],
+   [
+    "?!",
+    false
+   ]
+  ],
+  "id": "w_l0_001",
+  "lesson": 0,
+  "vendor": "Passerby",
+  "word": "麻烦问一下",
+  "en": "Excuse me / May I ask",
+  "reading": "",
+  "context": "Polite way to get someone's attention before asking a question",
+  "node": "n_l0_pb_root",
+  "line_en": "Excuse me, what is this?!",
+  "line_han": "請借問，這是啥物？！",
+  "line_poj": "chhiáⁿ chioh-mn̄g, che sī siáⁿ-mih?!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "chhiáⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chioh",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mn̄g",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siáⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mih",
+    false
+   ],
+   [
+    "?!",
+    false
+   ]
+  ],
+  "id": "w_l0_002",
+  "lesson": 0,
+  "vendor": "Passerby",
+  "word": "这个是什么",
+  "en": "What is this",
+  "reading": "",
+  "context": "Used to ask about an unfamiliar object or food",
+  "node": "n_l0_pb_root",
+  "line_en": "Excuse me, what is this?!",
+  "line_han": "請借問，這是啥物？！",
+  "line_poj": "chhiáⁿ chioh-mn̄g, che sī siáⁿ-mih?!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ông",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "lâi",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "so͘",
+    true
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l0_003",
+  "lesson": 0,
+  "vendor": "Passerby",
+  "word": "凤梨酥",
+  "en": "Pineapple Cake",
+  "reading": "ông-lâi-soo",
+  "context": "A classic Taiwanese pastry, often given as a gift",
+  "node": "n_l0_pb_answer",
+  "line_en": "This is pineapple cake.",
+  "line_han": "這是鳳梨酥。",
+  "line_poj": "Che sī ông-lâi-so͘.",
+  "verdict": "spelling"
+ },
+ {
+  "tokens": [
+   [
+    "Tó",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "ūi",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bé",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l0_005",
+  "lesson": 0,
+  "vendor": "Passerby",
+  "word": "在哪里买",
+  "en": "Where did you buy",
+  "reading": "",
+  "context": "Used to ask about the location of a purchase",
+  "node": "n_l0_pb_where",
+  "line_en": "Where did you buy it?",
+  "line_han": "佗位買著的？",
+  "line_poj": "Tó-ūi bé--ê?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Lí",
+    true
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "hó",
+    true
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l0_006",
+  "lesson": 0,
+  "vendor": "Pineapple Cake Vendor",
+  "word": "你好",
+  "en": "Hi",
+  "reading": "lí hó",
+  "context": "The everyday greeting, used with anyone, vendors included",
+  "node": "n_l0_v1_greet",
+  "line_en": "Hi.",
+  "line_han": "你好。",
+  "line_poj": "Lí hó.",
+  "verdict": "match"
+ },
+ {
+  "tokens": [
+   [
+    "Pháiⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sè",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siáⁿ",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l0_007",
+  "lesson": 0,
+  "vendor": "Pineapple Cake Vendor",
+  "word": "请问这是什么",
+  "en": "Excuse me, what is this?",
+  "reading": "",
+  "context": "Standard phrase for asking about an unfamiliar dish or item",
+  "node": "n_l0_v1_whatis",
+  "line_en": "Excuse me, what is this?",
+  "line_han": "歹勢，這是啥？",
+  "line_poj": "Pháiⁿ-sè, che sī siáⁿ?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ông",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "lâi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "so͘h",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kám",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "beh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chia̍h",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "khòaⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "māi",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l0_008",
+  "lesson": 0,
+  "vendor": "Pineapple Cake Vendor",
+  "word": "试吃",
+  "en": "try one",
+  "reading": "",
+  "context": "Vendors often offer free samples at night market stalls",
+  "node": "n_l0_v1_tryone",
+  "line_en": "This is pineapple cake! Would you like to try one?",
+  "line_han": "这是凤梨酥！你要不要试吃看看？",
+  "line_poj": "Che sī ông-lâi-so͘h! Lí kám beh chia̍h-khòaⁿ-māi?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "liáu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kái",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "liáu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kái",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "liáu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kái",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "liáu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kái",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l0_009",
+  "lesson": 0,
+  "vendor": "Pineapple Cake Vendor",
+  "word": "好啊",
+  "en": "Yes / Sure / Okay",
+  "reading": "",
+  "context": "Casual affirmative response",
+  "node": "n_l0_v1_yes",
+  "line_en": "Yes please!",
+  "line_han": "是是是，我了解，我了解，我了解，我了解。",
+  "line_poj": "Sī sī sī, góa liáu-kái, góa liáu-kái, góa liáu-kái, góa liáu-kái.",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "it",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "tēng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ài",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chhì",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "khòaⁿ",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "māi",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Tâi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "oân",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kiau",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "ngō͘",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l0_010",
+  "lesson": 0,
+  "vendor": "Pineapple Cake Vendor",
+  "word": "台湾的骄傲",
+  "en": "Taiwan's pride",
+  "reading": "",
+  "context": "Expression used to describe something quintessentially Taiwanese",
+  "node": "n_l0_v1_no",
+  "line_en": "You must try it! It is Taiwan's pride!",
+  "line_han": "你一定要试试看！台湾的骄傲！",
+  "line_poj": "lí it-tēng ài chhì khòaⁿ--māi! Tâi-oân ê kiau-ngō͘!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "beh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kúi",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l0_011",
+  "lesson": 0,
+  "vendor": "Pineapple Cake Vendor",
+  "word": "你要几个",
+  "en": "How many would you like",
+  "reading": "",
+  "context": "Used by vendors when asking for quantity",
+  "node": "n_l0_v1_howmany",
+  "line_en": "How many would you like?",
+  "line_han": "你要几个？",
+  "line_poj": "Lí beh kúi ê?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Lâi",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "chhiáⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bān",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "ēng",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l0_012",
+  "lesson": 0,
+  "vendor": "Pineapple Cake Vendor",
+  "word": "请慢用",
+  "en": "Enjoy",
+  "reading": "",
+  "context": "Polite phrase used when serving food",
+  "node": "n_l0_v1_purchase",
+  "line_en": "Here you go! Enjoy!",
+  "line_han": "来，请慢用！",
+  "line_poj": "Lâi, chhiáⁿ bān-ēng!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Lí",
+    true
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "hó",
+    true
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kám",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ē",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "tàng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kā",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "lí",
+    true
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tàu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "saⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kāng",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l1_001",
+  "lesson": 1,
+  "vendor": "Fried Sweet Rice Cake Vendor",
+  "word": "你好",
+  "en": "Hello",
+  "reading": "lí hó",
+  "context": "The everyday greeting; vendors use it to greet customers too",
+  "node": "n_l1_v1_greet",
+  "line_en": "Hello, how can i help you?",
+  "line_han": "你好，我能不能幫你什麼？",
+  "line_poj": "Lí hó, góa kám ē-tàng kā lí tàu-saⁿ-kāng?",
+  "verdict": "match"
+ },
+ {
+  "tokens": [
+   [
+    "Chhiáⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mn̄g",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siáⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mih",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l1_002",
+  "lesson": 1,
+  "vendor": "Fried Sweet Rice Cake Vendor",
+  "word": "请问这是什么",
+  "en": "Excuse me, what is this?",
+  "reading": "",
+  "context": "Key phrase for asking about an unfamiliar dish",
+  "node": "n_l1_v1_whatis",
+  "line_en": "Excuse me, what is this?",
+  "line_han": "请问这是什么？",
+  "line_poj": "Chhiáⁿ-mn̄g che sī siáⁿ-mih?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chhài",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "pó͘",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kóe",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l1_003",
+  "lesson": 1,
+  "vendor": "Fried Sweet Rice Cake Vendor",
+  "word": "白糖粿",
+  "en": "Fried Sweet Rice Cake",
+  "reading": "Beh Teung Guai",
+  "context": "A chewy Taiwanese street snack made from glutinous rice flour",
+  "node": "n_l1_v1_explain",
+  "line_en": "This is fried sweet rice cake!",
+  "line_han": "這是菜脯粿！",
+  "line_poj": "Che sī chhài-pó͘-kóe!",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "Ná",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bē",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l1_004",
+  "lesson": 1,
+  "vendor": "Fried Sweet Rice Cake Vendor",
+  "word": "怎么卖",
+  "en": "How do you sell this? / How much is it sold for?",
+  "reading": "",
+  "context": "Used to ask about pricing and quantity at a vendor stall",
+  "node": "n_l1_v1_howsold",
+  "line_en": "How do you sell this?",
+  "line_han": "怎么卖？",
+  "line_poj": "Ná bē?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Gō͘",
+    true
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kho͘",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chi̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "á",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "cha̍p",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "jī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kho͘",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "saⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l1_005",
+  "lesson": 1,
+  "vendor": "Fried Sweet Rice Cake Vendor",
+  "word": "五块",
+  "en": "$5 / Five dollars",
+  "reading": "gō͘ kho",
+  "context": "Common price unit at night market stalls",
+  "node": "n_l1_v1_price",
+  "line_en": "$5 for one or $12 for three.",
+  "line_han": "五箍一个或十二箍三个。",
+  "line_poj": "Gō͘ kho͘ chi̍t ê, á-sī cha̍p-jī kho͘ saⁿ ê.",
+  "verdict": "spelling"
+ },
+ {
+  "tokens": [
+   [
+    "Gō͘",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kho͘",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chi̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "á",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "cha̍p",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "jī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kho͘",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "saⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l1_006",
+  "lesson": 1,
+  "vendor": "Fried Sweet Rice Cake Vendor",
+  "word": "十二块",
+  "en": "$12 / Twelve dollars",
+  "reading": "",
+  "context": "Combo price — usually cheaper per unit than buying individually",
+  "node": "n_l1_v1_price",
+  "line_en": "$5 for one or $12 for three.",
+  "line_han": "五箍一个或十二箍三个。",
+  "line_poj": "Gō͘ kho͘ chi̍t ê, á-sī cha̍p-jī kho͘ saⁿ ê.",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "âng",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "tāu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "piáⁿ",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l1_007",
+  "lesson": 1,
+  "vendor": "Red Bean Pancake Vendor",
+  "word": "红豆饼",
+  "en": "Red Bean Pancake",
+  "reading": "kóng-á-kér",
+  "context": "A popular Taiwanese pancake filled with sweet red bean paste",
+  "node": "n_l1_v2_explain",
+  "line_en": "This is red bean pancake!",
+  "line_han": "这是红豆饼！",
+  "line_poj": "Che sī âng-tāu-piáⁿ!",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "Ná",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bē",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l1_008",
+  "lesson": 1,
+  "vendor": "Red Bean Pancake Vendor",
+  "word": "怎么卖",
+  "en": "How do you sell this?",
+  "reading": "",
+  "context": "Used to ask about pricing at a vendor stall",
+  "node": "n_l1_v2_howsold",
+  "line_en": "How do you sell this?",
+  "line_han": "怎么卖？",
+  "line_poj": "Ná bē?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "han",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chî",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kiû",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l1_009",
+  "lesson": 1,
+  "vendor": "Sweet Potato Ball Vendor",
+  "word": "地瓜球",
+  "en": "Sweet Potato Balls",
+  "reading": "",
+  "context": "Crispy golden balls made from sweet potato and tapioca starch",
+  "node": "n_l1_v3_explain",
+  "line_en": "This is sweet potato balls!",
+  "line_han": "这是地瓜球！",
+  "line_poj": "Che sī han-chî-kiû!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Ná",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bē",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l1_010",
+  "lesson": 1,
+  "vendor": "Sweet Potato Ball Vendor",
+  "word": "怎么卖",
+  "en": "How do you sell this?",
+  "reading": "",
+  "context": "Used to ask about pricing at a vendor stall",
+  "node": "n_l1_v3_howsold",
+  "line_en": "How do you sell this?",
+  "line_han": "怎么卖？",
+  "line_poj": "Ná bē?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Chit",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kúi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chîⁿ",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l2_001",
+  "lesson": 2,
+  "vendor": "Pepper Bun Vendor",
+  "word": "这个多少钱",
+  "en": "How much is this?",
+  "reading": "",
+  "context": "Standard phrase for asking the price of anything at a stall",
+  "node": "n_l2_v1_howmuch",
+  "line_en": "How much is this?",
+  "line_han": "这个多少钱？",
+  "line_poj": "Chit ê kúi-chîⁿ?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Chi̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bē",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "la̍k",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kho͘",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l2_002",
+  "lesson": 2,
+  "vendor": "Pepper Bun Vendor",
+  "word": "六块一个",
+  "en": "$6 for one",
+  "reading": "",
+  "context": "Price format: amount + 块 (dollar unit) + quantity word",
+  "node": "n_l2_v1_price",
+  "line_en": "$6 for one.",
+  "line_han": "一个卖六箍。",
+  "line_poj": "Chi̍t ê bē la̍k kho͘.",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Lâi",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "nn̄g",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "lah",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "to",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "siā",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l2_003",
+  "lesson": 2,
+  "vendor": "Pepper Bun Vendor",
+  "word": "来两个吧",
+  "en": "I will take two",
+  "reading": "",
+  "context": "来 here means 'give me' — casual ordering phrase",
+  "node": "n_l2_v1_order",
+  "line_en": "I will take two then, thank you.",
+  "line_han": "来两个吧，谢谢。",
+  "line_poj": "Lâi nn̄g ê--lah, to-siā.",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Lâi",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "nn̄g",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "lah",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "to",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "siā",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l2_004",
+  "lesson": 2,
+  "vendor": "Pepper Bun Vendor",
+  "word": "谢谢",
+  "en": "Thank you",
+  "reading": "tsiā-tsiā",
+  "context": "Universal polite expression of gratitude",
+  "node": "n_l2_v1_order",
+  "line_en": "I will take two then, thank you.",
+  "line_han": "来两个吧，谢谢。",
+  "line_poj": "Lâi nn̄g ê--lah, to-siā.",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "Goân",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "pún",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chi̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chhit",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kho͘",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l2_005",
+  "lesson": 2,
+  "vendor": "Chicken Wing Rice Roll Vendor",
+  "word": "原价",
+  "en": "Original price",
+  "reading": "",
+  "context": "Used by vendors to indicate the price before any discount",
+  "node": "n_l2_v2_original",
+  "line_en": "Original price is $7 each.",
+  "line_han": "原本一个七箍。",
+  "line_poj": "Goân-pún chi̍t ê chhit kho͘.",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "M̄",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "koh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "nā",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bé",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chi̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "a̍p",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "la̍k",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "saⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siâⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "khàu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "pôaⁿ",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l2_006",
+  "lesson": 2,
+  "vendor": "Chicken Wing Rice Roll Vendor",
+  "word": "打七折",
+  "en": "30% discount",
+  "reading": "70% of original price",
+  "context": "Discount system in Taiwan is flipped: 打7折 = pay 70% = 30% off",
+  "node": "n_l2_v2_discount",
+  "line_en": "But if you buy a box of six, there is a 30% discount!",
+  "line_han": "但你若買一盒六，有三成折扣！",
+  "line_poj": "M̄-koh lí nā bé chi̍t a̍p la̍k, ū saⁿ siâⁿ khàu-pôaⁿ!",
+  "verdict": "note"
+ },
+ {
+  "tokens": [
+   [
+    "M̄",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "koh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "nā",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bé",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chi̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "a̍p",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "la̍k",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "saⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siâⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "khàu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "pôaⁿ",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l2_007",
+  "lesson": 2,
+  "vendor": "Chicken Wing Rice Roll Vendor",
+  "word": "一盒",
+  "en": "a box",
+  "reading": "",
+  "context": "量词 (measure word) for box-shaped items",
+  "node": "n_l2_v2_discount",
+  "line_en": "But if you buy a box of six, there is a 30% discount!",
+  "line_han": "但你若買一盒六，有三成折扣！",
+  "line_poj": "M̄-koh lí nā bé chi̍t a̍p la̍k, ū saⁿ siâⁿ khàu-pôaⁿ!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Kiong",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "hí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "lín",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "seng",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "heng",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "ōng",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l2_008",
+  "lesson": 2,
+  "vendor": "Chicken Wing Rice Roll Vendor",
+  "word": "生意兴隆",
+  "en": "May your business prosper",
+  "reading": "sing-i hing-liông",
+  "context": "A blessing said to vendors — a sign of goodwill and good culture",
+  "node": "n_l2_v2_bless",
+  "line_en": "May your business prosper!",
+  "line_han": "恭喜恁生理興旺！",
+  "line_poj": "Kiong-hí lín seng-lí heng-ōng!",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "Kin",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "á",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "ji̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bé",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chi̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tō͘",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sàng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chi̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tō͘",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l2_009",
+  "lesson": 2,
+  "vendor": "Hsinchu Pork Ball Vendor",
+  "word": "买一送一",
+  "en": "Buy one get one free",
+  "reading": "BOGO",
+  "context": "Common promotional deal at night market stalls",
+  "node": "n_l2_v3_bogo",
+  "line_en": "We have a buy one get one free deal today!",
+  "line_han": "今天买一送一！",
+  "line_poj": "Kin-á-ji̍t bé chi̍t tō͘ sàng chi̍t tō͘!",
+  "verdict": "note"
+ },
+ {
+  "tokens": [
+   [
+    "Beh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chia̍h",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bô",
+    false
+   ],
+   [
+    "? ",
+    false
+   ],
+   [
+    "Kin",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "á",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "ji̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "oa̍h",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "tāng",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l2_010",
+  "lesson": 2,
+  "vendor": "Hsinchu Pork Ball Vendor",
+  "word": "做活动",
+  "en": "have a deal",
+  "reading": "",
+  "context": "Used by vendors to announce a special offer",
+  "node": "n_l2_v3_greet",
+  "line_en": "Would you like to try some? We have a deal today!",
+  "line_han": "要试吃吗？今天有做活动！",
+  "line_poj": "Beh chia̍h-bô? Kin-á-ji̍t ū oa̍h-tāng!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "Sin",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "tek",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kòng",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "oân",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "iōng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ti",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tùi",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "leh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chò",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l2_011",
+  "lesson": 2,
+  "vendor": "Hsinchu Pork Ball Vendor",
+  "word": "新竹贡丸",
+  "en": "Hsinchu pork ball / Hsinchu pork balls",
+  "reading": "",
+  "context": "Meat ball made from beating pork into a paste and shaping into balls. A dish said to have been created during the Ming dynasty by a devoted son for his blind mother, to help her eat pork more easily. It originated from Fujian (which is part of Minnan) and was brought to Taiwan during the Qing dynasty. Hsinchu is the most famous producer of pork balls in Taiwan. ",
+  "node": "n_l2_v3_explain",
+  "line_en": "This is Hsinchu pork ball, made from pork beaten into a paste.",
+  "line_han": "这是新竹贡丸，用猪肉捶成肉泥做的。",
+  "line_poj": "Che sī Sin-tek kòng-oân, iōng ti-bah tùi--leh chò--ê.",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "ē",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sái",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "khah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sio̍k",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "chi̍t",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "tiám",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "á",
+    true
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "bô",
+    true
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l2_012",
+  "lesson": 2,
+  "vendor": "Tube Rice Pudding Vendor",
+  "word": "可以便宜点吗",
+  "en": "Can it be a little cheaper?",
+  "reading": "khó-í pîn-gî tiám-á bô?",
+  "context": "Polite way to ask for a discount — works at some stalls not all",
+  "node": "n_l2_v4_bargain",
+  "line_en": "Can it be a little cheaper?",
+  "line_han": "可以便宜点吗？",
+  "line_poj": "ē-sái khah sio̍k--chi̍t-tiám-á--bô?",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "Bē",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sái",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "lah",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "í",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "keng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siōng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sio̍k",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kè",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "siàu",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "ah",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l2_013",
+  "lesson": 2,
+  "vendor": "Tube Rice Pudding Vendor",
+  "word": "不行",
+  "en": "I cannot",
+  "reading": "put-hâng",
+  "context": "Direct refusal — vendor is firm on the price",
+  "node": "n_l2_v4_reject",
+  "line_en": "Sorry, I cannot. This is already the best price.",
+  "line_han": "不行，这已经是最便宜的价格了！",
+  "line_poj": "Bē-sái--lah, che í-keng sī siōng sio̍k ê kè-siàu--ah!",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "Bô",
+    true
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "iàu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kín",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "beh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chi̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l2_014",
+  "lesson": 2,
+  "vendor": "Tube Rice Pudding Vendor",
+  "word": "没关系",
+  "en": "No worries",
+  "reading": "bô-kuan-hē",
+  "context": "Used to accept a situation gracefully with no hard feelings",
+  "node": "n_l2_v4_order",
+  "line_en": "No worries, I will take one.",
+  "line_han": "没关系，我要一个。",
+  "line_poj": "Bô iàu-kín, góa beh chi̍t ê.",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "Hó",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "lah",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Hō͘",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "gō͘",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kho͘",
+    false
+   ],
+   [
+    ". ",
+    false
+   ],
+   [
+    "Lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chiok",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "gâu",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bé",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "mi̍h",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kiāⁿ",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l2_015",
+  "lesson": 2,
+  "vendor": "Steamed Taro Cake Vendor",
+  "word": "好吧",
+  "en": "Okay fine / Alright then",
+  "reading": "",
+  "context": "Vendor agrees reluctantly — indicates bargaining was successful",
+  "node": "n_l2_v5_accept",
+  "line_en": "Okay fine! 5 dollars You have a good eye.",
+  "line_han": "好吧！给你五箍。你很会买东西！",
+  "line_poj": "Hó--lah! Hō͘ lí gō͘ kho͘. Lí chiok gâu bé mi̍h-kiāⁿ--ê!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "To",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "siā",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "o͘h",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l2_016",
+  "lesson": 2,
+  "vendor": "Steamed Taro Cake Vendor",
+  "word": "谢谢你",
+  "en": "Thank you",
+  "reading": "to someone specific",
+  "context": "Adding 你 makes it more personal and warm",
+  "node": "n_l2_v5_order",
+  "line_en": "Thank you so much.",
+  "line_han": "谢谢你！",
+  "line_poj": "To-siā--o͘h!",
+  "verdict": "note"
+ },
+ {
+  "tokens": [
+   [
+    "Lāi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "té",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siáⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mih",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l3_001",
+  "lesson": 3,
+  "vendor": "Danzai Noodles Vendor",
+  "word": "里面有什么",
+  "en": "What is inside?",
+  "reading": "",
+  "context": "Used to ask about the ingredients of an unfamiliar dish",
+  "node": "n_l3_v3_inside",
+  "line_en": "What is inside?",
+  "line_han": "里面有什么？",
+  "line_poj": "Lāi-té ū siáⁿ-mih?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Thiaⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kóng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chin",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "hó",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chia̍h",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "m̄",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "koh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "í",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "keng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "pá",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "liu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "liu",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "ah",
+    true
+   ],
+   [
+    ". ",
+    false
+   ],
+   [
+    "Bián",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "lah",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l3_002",
+  "lesson": 3,
+  "vendor": "Danzai Noodles Vendor",
+  "word": "不用了，谢谢",
+  "en": "No thank you",
+  "reading": "put-iong-ah, tsia-tsia",
+  "context": "Polite way to decline something offered to you",
+  "node": "n_l3_v3_decline",
+  "line_en": "It sounds delicious but I am too full. No thank you.",
+  "line_han": "听起来很好吃，但是我吃太饱了。不用了，谢谢！",
+  "line_poj": "Thiaⁿ kóng chin hó-chia̍h, m̄-koh góa í-keng pá liu-liu--ah. Bián--lah!",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "Che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bah",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "iuⁿ",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Tâi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "oân",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "thoân",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "thóng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "liāu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "lí",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l3_003",
+  "lesson": 3,
+  "vendor": "Bahwan Vendor",
+  "word": "肉圆",
+  "en": "Bahwan / Taiwanese Dumpling",
+  "reading": "",
+  "context": "Made from sweet potato starch and rice flour, unique to Taiwan",
+  "node": "n_l3_v2_explain",
+  "line_en": "This is Bahwan, a traditional Taiwanese dumpling.",
+  "line_han": "这是肉圆！台湾传统小吃。",
+  "line_poj": "Che sī bah-iuⁿ! Tâi-oân thoân-thóng liāu-lí.",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Lāi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bīn",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ti",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tek",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sún",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Gōa",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "phôe",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "iōng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chhài",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "thâu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "hún",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chāi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "lâi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bí",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "hún",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chò",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l3_004",
+  "lesson": 3,
+  "vendor": "Bahwan Vendor",
+  "word": "地瓜粉",
+  "en": "Sweet potato starch",
+  "reading": "",
+  "context": "Key ingredient in many Taiwanese dishes including Bahwan",
+  "node": "n_l3_v2_vendor_inside",
+  "line_en": "Inside there is pork and bamboo shoots! The skin is made from sweet potato starch and rice flour.",
+  "line_han": "里面有猪肉和竹笋！外皮是用地瓜粉和在来米粉做的。",
+  "line_poj": "Lāi-bīn ū ti-bah kah tek-sún! Gōa-phôe sī iōng chhài-thâu-hún kah chāi-lâi-bí-hún chò--ê.",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "khòaⁿ",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Seng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chhoe",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kún",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chiah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chian",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kim",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "ku̍t",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "á",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sek",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "neh",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l3_005",
+  "lesson": 3,
+  "vendor": "Bahwan Vendor",
+  "word": "先蒸过再炸",
+  "en": "steam it first, then fry it",
+  "reading": "",
+  "context": "Unique preparation method that gives Bahwan its texture",
+  "node": "n_l3_v2_prep_note",
+  "line_en": "Watch closely — we steam it first, then fry it until golden!",
+  "line_han": "你看！先蒸过再炸到金黄色！",
+  "line_poj": "Lí khòaⁿ! Seng chhoe-kún chiah chian kah kim-ku̍t-á-sek--neh!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Chit",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "lāi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "té",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "gû",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bah",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "bô",
+    false
+   ],
+   [
+    "? ",
+    false
+   ],
+   [
+    "Góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tùi",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "gû",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kòe",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bín",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l3_006",
+  "lesson": 3,
+  "vendor": "Beef Noodle Soup Vendor",
+  "word": "这个里面有...吗",
+  "en": "Does this contain",
+  "reading": "",
+  "context": "Used to ask about specific ingredients before ordering",
+  "node": "n_l3_v5_allergen_ask",
+  "line_en": "Does this contain beef? I am allergic to beef.",
+  "line_han": "这个里面有牛肉吗？我对牛肉过敏。",
+  "line_poj": "Chit lāi-té ū gû-bah--bô? Góa tùi gû-bah kòe-bín.",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Chit",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "lāi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "té",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "gû",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bah",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "bô",
+    false
+   ],
+   [
+    "? ",
+    false
+   ],
+   [
+    "Góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tùi",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "gû",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kòe",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bín",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l3_008",
+  "lesson": 3,
+  "vendor": "Beef Noodle Soup Vendor",
+  "word": "我对牛肉过敏",
+  "en": "I am allergic to beef",
+  "reading": "",
+  "context": "Pattern: 我对 + allergen + 过敏",
+  "node": "n_l3_v5_allergen_ask",
+  "line_en": "Does this contain beef? I am allergic to beef.",
+  "line_han": "这个里面有牛肉吗？我对牛肉过敏。",
+  "line_poj": "Chit lāi-té ū gû-bah--bô? Góa tùi gû-bah kòe-bín.",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Chit",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "lāi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "té",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "gû",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bah",
+    true
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "bô",
+    false
+   ],
+   [
+    "? ",
+    false
+   ],
+   [
+    "Góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tùi",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "gû",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bah",
+    true
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kòe",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bín",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l3_009",
+  "lesson": 3,
+  "vendor": "Beef Noodle Soup Vendor",
+  "word": "牛肉",
+  "en": "Beef",
+  "reading": "gû-bah",
+  "context": "Common dietary restriction — some people avoid beef for religious reasons",
+  "node": "n_l3_v5_allergen_ask",
+  "line_en": "Does this contain beef? I am allergic to beef.",
+  "line_han": "这个里面有牛肉吗？我对牛肉过敏。",
+  "line_poj": "Chit lāi-té ū gû-bah--bô? Góa tùi gû-bah kòe-bín.",
+  "verdict": "match"
+ },
+ {
+  "tokens": [
+   [
+    "Che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ló͘",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bah",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "pn̄g",
+    true
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Ló͘",
+    true
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "bah",
+    true
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "phòe",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "pe̍h",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bí",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l3_010",
+  "lesson": 3,
+  "vendor": "Minced Pork Rice Vendor",
+  "word": "卤肉饭",
+  "en": "Minced Pork Rice",
+  "reading": "ló-bah-pn̄g",
+  "context": "One of Taiwan's most iconic and beloved comfort foods",
+  "node": "n_l3_v4_explain",
+  "line_en": "This is minced pork rice! ",
+  "line_han": "这是卤肉饭！卤猪肉配白饭。",
+  "line_poj": "Che sī ló͘-bah-pn̄g! Ló͘ bah phòe pe̍h-bí.",
+  "verdict": "spelling"
+ },
+ {
+  "tokens": [
+   [
+    "Chit",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "lāi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "té",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "hái",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sán",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "bô",
+    false
+   ],
+   [
+    "? ",
+    false
+   ],
+   [
+    "Góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tùi",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "hái",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sán",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kòe",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bín",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l3_011",
+  "lesson": 3,
+  "vendor": "Minced Pork Rice Vendor",
+  "word": "海鲜",
+  "en": "Seafood",
+  "reading": "hái-sian",
+  "context": "Common allergen — always good to check before ordering",
+  "node": "n_l3_v4_allergen_ask",
+  "line_en": "Does this contain seafood? I am allergic to seafood.",
+  "line_han": "这个里面有海鲜吗？我对海鲜过敏。",
+  "line_poj": "Chit lāi-té ū hái-sán--bô? Góa tùi hái-sán kòe-bín.",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "Che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "o",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "á",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "pêng",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Iōng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chhiⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "o",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "á",
+    true
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "nn̄g",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chò",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l3_012",
+  "lesson": 3,
+  "vendor": "Oyster Omelette Vendor",
+  "word": "蚵仔煎",
+  "en": "Oyster Omelette",
+  "reading": "o-a-tsian",
+  "context": "One of the most famous Taiwanese night market dishes",
+  "node": "n_l3_v1_explain",
+  "line_en": "This is oyster omelette! Made with fresh oysters and egg.",
+  "line_han": "这是蚵仔煎！用新鲜蚵仔和鸡蛋做的。",
+  "line_poj": "Che sī o-á-pêng! Iōng chhiⁿ ê o-á kah nn̄g chò--ê.",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "gún",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "goân",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chiàu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sio",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chhò͘",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "hoa",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "koan",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chhì",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "suh",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "ia̍h",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "Thài",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kok",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tiⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "khó͘",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chiùⁿ",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l3_013",
+  "lesson": 3,
+  "vendor": "Oyster Omelette Vendor",
+  "word": "原味照烧酱",
+  "en": "original sauce",
+  "reading": "",
+  "context": "The classic sauce served with oyster omelette",
+  "node": "n_l3_v1_sauce_options",
+  "line_en": "We have original sauce, wasabi, or Thai sweet chili sauce!",
+  "line_han": "我们有原味照烧酱、哇沙米、或泰式甜辣酱！",
+  "line_poj": "gún ū goân-bī chiàu-sio chhò͘, hoa-koan-chhì-suh, ia̍h-sī Thài-kok tiⁿ-khó͘-chiùⁿ!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "gún",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "goân",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chiàu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sio",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chhò͘",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "hoa",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "koan",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chhì",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "suh",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "ia̍h",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "Thài",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kok",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tiⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "khó͘",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chiùⁿ",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l3_014",
+  "lesson": 3,
+  "vendor": "Oyster Omelette Vendor",
+  "word": "哇沙米",
+  "en": "Wasabi",
+  "reading": "",
+  "context": "Japanese-influenced condiment popular in Taiwan",
+  "node": "n_l3_v1_sauce_options",
+  "line_en": "We have original sauce, wasabi, or Thai sweet chili sauce!",
+  "line_han": "我们有原味照烧酱、哇沙米、或泰式甜辣酱！",
+  "line_poj": "gún ū goân-bī chiàu-sio chhò͘, hoa-koan-chhì-suh, ia̍h-sī Thài-kok tiⁿ-khó͘-chiùⁿ!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "gún",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "goân",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chiàu",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sio",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chhò͘",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "hoa",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "koan",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chhì",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "suh",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "ia̍h",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "Thài",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kok",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tiⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "khó͘",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chiùⁿ",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l3_015",
+  "lesson": 3,
+  "vendor": "Oyster Omelette Vendor",
+  "word": "泰式甜辣酱",
+  "en": "Thai sweet chili sauce",
+  "reading": "",
+  "context": "Southeast Asian influence in Taiwanese night market food",
+  "node": "n_l3_v1_sauce_options",
+  "line_en": "We have original sauce, wasabi, or Thai sweet chili sauce!",
+  "line_han": "我们有原味照烧酱、哇沙米、或泰式甜辣酱！",
+  "line_poj": "gún ū goân-bī chiàu-sio chhò͘, hoa-koan-chhì-suh, ia̍h-sī Thài-kok tiⁿ-khó͘-chiùⁿ!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Che",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sī",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tàⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "á",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mī",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Sió",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "mī",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sòaⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "phòe",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chheng",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "bān",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "hó",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chia̍h",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "hê",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "thng",
+    false
+   ],
+   [
+    ".",
+    false
+   ]
+  ],
+  "id": "w_l3_016",
+  "lesson": 3,
+  "vendor": "Danzai Noodles Vendor",
+  "word": "担仔面",
+  "en": "Danzai Noodles",
+  "reading": "",
+  "context": "Noodles in a pork and shrimp head broth, with shrimp, chicken, egg, and bean sprouts on top. Also known as 度小月担仔面, which directly translates to “get through the small month noodle on carrying pole”.  Months with frequent typhoons are called “小月”(small month). During these times, it is hard to go out to sea, so fishermen carried noodles on carrying poles and sold noodles for a living during these months. The noodles on a carrying pole helps them get through the small month, giving it the 度小月担仔面 its name.",
+  "node": "n_l3_v3_explain",
+  "line_en": "This is danzai noodles! Thin noodles in a rich shrimp broth.",
+  "line_han": "这是担仔面！细面条配上鲜美的虾汤。",
+  "line_poj": "Che sī tàⁿ-á-mī! Sió mī-sòaⁿ phòe chheng-bān hó-chia̍h ê hê-thng.",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Góa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "beh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chi̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "poe",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chin",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chu",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "lâi",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "thng",
+    false
+   ],
+   [
+    ". ",
+    false
+   ],
+   [
+    "Chhiáⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mn̄g",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siáⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mih",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tōa",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sòe",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l4_001",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "珍珠奶茶",
+  "en": "Bubble Tea / Pearl Milk Tea",
+  "reading": "",
+  "context": "Taiwan's most famous drink export, invented in the 1980s",
+  "node": "n_l4_v1_size_ask",
+  "line_en": "I would like a bubble tea please. What sizes do you have?",
+  "line_han": "我要一杯珍珠奶茶。请问有什么size？",
+  "line_poj": "Góa beh chi̍t poe chin-chu lâi-thng. Chhiáⁿ-mn̄g ū siáⁿ-mih tōa-sòe?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Tōa",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "poe",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_002",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "大杯",
+  "en": "Large",
+  "reading": "",
+  "context": "Size customization: 大(large) 中(medium) 小(small)",
+  "node": "n_l4_v1_large",
+  "line_en": "Large please.",
+  "line_han": "大杯！",
+  "line_poj": "Tōa-poe--ê!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "beh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "the̍h",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kúi",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "hun",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "thn̂g",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l4_003",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "几分糖",
+  "en": "What sugar level",
+  "reading": "",
+  "context": "Sugar level system unique to Taiwanese drink shops",
+  "node": "n_l4_v1_sugar_ask",
+  "line_en": "What sugar level would you like?",
+  "line_han": "你要几分糖？",
+  "line_poj": "Lí beh the̍h kúi hun thn̂g?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "bô",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "thn̂g",
+    true
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_004",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "无糖",
+  "en": "No sugar",
+  "reading": "bû-thn̂g",
+  "context": "Zero sugar — for those who prefer unsweetened drinks",
+  "node": "n_l4_v1_no_sugar",
+  "line_en": "No sugar please.",
+  "line_han": "无糖！",
+  "line_poj": "bô thn̂g!",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "saⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "hun",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "thn̂g",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_005",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "三分糖",
+  "en": "30% sugar",
+  "reading": "",
+  "context": "Very lightly sweetened — popular health-conscious choice",
+  "node": "n_l4_v1_30_sugar",
+  "line_en": "30% sugar please.",
+  "line_han": "三分糖！",
+  "line_poj": "saⁿ hun thn̂g!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "pòaⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "thn̂g",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_006",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "半糖",
+  "en": "Half sugar / 50% sugar",
+  "reading": "",
+  "context": "Most popular sugar level in Taiwan",
+  "node": "n_l4_v1_50_sugar",
+  "line_en": "Half sugar please.",
+  "line_han": "半糖！",
+  "line_poj": "pòaⁿ-thn̂g!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "chhit",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "hun",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "thn̂g",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_007",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "七分糖",
+  "en": "70% sugar",
+  "reading": "",
+  "context": "Slightly sweeter than half sugar",
+  "node": "n_l4_v1_70_sugar",
+  "line_en": "70% sugar please.",
+  "line_han": "七分糖！",
+  "line_poj": "chhit hun thn̂g!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "choân",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "thn̂g",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_008",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "全糖",
+  "en": "Full sugar / 100% sugar",
+  "reading": "",
+  "context": "Maximum sweetness — the default if you don't specify",
+  "node": "n_l4_v1_100_sugar",
+  "line_en": "Full sugar please.",
+  "line_han": "全糖！",
+  "line_poj": "choân-thn̂g!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "beh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kúi",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "hun",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "peng",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l4_009",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "几分冰",
+  "en": "What ice level",
+  "reading": "",
+  "context": "Ice level customization unique to Taiwanese drink shops",
+  "node": "n_l4_v1_ice_ask",
+  "line_en": "What ice level would you like.",
+  "line_han": "你要几分冰？",
+  "line_poj": "Lí beh kúi hun peng?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Khì",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "peng",
+    true
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_010",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "去冰",
+  "en": "No ice",
+  "reading": "khi-ping",
+  "context": "Removes all ice — drink served at room temperature",
+  "node": "n_l4_v1_no_ice",
+  "line_en": "No ice please.",
+  "line_han": "去冰！",
+  "line_poj": "Khì-peng!",
+  "verdict": "spelling"
+ },
+ {
+  "tokens": [
+   [
+    "Chió",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "peng",
+    true
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_011",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "少冰",
+  "en": "Less ice",
+  "reading": "sió-ping",
+  "context": "Reduced ice — still cold but less diluted",
+  "node": "n_l4_v1_less_ice",
+  "line_en": "Less ice please.",
+  "line_han": "少冰！",
+  "line_poj": "Chió-peng!",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "chèng",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "siông",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "peng",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_012",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "正常冰",
+  "en": "Normal ice",
+  "reading": "",
+  "context": "Standard amount of ice — default if not specified",
+  "node": "n_l4_v1_normal_ice",
+  "line_en": "Normal ice please.",
+  "line_han": "正常冰！",
+  "line_poj": "chèng-siông peng!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "To",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "peng",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_013",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "多冰",
+  "en": "Extra ice",
+  "reading": "",
+  "context": "Maximum ice — extra cold drink",
+  "node": "n_l4_v1_extra_ice",
+  "line_en": "Extra ice please.",
+  "line_han": "多冰！",
+  "line_poj": "To-peng!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "beh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chham",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siáⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mih",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "liāu",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l4_014",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "加什么料",
+  "en": "Which topping",
+  "reading": "",
+  "context": "料 means topping or ingredient added to a drink",
+  "node": "n_l4_v1_topping_ask",
+  "line_en": "Which topping would you like?",
+  "line_han": "你要加什么料？",
+  "line_poj": "Lí beh chham siáⁿ-mih liāu?",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "ka",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chu",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "pó",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_015",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "珍珠",
+  "en": "Tapioca pearls",
+  "reading": "tsin-tsû",
+  "context": "The iconic black chewy balls in bubble tea",
+  "node": "n_l4_v1_pearl",
+  "line_en": "Tapioca pearls please.",
+  "line_han": "加珍珠！",
+  "line_poj": "ka chu-pó!",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "ka",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "iâ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chí",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_016",
+  "lesson": 4,
+  "vendor": "Bubble Tea Vendor",
+  "word": "椰果",
+  "en": "Coconut jelly",
+  "reading": "",
+  "context": "Translucent cubes made from coconut water — chewy and refreshing",
+  "node": "n_l4_v1_coconut",
+  "line_en": "Coconut jelly please.",
+  "line_han": "加椰果！",
+  "line_poj": "ka iâ-chí!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Hoan",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "gêng",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Lán",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kin",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "á",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "ji̍t",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tāu",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "hū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chin",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "nńg",
+    false
+   ],
+   [
+    "--",
+    false
+   ],
+   [
+    "neh",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "beh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ke",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chham",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siáⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mih",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chhài",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l4_017",
+  "lesson": 4,
+  "vendor": "Tofu Vendor",
+  "word": "豆花",
+  "en": "Tofu Pudding",
+  "reading": "tāu-hue",
+  "context": "Silky smooth tofu dessert — a classic Taiwanese comfort food",
+  "node": "n_l4_v2_explain",
+  "line_en": "Welcome! Our tofu pudding is really soft today! Which topping would you like?",
+  "line_han": "欢迎！我们今天的豆花很嫩！你要加什么料？",
+  "line_poj": "Hoan-gêng! Lán kin-á-ji̍t ê tāu-hū chin nńg--neh, lí beh ke chham siáⁿ-mih chhài?",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "Kaâi",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "âng",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "tāu",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Jiân",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "āu",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ke",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "pàng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chi̍t",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "kóa",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "thn̂g",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chúi",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_018",
+  "lesson": 4,
+  "vendor": "Tofu Vendor",
+  "word": "多放一点",
+  "en": "add more",
+  "reading": "",
+  "context": "Used to request more of something — syrup, toppings etc.",
+  "node": "n_l4_v2_red_bean",
+  "line_en": "Red bean please and add more syrup.",
+  "line_han": "加红豆！然后多放一点糖水！",
+  "line_poj": "Kaâi âng-tāu! Jiân-āu ke pàng chi̍t-kóa thn̂g-chúi!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "Ka",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ō͘",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "á",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Jiân",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "āu",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "khah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chió",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "pàng",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "tām",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "sám",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "thn̂g",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "chúi",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_019",
+  "lesson": 4,
+  "vendor": "Tofu Vendor",
+  "word": "少放点",
+  "en": "less",
+  "reading": "",
+  "context": "Used to request less of something",
+  "node": "n_l4_v2_taro",
+  "line_en": "Taro please and less syrup.",
+  "line_han": "加芋头！然后少放点糖水！",
+  "line_poj": "Ka ō͘-á! Jiân-āu khah chió pàng tām-sám thn̂g-chúi!",
+  "verdict": "none"
+ },
+ {
+  "tokens": [
+   [
+    "gún",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "âng",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "tāu",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "ō͘",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "á",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "hoan",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "be̍h",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sian",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "ko",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_020",
+  "lesson": 4,
+  "vendor": "Tofu Vendor",
+  "word": "仙草",
+  "en": "Grass jelly",
+  "reading": "sian-tsháu",
+  "context": "A dark herbal jelly made from Chinese mesona plant",
+  "node": "n_l4_v2_topping_ask",
+  "line_en": "We have red bean, taro, peanut, and grass jelly.",
+  "line_han": "我们有红豆、芋头、花生还有仙草！",
+  "line_poj": "gún ū âng-tāu, ō͘-á, hoan-be̍h kah sian-ko!",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "gún",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ū",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "âng",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "tāu",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "ō͘",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "á",
+    false
+   ],
+   [
+    ", ",
+    false
+   ],
+   [
+    "hoan",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "be̍h",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "kah",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "sian",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "ko",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_021",
+  "lesson": 4,
+  "vendor": "Tofu Vendor",
+  "word": "花生",
+  "en": "Peanut",
+  "reading": "hue-sing",
+  "context": "Crushed peanuts are a popular topping for tofu pudding",
+  "node": "n_l4_v2_topping_ask",
+  "line_en": "We have red bean, taro, peanut, and grass jelly.",
+  "line_han": "我们有红豆、芋头、花生还有仙草！",
+  "line_poj": "gún ū âng-tāu, ō͘-á, hoan-be̍h kah sian-ko!",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "Hoan",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "gêng",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Lán",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ê",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chhoah",
+    true
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "peng",
+    true
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chiâⁿ",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siau",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "iāng",
+    false
+   ],
+   [
+    "! ",
+    false
+   ],
+   [
+    "Lí",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "beh",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ke",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "chham",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "siáⁿ",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "mih",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "liāu",
+    false
+   ],
+   [
+    "?",
+    false
+   ]
+  ],
+  "id": "w_l4_022",
+  "lesson": 4,
+  "vendor": "Shaved Ice Vendor",
+  "word": "剉冰",
+  "en": "Shaved Ice",
+  "reading": "Tshuah-ping",
+  "context": "Finely shaved ice — a beloved Taiwanese summer dessert",
+  "node": "n_l4_v3_explain",
+  "line_en": "Welcome! Our shaved ice is really refreshing! What toppings would you like?",
+  "line_han": "欢迎！我们的剉冰很消暑！你要加什么料？",
+  "line_poj": "Hoan-gêng! Lán ê chhoah-peng chiâⁿ siau-iāng! Lí beh ke chham siáⁿ-mih liāu?",
+  "verdict": "spelling"
+ },
+ {
+  "tokens": [
+   [
+    "ka",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "ō͘",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "lián",
+    false
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_023",
+  "lesson": 4,
+  "vendor": "Shaved Ice Vendor",
+  "word": "芋圆",
+  "en": "Taro balls",
+  "reading": "ōo-înn",
+  "context": "Chewy taro-flavoured balls — a popular shaved ice topping",
+  "node": "n_l4_v3_taro_ball",
+  "line_en": "Taro balls please.",
+  "line_han": "加芋圆！",
+  "line_poj": "ka ō͘-lián!",
+  "verdict": "different"
+ },
+ {
+  "tokens": [
+   [
+    "ka",
+    false
+   ],
+   [
+    " ",
+    false
+   ],
+   [
+    "le̍k",
+    false
+   ],
+   [
+    "-",
+    false
+   ],
+   [
+    "tāu",
+    true
+   ],
+   [
+    "!",
+    false
+   ]
+  ],
+  "id": "w_l4_024",
+  "lesson": 4,
+  "vendor": "Shaved Ice Vendor",
+  "word": "绿豆",
+  "en": "Mung bean",
+  "reading": "lio̍k-tāu",
+  "context": "Sweet cooked mung beans — a refreshing shaved ice topping",
+  "node": "n_l4_v3_mung_bean",
+  "line_en": "Mung bean please.",
+  "line_han": "加绿豆！",
+  "line_poj": "ka le̍k-tāu!",
+  "verdict": "different"
+ }
+]

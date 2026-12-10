@@ -1,0 +1,37 @@
+﻿node_id,source,input,poj,flags,seconds
+n_l0_pb_answer,english,This is pineapple cake.,Che sī ông-lâi-kóe.,,122.4
+n_l0_pb_answer,chinese,這是鳳梨酥。,Che sī ông-lâi-so͘.,,41.8
+n_l0_pb_answer,traditional,這是鳳梨酥。,Che sī ông-lâi-so͘.,,41.8
+n_l4_v2_greet,english,Greetings.,chhéng-an,,24.8
+n_l4_v2_greet,chinese,老板好！,Lāu-pô--ah!,,31.6
+n_l4_v2_greet,traditional,老闆好！,Thâu-ke hó!,,29.8
+n_l0_pb_point,english,Over there at that stall!,Tī hia hit tàⁿ--lah!,,35.6
+n_l0_pb_point,chinese,彼爿的擔仔位，,"hit pêng ê tàⁿ-á-ūi,",,43.3
+n_l0_pb_point,traditional,彼爿的擔仔位，,"hit pêng ê tàⁿ-á-ūi,",,43.3
+n_l1_v3_price,english,$5 for one or $12 for three.,"chi̍t tiuⁿ gō͘ kho͘,saⁿ tiuⁿ cha̍p-jī kho͘",no_spaces,71.5
+n_l1_v3_price,chinese,五块一个或十二块三个。,Gō͘ kho͘ chi̍t ê ia̍h-sī cha̍p-jī kho͘ saⁿ ê.,,79.3
+n_l1_v3_price,traditional,五塊一個或十二塊三個。,"Gō͘ tè chi̍t ê,cha̍p-jī tè saⁿ ê.",no_spaces,61.6
+n_l3_v5_allergen_ask,english,Does this contain beef? I am allergic to beef.,"Chit pún sī m̄ sī ū gû-bah, góa kòe-tō͘ kiaⁿ gû-bah.",,83
+n_l3_v5_allergen_ask,chinese,这个里面有牛肉吗？我对牛肉过敏。,Chit ê lāi-té ū gû-bah--bô? Góa tùi gû-bah kòe-bín.,,80.7
+n_l3_v5_allergen_ask,traditional,這個裡面有牛肉嗎？我對牛肉過敏。,Chit lāi-té ū gû-bah--bô? Góa tùi gû-bah kòe-bín.,,76.1
+n_l4_v1_large,english,Large please.,Tōa-tè--ê.,,31.8
+n_l4_v1_large,chinese,大杯！,Tōa-poe--ê!,,32.2
+n_l4_v1_large,traditional,大杯！,Tōa-poe--ê!,,32.2
+n_l4_v2_red_bean,english,Red bean please and add more syrup.,âng-chhài-thâu chhiáⁿ koh ke thîn chi̍t-kóa thn̂g-chiùⁿ.,,81
+n_l4_v2_red_bean,chinese,加红豆！然后多放一点糖水！,Ke âng-tāu! Jî-chhiáⁿ ke pàng chi̍t-kóa thn̂g-chúi!,,80.5
+n_l4_v2_red_bean,traditional,加紅豆！然後多放一點糖水！,Kaâi âng-tāu! Jiân-āu ke pàng chi̍t-kóa thn̂g-chúi!,,81
+n_l1_v2_explain,english,This is red bean pancake!,Che sī âng-chhài-kóe--neh!,,46.1
+n_l1_v2_explain,chinese,这是红豆饼！,Che sī âng-tāu-piáⁿ!,,40.8
+n_l1_v2_explain,traditional,這是紅豆餅！,Che sī âng-tāu-piáⁿ!,,41.2
+n_l3_v3_explain,english,This is danzai noodles! Thin noodles in a rich shrimp broth.,Che sī tām-chúi mī--lah! Chhèⁿ hî-á thng phòe po̍h-mī.,,81.2
+n_l3_v3_explain,chinese,这是担仔面！细面条配上鲜美的虾汤。,Che sī tam-á-bīn! Sè-bīn-chhiu phòe siùⁿ bí-biāu ê hê-thng.,,91.2
+n_l3_v3_explain,traditional,這是擔仔麵！細麵條配上鮮美的蝦湯。,Che sī tàⁿ-á-mī! Sió mī-sòaⁿ phòe chheng-bān hó-chia̍h ê hê-thng.,,98.2
+n_l2_v4_order,english,I will take one.,Góa chhiáⁿ chi̍t tè.,,38.8
+n_l2_v4_order,chinese,没关系，我要一个。,"Bô-koan-hē, góa beh chi̍t ê.",,50.2
+n_l2_v4_order,traditional,沒關係，我要一個。,"Bô iàu-kín, góa beh chi̍t ê.",,49.6
+n_l3_v4_explain,english,This is minced pork rice! ,Che sī chhài-pó͘-pn̄g--neh!,,50.2
+n_l3_v4_explain,chinese,这是卤肉饭！卤猪肉配白饭。,Che sī hún-bah-pn̄g! Hún ti-bah phòe pe̍h-pn̄g.,,67.1
+n_l3_v4_explain,traditional,這是滷肉飯！滷豬肉配白飯。,Che sī ló͘-bah-pn̄g! Ló͘ bah phòe pe̍h-bí.,,70.2
+n_l3_v3_vendor_inside,english,"Inside there is minced pork, shrimp, and a boiled egg!","lāi-té ū chhài-pó͘,hê,koh ū phàu-nōa ê ke-nn̄g!",no_spaces,88.3
+n_l3_v3_vendor_inside,chinese,里面有肉燥、虾子还有卤蛋！,"lāi-bīn ū bah-chàng,hê-á koh ū ian-chhiân!",no_spaces,72.2
+n_l3_v3_vendor_inside,traditional,裡面有肉燥、蝦子還有滷蛋！,"lāi-bīn ū bah-chàng,hê-á koh ū ló͘ nn̄g!",no_spaces,76

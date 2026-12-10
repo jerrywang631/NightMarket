@@ -1,0 +1,154 @@
+﻿node_id,speaker_type,npc,english
+n_l0_complete,NPC,Pineapple Cake Vendor,Lesson 0 Complete! You have successfully bought your first Taiwanese snack! Unlocked: Lesson 1 – Ordering Street Snacks.
+n_l0_pb_answer,NPC,Passerby,This is pineapple cake.
+n_l0_pb_point,NPC,Passerby,Over there at that stall!
+n_l0_pb_root,PLAYER,Passerby,"Excuse me, what is this?!"
+n_l0_pb_where,PLAYER,Passerby,Where did you buy it?
+n_l0_v1_greet,NPC,Pineapple Cake Vendor,Hi.
+n_l0_v1_howmany,NPC,Pineapple Cake Vendor,How many would you like?
+n_l0_v1_no,NPC,Pineapple Cake Vendor,You must try it! It is Taiwan's pride!
+n_l0_v1_purchase,NPC,Pineapple Cake Vendor,Here you go! Enjoy!
+n_l0_v1_tryone,NPC,Pineapple Cake Vendor,This is pineapple cake! Would you like to try one?
+n_l0_v1_whatis,PLAYER,Pineapple Cake Vendor,"Excuse me, what is this?"
+n_l0_v1_yes,PLAYER,Pineapple Cake Vendor,Yes please!
+n_l1_v1_complete,NPC,Fried Sweet Rice Cake Vendor,Here you go! Enjoy!
+n_l1_v1_explain,NPC,Fried Sweet Rice Cake Vendor,This is fried sweet rice cake!
+n_l1_v1_greet,NPC,Fried Sweet Rice Cake Vendor,"Hello, how can i help you?"
+n_l1_v1_howsold,PLAYER,Fried Sweet Rice Cake Vendor,How do you sell this?
+n_l1_v1_price,NPC,Fried Sweet Rice Cake Vendor,$5 for one or $12 for three.
+n_l1_v1_whatis,PLAYER,Fried Sweet Rice Cake Vendor,"Excuse me, what is this?"
+n_l1_v2_complete,NPC,Red Bean Pancake Vendor,Here you go.
+n_l1_v2_explain,NPC,Red Bean Pancake Vendor,This is red bean pancake!
+n_l1_v2_greet,NPC,Red Bean Pancake Vendor,Hello!
+n_l1_v2_howsold,PLAYER,Red Bean Pancake Vendor,How do you sell this?
+n_l1_v2_price,NPC,Red Bean Pancake Vendor,$5 for one or $12 for three.
+n_l1_v2_whatis,PLAYER,Red Bean Pancake Vendor,"Excuse me, what is this?"
+n_l1_v3_complete,NPC,Sweet Potato Ball Vendor,Here you go! Enjoy!
+n_l1_v3_explain,NPC,Sweet Potato Ball Vendor,This is sweet potato balls!
+n_l1_v3_greet,NPC,Sweet Potato Ball Vendor,Hello!
+n_l1_v3_howsold,PLAYER,Sweet Potato Ball Vendor,How do you sell this?
+n_l1_v3_price,NPC,Sweet Potato Ball Vendor,$5 for one or $12 for three.
+n_l1_v3_whatis,PLAYER,Sweet Potato Ball Vendor,What is this?
+n_l2_v1_complete,NPC,Pepper Bun Vendor,Here you go! Thank you for your support!
+n_l2_v1_greet,NPC,Pepper Bun Vendor,Hello!
+n_l2_v1_howmuch,PLAYER,Pepper Bun Vendor,How much is this?
+n_l2_v1_order,PLAYER,Pepper Bun Vendor,"I will take two then, thank you."
+n_l2_v1_price,NPC,Pepper Bun Vendor,$6 for one.
+n_l2_v2_complete,NPC,Chicken Wing Rice Roll Vendor,Here you go! May your business prosper!
+n_l2_v2_discount,NPC,Chicken Wing Rice Roll Vendor,"But if you buy a box of six, there is a 30% discount!"
+n_l2_v2_greet,NPC,Chicken Wing Rice Roll Vendor,How are you?
+n_l2_v2_howmuch,PLAYER,Chicken Wing Rice Roll Vendor,How much is this?
+n_l2_v2_order,PLAYER,Chicken Wing Rice Roll Vendor,Great! I will take a box of six please.
+n_l2_v2_original,NPC,Chicken Wing Rice Roll Vendor,Original price is $7 each.
+n_l2_v3_bogo,NPC,Hsinchu Pork Ball Vendor,We have a buy one get one free deal today!
+n_l2_v3_complete,NPC,Hsinchu Pork Ball Vendor,Here you go and here is your free one too!
+n_l2_v3_explain,NPC,Hsinchu Pork Ball Vendor,"This is Hsinchu Meatball. A dish made from beating pork into a paste and shaping it into balls. The 贡 in the name is said to have come from the Hokkien word, “摃”(kòng), which means to beat with a stick."
+n_l2_v3_greet,NPC,Hsinchu Pork Ball Vendor,Would you like to try some? We have a deal today!
+n_l2_v3_like,NPC,Hsinchu Pork Ball Vendor,"Of course! There is a story behind Hsinchu pork balls. It was said to be invented by a devoted son from Fujian, for his blind mother, to help her eat pork more easily, and was brought to Taiwan during the Qing dynasty."
+n_l2_v3_order,NPC,Hsinchu Pork Ball Vendor,Because Hsinchu is the famous producer for pork balls in Taiwan!
+n_l2_v3_try,PLAYER,Hsinchu Pork Ball Vendor,"Yes, I will try some!"
+n_l2_v4_bargain,PLAYER,Tube Rice Pudding Vendor,Can it be a little cheaper?
+n_l2_v4_complete,NPC,Tube Rice Pudding Vendor,Here you go! Thank you!
+n_l2_v4_greet,NPC,Tube Rice Pudding Vendor,Greetings.
+n_l2_v4_howmuch,PLAYER,Tube Rice Pudding Vendor,How much is this?
+n_l2_v4_order,PLAYER,Tube Rice Pudding Vendor,I will take one.
+n_l2_v4_price,NPC,Tube Rice Pudding Vendor,8 dollars for one.
+n_l2_v4_reject,NPC,Tube Rice Pudding Vendor,This is already the best price.
+n_l2_v5_accept,NPC,Steamed Taro Cake Vendor,Okay fine! 5 dollars You have a good eye.
+n_l2_v5_bargain,PLAYER,Steamed Taro Cake Vendor,Can it be a little cheaper?
+n_l2_v5_complete,NPC,Steamed Taro Cake Vendor,Here you go! Come back again!
+n_l2_v5_greet,NPC,Steamed Taro Cake Vendor,Hello!
+n_l2_v5_howmuch,PLAYER,Steamed Taro Cake Vendor,How much is this?
+n_l2_v5_order,PLAYER,Steamed Taro Cake Vendor,Thank you so much.
+n_l2_v5_price,NPC,Steamed Taro Cake Vendor,$6 for one.
+n_l3_v1_complete,NPC,Oyster Omelette Vendor,Here you go! Enjoy!
+n_l3_v1_explain,NPC,Oyster Omelette Vendor,This is oyster omelette! Made with fresh oysters and egg.
+n_l3_v1_greet,NPC,Oyster Omelette Vendor,Hello.
+n_l3_v1_inside,PLAYER,Oyster Omelette Vendor,What is inside?
+n_l3_v1_original,PLAYER,Oyster Omelette Vendor,Original sauce please!
+n_l3_v1_sauce_ask,NPC,Oyster Omelette Vendor,Which sauce would you like?
+n_l3_v1_sauce_options,NPC,Oyster Omelette Vendor,"We have original sauce, wasabi, or Thai sweet chili sauce!"
+n_l3_v1_thai_chili,PLAYER,Oyster Omelette Vendor,Thai sweet chili sauce please!
+n_l3_v1_vendor_inside,NPC,Oyster Omelette Vendor,"Oysters, egg, sweet potato starch, and vegetables."
+n_l3_v1_wasabi,PLAYER,Oyster Omelette Vendor,Wasabi please!
+n_l3_v1_whatis,PLAYER,Oyster Omelette Vendor,What is this dish?
+n_l3_v2_complete,NPC,Bahwan Vendor,Here you go! Enjoy your Bahwan!
+n_l3_v2_explain,NPC,Bahwan Vendor,"This is Bahwan, a traditional Taiwanese dumpling."
+n_l3_v2_greet,NPC,Bahwan Vendor,What can i get you.
+n_l3_v2_inside,PLAYER,Bahwan Vendor,What is inside?
+n_l3_v2_order,PLAYER,Bahwan Vendor,That sounds amazing! I will take one.
+n_l3_v2_prep_note,NPC,Bahwan Vendor,"Watch closely — we steam it first, then fry it until golden!"
+n_l3_v2_vendor_inside,NPC,Bahwan Vendor,Inside there is pork and bamboo shoots! The skin is made from sweet potato starch and rice flour.
+n_l3_v2_whatis,PLAYER,Bahwan Vendor,What is this dish?
+n_l3_v3_decline,PLAYER,Danzai Noodles Vendor,It sounds delicious but I am too full.
+n_l3_v3_end,NPC,Danzai Noodles Vendor,No problem! Come back next time!
+n_l3_v3_explain,NPC,Danzai Noodles Vendor,This is danzai noodles! Thin noodles in a rich shrimp broth.
+n_l3_v3_greet,NPC,Danzai Noodles Vendor,Hello!
+n_l3_v3_inside,PLAYER,Danzai Noodles Vendor,What is inside?
+n_l3_v3_vendor_inside,NPC,Danzai Noodles Vendor,"Inside there is minced pork, shrimp, and a boiled egg!"
+n_l3_v3_whatis,PLAYER,Danzai Noodles Vendor,"Excuse me, what is this dish?"
+n_l3_v4_allergen_ask,PLAYER,Minced Pork Rice Vendor,Does this contain seafood? I am allergic to seafood.
+n_l3_v4_complete,NPC,Minced Pork Rice Vendor,Here you go! Enjoy!
+n_l3_v4_explain,NPC,Minced Pork Rice Vendor,This is minced pork rice! 
+n_l3_v4_greet,NPC,Minced Pork Rice Vendor,Hello.
+n_l3_v4_no_allergen,NPC,Minced Pork Rice Vendor,"No seafood at all! Just pork, soy sauce, and spices."
+n_l3_v4_order,PLAYER,Minced Pork Rice Vendor,Perfect! I will take one then.
+n_l3_v4_whatis,PLAYER,Minced Pork Rice Vendor,What is this dish?
+n_l3_v5_allergen_ask,PLAYER,Beef Noodle Soup Vendor,Does this contain beef? I am allergic to beef.
+n_l3_v5_decline,PLAYER,Beef Noodle Soup Vendor,No thank you then.
+n_l3_v5_end,NPC,Beef Noodle Soup Vendor,Sorry about that! Come back for something else!
+n_l3_v5_explain,NPC,Beef Noodle Soup Vendor,This is Taiwan beef noodle soup! Our broth is simmered for 12 hours.
+n_l3_v5_greet,NPC,Beef Noodle Soup Vendor,Greetings.
+n_l3_v5_has_allergen,NPC,Beef Noodle Soup Vendor,"Yes, it does contain beef sorry."
+n_l3_v5_whatis,PLAYER,Beef Noodle Soup Vendor,"Excuse me, what is this dish?"
+n_l3_v6_explain,NPC,Sausage Vendor,"This is small sausage in large sausage, a dish with a meat sausage placed on top of a sticky rice sausage, served with different seasonings and Taiwanese pickles."
+n_l3_v6_like,PLAYER,Sausage Vendor,Sounds delicious!
+n_l3_v6_order,PLAYER,Sausage Vendor,I will have one.
+n_l3_v6_story,NPC,Sausage Vendor,"Of course, this dish was commonly brought to work by laborers. "
+n_l3_v6_whatis,PLAYER,Sausage Vendor,What is this? 
+n_l4_v1_100_sugar,PLAYER,Bubble Tea Vendor,Full sugar please.
+n_l4_v1_30_sugar,PLAYER,Bubble Tea Vendor,30% sugar please.
+n_l4_v1_50_sugar,PLAYER,Bubble Tea Vendor,Half sugar please.
+n_l4_v1_70_sugar,PLAYER,Bubble Tea Vendor,70% sugar please.
+n_l4_v1_coconut,PLAYER,Bubble Tea Vendor,Coconut jelly please.
+n_l4_v1_complete,NPC,Bubble Tea Vendor,Here is your bubble tea.
+n_l4_v1_extra_ice,PLAYER,Bubble Tea Vendor,Extra ice please.
+n_l4_v1_greet,NPC,Bubble Tea Vendor,Greetings.
+n_l4_v1_ice_ask,NPC,Bubble Tea Vendor,What ice level would you like.
+n_l4_v1_large,PLAYER,Bubble Tea Vendor,Large please.
+n_l4_v1_less_ice,PLAYER,Bubble Tea Vendor,Less ice please.
+n_l4_v1_medium,PLAYER,Bubble Tea Vendor,Medium please.
+n_l4_v1_menu,NPC,Bubble Tea Vendor,What would you like?
+n_l4_v1_no_ice,PLAYER,Bubble Tea Vendor,No ice please.
+n_l4_v1_no_sugar,PLAYER,Bubble Tea Vendor,No sugar please.
+n_l4_v1_no_topping,PLAYER,Bubble Tea Vendor,No toppings please.
+n_l4_v1_normal_ice,PLAYER,Bubble Tea Vendor,Normal ice please.
+n_l4_v1_pearl,PLAYER,Bubble Tea Vendor,Tapioca pearls please.
+n_l4_v1_red_bean,PLAYER,Bubble Tea Vendor,Red bean please.
+n_l4_v1_size_ask,PLAYER,Bubble Tea Vendor,I would like a bubble tea please. What sizes do you have?
+n_l4_v1_small,PLAYER,Bubble Tea Vendor,Small please.
+n_l4_v1_sugar_ask,NPC,Bubble Tea Vendor,What sugar level would you like?
+n_l4_v1_topping_ask,NPC,Bubble Tea Vendor,Which topping would you like?
+n_l4_v2_adjust_ask,NPC,Tofu Vendor,Would you like more or less syrup?
+n_l4_v2_complete,NPC,Tofu Vendor,Here you go. Enjoy your tofu pudding.
+n_l4_v2_explain,NPC,Tofu Vendor,Which topping would you like?
+n_l4_v2_fine,PLAYER,Tofu Vendor,"It is perfect as it is, thank you."
+n_l4_v2_grass_jelly,PLAYER,Tofu Vendor,Grass jelly please.
+n_l4_v2_greet,NPC,Tofu Vendor,Greetings.
+n_l4_v2_less_syrup,PLAYER,Tofu Vendor,Less syrup please.
+n_l4_v2_more_syrup,PLAYER,Tofu Vendor,More syrup please.
+n_l4_v2_peanut,PLAYER,Tofu Vendor,Peanut please.
+n_l4_v2_red_bean,PLAYER,Tofu Vendor,Red bean please and add more syrup.
+n_l4_v2_taro,PLAYER,Tofu Vendor,Taro please and less syrup.
+n_l4_v2_topping_ask,NPC,Tofu Vendor,"We have red bean, taro, peanut, and grass jelly."
+n_l4_v3_complete,NPC,Shaved Ice Vendor,Here you go stay cool.
+n_l4_v3_explain,NPC,Shaved Ice Vendor,What toppings would you like?
+n_l4_v3_full_sugar,PLAYER,Shaved Ice Vendor,Full syrup please.
+n_l4_v3_greet,NPC,Shaved Ice Vendor,Hey.
+n_l4_v3_half_sugar,PLAYER,Shaved Ice Vendor,Half syrup please.
+n_l4_v3_mung_bean,PLAYER,Shaved Ice Vendor,Mung bean please.
+n_l4_v3_no_sugar,PLAYER,Shaved Ice Vendor,No syrup please.
+n_l4_v3_red_bean,PLAYER,Shaved Ice Vendor,Red bean please.
+n_l4_v3_syrup_ask,NPC,Shaved Ice Vendor,How much syrup would you like?
+n_l4_v3_taro_ball,PLAYER,Shaved Ice Vendor,Taro balls please.
+n_l4_v3_topping_ask,NPC,Shaved Ice Vendor,"We have taro balls, red bean, and mung bean."

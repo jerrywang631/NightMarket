@@ -1,0 +1,154 @@
+﻿node_id,npc_id,english,han,poj,flagged,flags
+n_l0_complete,npc_012,Lesson 0 Complete! You have successfully bought your first Taiwanese snack! Unlocked: Lesson 1 – Ordering Street Snacks.,第零课完成！你成功买到了你的第一个台湾小吃！,LōÍ-bóe-á課「sêng-kongkālíêtē-ittâiTâi-oân-snackbé--tńg-lâi!’Unlocked:LōÍ-bóe-á-khò-Siá-si̍t-ke-á-tÇ¹g.],1,mojibake;no_spaces;han_in_poj
+n_l0_pb_answer,npc_010,This is pineapple cake.,這是鳳梨酥。,Chitêsīpineapplecake.Chitêsīpineapple-kóe.,1,no_spaces
+n_l0_pb_point,npc_010,Over there at that stall!,彼爿的擔仔位，,Tīhiachia̍hhiaêhó-liāu-á!,1,no_spaces
+n_l0_pb_root,npc_010,"Excuse me, what is this?!",請借問，這是啥物？！,ū-kàupháiⁿ-sè--ê--neh!,1,no_spaces
+n_l0_pb_where,npc_010,Where did you buy it?,佗位買著的？,Tóūikhìbé--ê?,1,no_spaces
+n_l0_v1_greet,npc_012,Hi.,好。,"Haih!Chit-máitīTâi-bûnhāmlánchò-hóe.Hôa-gí,Eng-gí,Ji̍t-gí,Oa̍t-lâm-gí,Iu-thài-kàu,Se-pan-gâ-gí,kohūchiok-chēgōa-gílóngsīitehkahlánchia̍p-chia̍pliân-lo̍k.Chit-êm̄-chiâⁿ-kiáⁿchin-chiàⁿsīūsiáⁿ-mihthanghiâm?",1,no_spaces;too_long
+n_l0_v1_howmany,npc_012,How many would you like?,你要几个？,Åªgōa-chēlângēài?,1,mojibake;no_spaces
+n_l0_v1_no,npc_012,You must try it! It is Taiwan's pride!,你一定要试试看！台湾的骄傲！,lítio̍hchhì-khòaⁿ--leh!IsīTâi-oânêkiau-ngōÍ!,1,mojibake;no_spaces
+n_l0_v1_purchase,npc_012,Here you go! Enjoy!,来，请慢用！,Chia-êlíkhì--oÍh!Hó-hó-ákhòaⁿ-hì--lah!,1,mojibake;no_spaces
+n_l0_v1_tryone,npc_012,This is pineapple cake! Would you like to try one?,这是凤梨酥！你要不要试吃看看？,Chit-sīpineapple-kóe!Líkámbehchia̍h-khòaⁿ-māi--leh?,1,no_spaces
+n_l0_v1_whatis,npc_012,"Excuse me, what is this?",歹勢，這是啥？,"ū-chhekêsî,ibēkóng-ōe,m̄-kohiêbīn-chhiuⁿ,khòaⁿtio̍htōchai-iáⁿitehsiūⁿsiáⁿ-mih.",1,no_spaces
+n_l0_v1_yes,npc_012,Yes please!,是是是，我了解，我了解，我了解，我了解。,Ēng-sim-hiaⁿ-tī-chí-moāi，,0,
+n_l1_v1_complete,npc_003,Here you go! Enjoy!,来，请慢用！,"chiahhó-ūn,chiahūthangkhòaⁿ--tio̍h.",1,no_spaces
+n_l1_v1_explain,npc_003,This is fried sweet rice cake!,這是菜脯粿！,Chit-sīhâm-sòaⁿ-sng-chhòÍ-chhòÍêchu-bī!,1,mojibake;no_spaces
+n_l1_v1_greet,npc_003,"Hello, how can i help you?",你好，我能不能幫你什麼？,"Ôe-hiáng,ūsím-mi̍hthangpang-bâng?",1,no_spaces
+n_l1_v1_howsold,npc_003,How do you sell this?,怎么卖？,Líkámbehbéchithāng?,1,no_spaces
+n_l1_v1_price,npc_003,$5 for one or $12 for three.,五块一个或十二块三个。,5-hōÍ-1-êia̍h-sī12-hōe-3-ê.,1,mojibake;no_spaces
+n_l1_v1_whatis,npc_003,"Excuse me, what is this?",请问这是什么？,ū-kàupháiⁿ-sèê.,1,no_spaces
+n_l1_v2_complete,npc_015,Here you go.,来，请慢用！,Chia-líkhì.,1,no_spaces
+n_l1_v2_explain,npc_015,This is red bean pancake!,这是红豆饼！,chit-sīâng-tāu-piáⁿ!,1,no_spaces
+n_l1_v2_greet,npc_015,Hello!,老板好！,āu-páikohlâiphah-kha-chhiùⁿ--lah!,1,no_spaces
+n_l1_v2_howsold,npc_015,How do you sell this?,怎么卖？,Líná-ēbehbōechithāng?,1,no_spaces
+n_l1_v2_price,npc_015,$5 for one or $12 for three.,五块一个或十二块三个。,5êiah是12ê。,1,han_in_poj
+n_l1_v2_whatis,npc_015,"Excuse me, what is this?",请问这是什么？,"chhiáⁿ-lâichē--chi̍t-ē,sòakāgóasoehto-siā.請你坐，順便說謝謝。",1,no_spaces;han_in_poj
+n_l1_v3_complete,npc_018,Here you go! Enjoy!,来，请慢用！,hia-êlíkohchia̍hkohhióng-siū--loÍh!,1,mojibake;no_spaces
+n_l1_v3_explain,npc_018,This is sweet potato balls!,这是地瓜球！,Chit-sîchitlia̍pthian-thésī“hoa-kong-siā”!,1,no_spaces
+n_l1_v3_greet,npc_018,Hello!,老板好！,"ÔÍ!Chinchhù-bī.Lánnābôlângkahinkóng,inbehtńg-khì--lah.",1,mojibake;no_spaces
+n_l1_v3_howsold,npc_018,How do you sell this?,怎么卖？,"líán-nebēchit,kámm̄sīsiuⁿsôe--mah?",1,no_spaces
+n_l1_v3_price,npc_018,$5 for one or $12 for three.,五块一个或十二块三个。,"gōÍ-hunchi̍tia̍háu-oanlâikòetāi-tēêsiangkha,chiahsīhông-tèêpó-pòe.為了要過大馬路，兩隻腳彎曲變形來跨越地面，才是皇帝的寶貝。Bothfeetcurvedanddeformedtocrosstheroad,itisonlyanemperor'streasure.",1,mojibake;no_spaces;too_long;han_in_poj
+n_l1_v3_whatis,npc_018,What is this?,请问这是什么？,“ChitkhoÍsīsiáⁿ-mih?”,1,mojibake;no_spaces
+n_l2_v1_complete,npc_011,Here you go! Thank you for your support!,来！谢谢惠顾！,Chia--lí-goÍh!To-siālíêchi-chhî!,1,mojibake;no_spaces
+n_l2_v1_greet,npc_011,Hello! Test,老板好！,"hêng-sūtùikong-hn̂gji̍p--lâi,iau-kiûkóng:“Góaàichia̍hchi̍ttèpiáⁿ.”",1,no_spaces
+n_l2_v1_howmuch,npc_011,How much is this?,这个多少钱？,Líkhòaⁿchittèsīgōa-chē?,1,no_spaces
+n_l2_v1_order,npc_011,"I will take two then, thank you.",来两个吧，谢谢。,ē-hiáuEng-bûnchinhó.Ē-hiáuEng-bûnchinhó.,1,no_spaces
+n_l2_v1_price,npc_011,$6 for one.,六块一个。,$6forone.,1,no_spaces;untranslated
+n_l2_v2_complete,npc_005,Here you go! May your business prosper!,來唷！恭喜恁生理興旺！,Chia--lí-khì!HōÍlíêseng-lípān-hoatsūn-lī!,1,mojibake;no_spaces
+n_l2_v2_discount,npc_005,"But if you buy a box of six, there is a 30% discount!",但你若買一盒六，有三成折扣！,"m̄-kohlínābéchi̍t-kha-ála̍k,ūsaⁿ-cha̍p-pha-sià!",1,no_spaces
+n_l2_v2_greet,npc_005,How are you?,你好無？,"Āu-páilánkohtàubāng.<br>Hó--lah!Lâm--ê,gúnchiam̄sīlíàikiògoe̍hhongthèkoaⁿpēchiokiông-ìrphangjio̍k。</br/>",1,no_spaces;too_long
+n_l2_v2_howmuch,npc_005,How much is this?,「偌濟是這？」,Āu-piahêjī-chóÍsīsiáⁿ-mihmiâ?,1,mojibake;no_spaces
+n_l2_v2_order,npc_005,Great! I will take a box of six please.,好！我共你訂一盒六塊。,Åª-kàuhó!Góabehthe̍hla̍k-têng-á-tōÍ.,1,mojibake;no_spaces
+n_l2_v2_original,npc_005,Original price is $7 each.,原價是七箍。,goân-pún-kèsīchhitkhoÍchi̍ttè.,1,mojibake;no_spaces
+n_l2_v3_bogo,npc_013,We have a buy one get one free deal today!,今天买一送一！,"lánūchi̍t-pâiiōngbé-bānsÇ¹g--ê,khìtahchitpòaⁿ-pâi!",1,no_spaces
+n_l2_v3_complete,npc_013,Here you go and here is your free one too!,来！这是你的，买一送一！,Chialínkhìhialínchòe,1,no_spaces
+n_l2_v3_explain,npc_013,"This is Hsinchu Meatball. A dish made from beating pork into a paste and shaping it into balls. The 贡 in the name is said to have come from the Hokkien word, “摃”(kòng), which means to beat with a stick.",这是新竹贡丸，捶打猪肉成泥后做成的肉丸。名字里的贡来源于闽南语中捶打的说法，“摃”,,1,missing
+n_l2_v3_greet,npc_013,Would you like to try some? We have a deal today!,要试吃吗？今天有做活动！,Líkámbehkohchhì-khòaⁿ-māi--leh?Lánkin-á-ji̍tí-kengūtehchia̍h--ah!,1,no_spaces
+n_l2_v3_like,npc_013,"Of course! There is a story behind Hsinchu pork balls. It was said to be invented by a devoted son from Fujian, for his blind mother, to help her eat pork more easily, and was brought to Taiwan during the Qing dynasty.",当然可以！新竹贡丸背后可是有历史的，据说是明代一位福建孝子为他盲眼的母亲发明的肉丸，清代传到了台湾。,,1,missing
+n_l2_v3_order,npc_013,Because Hsinchu is the famous producer for pork balls in Taiwan!,因为新竹地区的贡丸最出名！,,1,missing
+n_l2_v3_try,npc_013,"Yes, I will try some!",好，我试一点！,Ē-sái--mah!Góatōkāchia-êchîⁿthe̍h-khìniū--lâng-chhiáⁿ.,1,no_spaces
+n_l2_v4_bargain,npc_021,Can it be a little cheaper?,可以便宜点吗？,"kiám-chháichîⁿkhaibô-kàu,kohkechi̍t-kóa--lah.",1,no_spaces
+n_l2_v4_complete,npc_021,Here you go! Thank you!,来！谢谢！,Ē-chhiú!To-siā!,1,no_spaces
+n_l2_v4_greet,npc_021,Greetings.,老板好！,"Åªi-tio̍hbehkàlínbattō-lí,m̄-nāsīàihōÍlínchia̍h,māàihōÍlínchhēng.Pó-lôkohsiáphoehōÍlín,kiòintio̍hchiū-kūnSiōng-tèthangtit-tio̍hoa̍h-miā.In-ūiPó-lôchai-iáⁿinêsim-su,sóÍ-íkàuchiahūhiah-ni̍hchōeêlânglâithiaⁿiêkà-sī.Pó-lôtehsiūⁿ,káⁿ-sīSiōng-tèchionginêsim-suhián-bêngtīiêpo̍k-jînêsin-chiūⁿ,hōÍinchai-iáⁿtio̍hcháiⁿ-iūⁿtui",1,mojibake;no_spaces;too_long
+n_l2_v4_howmuch,npc_021,How much is this?,这个多少钱？,“Chitkóasīgōa-chēchîⁿ?”,1,no_spaces
+n_l2_v4_order,npc_021,I will take one.,没关系，我要一个。,góabehchia̍hchi̍ttè.,1,no_spaces
+n_l2_v4_price,npc_021,8 dollars for one.,八块一个。,8-khoÍ-pòaⁿ-gînchòchi̍t-ê.,1,mojibake;no_spaces
+n_l2_v4_reject,npc_021,This is already the best price.,不行，这已经是最便宜的价格了！,Cheí-kengsīsiōnghóêkè-siàu.,1,no_spaces
+n_l2_v5_accept,npc_019,Okay fine! 5 dollars You have a good eye.,好吧！给你五块。你很会买东西！,ok-hòⁿ-kî-si̍t!gōÍkhoÍ-pòaⁿlíū-kàutōa-oÍ!,1,mojibake;no_spaces
+n_l2_v5_bargain,npc_019,Can it be a little cheaper?,可以便宜点吗？,khòaⁿkám-ēkechioksio̍k--ê?,1,no_spaces
+n_l2_v5_complete,npc_019,Here you go! Come back again!,来！欢迎再来！,Hiau--lí!Kohlâi--chi̍t-pái--lah!,1,no_spaces
+n_l2_v5_greet,npc_019,Hello!,老板好！,"Ōe-hâmthoân-ta̍thó!Hello!Tāi-kepêng-an.Tīchiatán--líkú-pānoa̍h-tāng,lâisiōng-khò.Làu-kau--ê,líchhiáⁿ--lâng?",1,no_spaces;too_long
+n_l2_v5_howmuch,npc_019,How much is this?,这个多少钱？,"“Chitkak-gōasīchitkak--ê,chitkhoÍsījōa-chē?”",1,mojibake;no_spaces
+n_l2_v5_order,npc_019,Thank you so much.,谢谢你！,"Kám-siā--línchiah-nīchiok!Thang-hóhōÍlánêsin-thékohkhahióng-kiāⁿ,tì-kàuhōÍgúnêseng-oa̍hē-tàngkè-sio̍k.Iû-kîsiūⁿbēkàu,pòaⁿ-nîí-lâim̄-batphah-môa-chhiok--kòe.Sui-jiânkóngnî-kúgoe̍h-chhim,chóng--sīin-ūiūlíêthiàⁿ,sóÍ-ígúnêsim-chêngmāit-ti̍tput-chiok.M̄-kohkámē-sáikiògúnkālísoehto-siā?Tong-jiân,gúnit-tēngbehkālíkhoÍ-khÇ¹g,àipó-siúka-",1,mojibake;no_spaces;too_long
+n_l2_v5_price,npc_019,$6 for one.,六块一个。,la̍k-hō,0,
+n_l3_v1_complete,npc_008,Here you go! Enjoy!,来！请慢用！,Heh--lâi-yoÍh!Hióng-siū--ah!,1,mojibake;no_spaces
+n_l3_v1_explain,npc_008,This is oyster omelette! Made with fresh oysters and egg.,这是蚵仔煎！用新鲜蚵仔和鸡蛋做的。,Chitsoaⁿoystermê-lèng!Chòe-iûsīchhàu-hiàn.,1,no_spaces
+n_l3_v1_greet,npc_008,Hello.,老板好！,"ÔÍ!Lâi--ah,lâichia̍hmi̍h-kiāⁿ.Tōsībehkónghó-sè--ah,kohbôbehkóng?Kán-tankóng--chi̍t-kù:Tio̍hkín-tiuⁿ,m̄-thangkektiām-tiām.Tān-sītú-tio̍hchit-khoánchêng-kéng,māhōÍgóachiokkan-khóÍ--ê.Sīin-ūibē-hiáukóng,chiahētú-tio̍hchiah-nīchēêbūn-tê.Āu-páigóait-tēngàikhahkín-tiuⁿ--leh.M̄-kohkì-jiânsiūⁿ-behtòelehhoah,tōmàikektiām-tiām.Bô,sī",1,mojibake;no_spaces;too_long
+n_l3_v1_inside,npc_008,What is inside?,里面有什么？,lāi-tésīsiáⁿ-mihmi̍h-kiāⁿ?,1,no_spaces
+n_l3_v1_original,npc_008,Original sauce please!,原味照烧酱！,"goân-púnêchu-bī,sauceplease",1,no_spaces
+n_l3_v1_sauce_ask,npc_008,Which sauce would you like?,你要哪种酱？,“Lísiūⁿ-behchia̍hsiáⁿ-mihbī?”,1,no_spaces
+n_l3_v1_sauce_options,npc_008,"We have original sauce, wasabi, or Thai sweet chili sauce!",我们有原味照烧酱、哇沙米、或泰式甜辣酱！,"goánūgoân-sian-soàn,wasabi,ia̍h-sīthai-soàn-thâu-chî?!",1,no_spaces
+n_l3_v1_thai_chili,npc_008,Thai sweet chili sauce please!,泰式甜辣酱！,"thai-súichhī-lāisui-jiânbô-kàutōa,m̄-kohkang-tiûⁿiáusÇ¹g-siàuchinsi̍t-chāi.",1,no_spaces
+n_l3_v1_vendor_inside,npc_008,"Oysters, egg, sweet potato starch, and vegetables.",蚵仔、鸡蛋、地瓜粉还有蔬菜！,"o-bah,nn̄g,thn̂g-póÍ-chit,kahchhài-se.",1,mojibake;no_spaces
+n_l3_v1_wasabi,npc_008,Wasabi please!,哇沙米！,WASABIPLEASE!,1,no_spaces;untranslated
+n_l3_v1_whatis,npc_008,What is this dish?,请问这是什么？,Chitpôaⁿsīsiáⁿ-mihchhài?,1,no_spaces
+n_l3_v2_complete,npc_001,Here you go! Enjoy your Bahwan!,来！请慢用！,Chia--lí-go!Hoaⁿ-hoaⁿ-hí-hílâichia̍hbah-wan!,1,no_spaces
+n_l3_v2_explain,npc_001,"This is Bahwan, a traditional Taiwanese dumpling.",这是肉圆！台湾传统小吃。,"Chesībah-wan,chi̍tkhoánthoân-thóngTâi-oân-sekêtāu-pôÍ.",1,mojibake;no_spaces
+n_l3_v2_greet,npc_001,What can i get you.,老板好！,Åªsím-mi̍htāi-chìē-tàngkahgóachhap?,1,mojibake;no_spaces
+n_l3_v2_inside,npc_001,What is inside?,里面有什么？,Sīsiáⁿ-mihmi̍h-kiāⁿtīlāi-té?,1,no_spaces
+n_l3_v2_order,npc_001,That sounds amazing! I will take one.,听起来很特别！我要一个。,Heán-nekónghōÍgóakám-kakchiâⁿkiaⁿ-kî!Góabehbéchi̍tê.,1,mojibake;no_spaces
+n_l3_v2_prep_note,npc_001,"Watch closely — we steam it first, then fry it until golden!",你看！先蒸过再炸到金黄色！,"khòaⁿ-hì-thâu-áchù-ìkhòaⁿ,tōsīài“thâuchi̍tpáihó,āu-páim̄-bián”!",1,no_spaces
+n_l3_v2_vendor_inside,npc_001,Inside there is pork and bamboo shoots! The skin is made from sweet potato starch and rice flour.,里面有猪肉和竹笋！外皮是用地瓜粉和在来米粉做的。,"Jî-tông-kàuêsîn-jiah:“In-ūiinêhī-khangthiaⁿ-tio̍hkóng,hiaūpàng-sáipàng-jiōêbah,kohūkhòng-tōaêhún-chiáu.”",1,no_spaces
+n_l3_v2_whatis,npc_001,What is this dish?,请问这是什么？,“Siáⁿ-mihchhài-chí?”,1,no_spaces
+n_l3_v3_decline,npc_006,It sounds delicious but I am too full.,听起来很好吃，但是我吃太饱了。不用了，谢谢！,"Itīhiatehhoahkóng,“Chin-chiàⁿsīchia̍hchúichinchán!M̄-kohgóamāsiuⁿpá--lah.”",1,no_spaces
+n_l3_v3_end,npc_006,No problem! Come back next time!,没关系！下次再来！,bô-būn-tê!HōÍlíchi̍t-ēkohtńg--lâi--chi̍t-pái!,1,mojibake;no_spaces
+n_l3_v3_explain,npc_006,This is danzai noodles! Thin noodles in a rich shrimp broth.,这是担仔面！细面条配上鲜美的虾汤。,Chesīdanzainoodles!Thinnoodlesinarichshrimp-broth.,1,no_spaces
+n_l3_v3_greet,npc_006,Hello!,老板好！,Âⁿ!Chinhó-thiaⁿ--neh!Hello!Hello!Hi!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâu!Hâ,1,no_spaces;too_long
+n_l3_v3_inside,npc_006,What is inside?,里面有什么？,Lāi-tésīsiáⁿ-mihmi̍h-kiāⁿ?,1,no_spaces
+n_l3_v3_vendor_inside,npc_006,"Inside there is minced pork, shrimp, and a boiled egg!",里面有肉燥、虾子还有卤蛋！,"ē-tàngthe̍hlâichhampûbah-kóe,chìⁿhê,phangkiuⁿ-piáⁿ,chiokhó-chia̍h--ê!",1,no_spaces
+n_l3_v3_whatis,npc_006,"Excuse me, what is this dish?",请问这是什么？,"Chi̍t-ēkhòaⁿtio̍hchittiám,góasûichai-iáⁿchem̄sīlâng.",1,no_spaces
+n_l3_v4_allergen_ask,npc_014,Does this contain seafood? I am allergic to seafood.,这个里面有海鲜吗？我对海鲜过敏。,"Chittètoh-ásītehchòsiau-to̍kkang-kū--ê,m̄sībehchia̍hhî--ê.",1,no_spaces
+n_l3_v4_complete,npc_014,Here you go! Enjoy!,来！请慢用！,"Chia--lí-goÍh!Hióng-siū!Hiah-nīsúi,hiah-nīkng.Lántio̍hhióng-siūchit-êsè-kanêbí-sek.Kámm̄-sī?",1,mojibake;no_spaces
+n_l3_v4_explain,npc_014,This is minced pork rice! ,这是卤肉饭！卤猪肉配白饭。,"chit-sî-chūntúkhòaⁿ-tio̍hchit-tiuⁿpò-kò,góachiokhoaⁿ-hí--ê.",1,no_spaces
+n_l3_v4_greet,npc_014,Hello.,你好。,hô--lah.,0,
+n_l3_v4_no_allergen,npc_014,"No seafood at all! Just pork, soy sauce, and spices.",完全没有海鲜！只有猪肉、酱油和香料。,"Nosea-foodat-tâu!Chí-ūpûi,tāu-iû,kahchu-bī.",1,no_spaces
+n_l3_v4_order,npc_014,Perfect! I will take one then.,太好了！那我要一个。,Hó-ka-chài!Chitkáihāu-soán-jîntōaiâⁿ--khì.,1,no_spaces
+n_l3_v4_whatis,npc_014,What is this dish?,请问这是什么？,Chit-tèmi̍h-kiāⁿsīsiáⁿ-mihchia̍h-mi̍h?,1,no_spaces
+n_l3_v5_allergen_ask,npc_002,Does this contain beef? I am allergic to beef.,这个里面有牛肉吗？我对牛肉过敏。,"Chit-kiāⁿtāi-chìm̄chaibehán-chóaⁿkóng--leh.Isīchi̍têlâng,isīgōa-séng-lâng,m̄sīgoánhiong-chhin.Ibôsiáphoekāgóakóng,góatom̄-bat--i,náūthangkohkahikau-pôe.Ichhut-gia̍pliáu-āu,choân-kokêlânglóngteho-ló.Chin-chin-chiàⁿ-chiàⁿ,ikong-khòchē,thàn-chîⁿkhahchió,m̄-kúiêha̍k-gia̍pchiokiu-siù.Inangchinkoan-sim,put-sîtokhòaⁿichhiò-bīn-sîn,kohchingâukhoán-thāilâ",1,no_spaces;too_long
+n_l3_v5_decline,npc_002,No thank you then.,没关系。不用了，谢谢！,bôkahlísiàu-siūng.,1,no_spaces
+n_l3_v5_end,npc_002,Sorry about that! Come back for something else!,不好意思！欢迎下次再来！,Pháiⁿ-sè--lah!Kóngm̄kohtńg--lâi--lah!,1,no_spaces
+n_l3_v5_explain,npc_002,This is Taiwan beef noodle soup! Our broth is simmered for 12 hours.,这是台湾牛肉面！我们的汤头熬了十二个小时。,"Chit-sīTâi-oânbí-hún-konoodlessio̍k!Lánchia--êthng-siap-áchhoe--chi̍t-ēsiap--chi̍t-ē,4tiám-chengkúsiap--lehsiap--leh.Bô,lánmāsengchhoe-bíhōÍisiap,siapchi̍t-ētōkuiphiatbí--ah!BíkohsÇ¹g-sÇ¹g--leh.Kóngtio̍hchia̍hêmi̍h-kiāⁿ,si̍t-chāisīchinhùi-khì!",1,mojibake;no_spaces
+n_l3_v5_greet,npc_002,Greetings.,老板好！,Greeting,1,no_spaces
+n_l3_v5_has_allergen,npc_002,"Yes, it does contain beef sorry.",对，里面有牛肉。不好意思！,"Åª,i-êlāi-téūgû-bah--sī.",1,mojibake;no_spaces
+n_l3_v5_whatis,npc_002,"Excuse me, what is this dish?",请问这是什么？,sioh--ah!Sīsiáⁿ-mihchia̍h-mi̍h?,1,no_spaces
+n_l3_v6_explain,npc_016,"This is small sausage in large sausage, a dish with a meat sausage placed on top of a sticky rice sausage, served with different seasonings and Taiwanese pickles.",这是大肠包小肠，大的糯米肠里面包了小的肉肠，所以叫大肠包小肠，上面有各种调料和酸菜。,,1,missing
+n_l3_v6_like,npc_016,Sounds delicious!,听起来很不错！,,1,missing
+n_l3_v6_order,npc_016,I will have one.,我要一份。,,1,missing
+n_l3_v6_story,npc_016,"Of course, this dish was commonly brought to work by laborers. ",当然了，这可是很多工作的人喜欢带的点心。,,1,missing
+n_l3_v6_whatis,npc_016,What is this? ,这是什么？,,1,missing
+n_l4_v1_100_sugar,npc_004,Full sugar please.,全糖！,"móa-soaⁿkùi-n̂g,chhiū-bīnsiu-sênghong-tian.",1,no_spaces
+n_l4_v1_30_sugar,npc_004,30% sugar please.,三分糖！,30%sugarplease.,1,no_spaces;untranslated
+n_l4_v1_50_sugar,npc_004,Half sugar please.,半糖！,"pòaⁿ-sóe-á-thn̂gchiah-nihphang,m̄kohbēsiuⁿkòe-thâu.",1,no_spaces
+n_l4_v1_70_sugar,npc_004,70% sugar please.,七分糖！,"chhit-cha̍pphasng-chúichhian-lí-gōÍpahchiahlān-pha,",1,mojibake;no_spaces
+n_l4_v1_coconut,npc_004,Coconut jelly please.,加椰果！,"kok-lun-tôÍkàuhiuⁿ-líêsî,chi̍tchiahsai-átùiiêbīnkāng-khoánbôsió-khóahoán-èng.",1,mojibake;no_spaces
+n_l4_v1_complete,npc_004,Here is your bubble tea.,好的！你的珍珠奶茶来了！,Chiasīlínpôaⁿ-áténgêbū-būêhûi-lûi-ta.,1,no_spaces
+n_l4_v1_extra_ice,npc_004,Extra ice please.,多冰！,Åª-kàusiān--lah.Extraiceplease.,1,mojibake;no_spaces
+n_l4_v1_greet,npc_004,Greetings.,老板好！,"ūi-tio̍hbehhōÍlítīchiakhahēlâu--lo̍h-lâi,góachiahēthèng-hāukàuchit-má.為了讓你留在這裡，我才會等到現在。",1,mojibake;no_spaces;too_long;han_in_poj
+n_l4_v1_ice_ask,npc_004,What ice level would you like.,你要几分冰？,"Siáⁿ-mihchúi-pân,siáⁿ-mihtê-kóÍ,chiah-nī-ásôe.",1,mojibake;no_spaces
+n_l4_v1_large,npc_004,Large please.,大杯！,"tōa-pōÍ-hūnchia̍h-mi̍hêtiong-simsīphôe-chit,m̄-kohchhiáⁿ-iêsî-chūnàikónghōÍichai.大部分的食物是肉質、但是請他來的時候要先讓他知道。",1,mojibake;no_spaces;too_long;han_in_poj
+n_l4_v1_less_ice,npc_004,Less ice please.,少冰！,"ūchi̍t-êcha-poÍgín-á,khah-kemājī-cha̍p-káuhòe,tōa-thâu-liúlia̍p-lia̍p,phīⁿ-khangchinsè,ba̍k-chiukohbôsiáⁿ-mihchhiò-iông.IêbóÍtōkāikiò-chò“khîm-lûi”!",1,mojibake;no_spaces;too_long
+n_l4_v1_medium,npc_004,Medium please.,中杯！,"mûi-tāipah-hòekong-siêtáng-sū-tiúⁿêchhiú-thâu,m̄-biánchinchēlânglónghōÍisiat-to̍k.梅花百貨公司的董事長，不用太多人讓他得意。",1,mojibake;no_spaces;too_long;han_in_poj
+n_l4_v1_menu,npc_004,What would you like?,欢迎！你要什么？,Lísiūⁿbehài--êsīsiáⁿ-mih?,1,no_spaces
+n_l4_v1_no_ice,npc_004,No ice please.,去冰！,Niū-pē-lé.,0,
+n_l4_v1_no_sugar,npc_004,No sugar please.,无糖！,"nóÍ-su-ká-lih,pâi-lia̍tchêng-bīn,nóÍ-su-kah-lah.10.kohhōÍgóachi̍t-kipit.11.hōÍgóachi̍t-tiuⁿchóa.12.kohhōÍgóachi̍t-púnchheh.13.tángóabē-hiáusiá.14.kāgóakàm-tok.15.pó-tiōnggóaêsìⁿ-miā.16.m̄hōÍgóathoat-lî.17.bo̍k-teksībehchhōeki-hōe.18.líàiti̍h.19.hōÍgóachòe-koêhoÍ-chhiáng.20.líàichai-iáⁿ.2",1,mojibake;no_spaces;too_long
+n_l4_v1_no_topping,npc_004,No toppings please.,不要加料！,ÅªlângbôàihōÍipàng.,1,mojibake;no_spaces
+n_l4_v1_normal_ice,npc_004,Normal ice please.,正常冰！,"pêng-sūnpeng-tēng,chúitiûⁿkhahkoân,āu-chi̍t-páitōm̄-thangbô-tiuⁿ-bô-tîkohkhí-siáu.",1,no_spaces
+n_l4_v1_pearl,npc_004,Tapioca pearls please.,加珍珠！,"ôngbûn-kia̍ttânhok-choântânhok-chhoansúi-khùitāi-ha̍ksúi-khùitāi-ha̍kPlease,TapiocaPearls.王文傑tânhok-choântânhok-chhoan王文傑請，珍珠奶茶。请，珍珠奶茶。Please,JadePearlTea.請，珍珠奶茶。súi-khùitāi-ha̍ksúi-khùi大學tāi-ha̍ktāi-ha̍kTaiwan",1,no_spaces;too_long;han_in_poj
+n_l4_v1_red_bean,npc_004,Red bean please.,加红豆！,âng-tāu-thâu-áchhiáⁿ.,1,no_spaces
+n_l4_v1_size_ask,npc_004,I would like a bubble tea please. What sizes do you have?,我要一杯珍珠奶茶。请问有什么size？,"Iiau-kiûàichi̍tpoechúi,behpûnkhùi--chi̍t-ē,hōÍiphīⁿ-khangsio-chim.",1,mojibake;no_spaces
+n_l4_v1_small,npc_004,Small please.,小杯！,"Sió-pau--á,màikohhoahlah.Chitchūnhongsiuⁿthàu--ah,góaêphôe-husngkahkiōng-kiōngbehchoân-pho.M̄-kohtīgúnêsim-koaⁿ-lāi,ilóngbēkám-kakthàu-thiⁿkôaⁿ.Sui-jiânkóngim̄batchin-chiàⁿêkôaⁿ,m̄-kohgúnēchiokte̍k-pia̍tkāipó-sioh--ê.In-ūigúnchai-iáⁿ,isīgúnéng-kòetīhit-êphian-phiahêsóÍ-chāi,oan-nasīika-kīêmiā.Im̄-sīgoánkan-taⁿjīn-ûiisīgín-á-lângniā-ni",1,mojibake;no_spaces;too_long
+n_l4_v1_sugar_ask,npc_004,What sugar level would you like?,你要几分糖？,Lísiūⁿ-behchia̍hsiáⁿ-mihthn̂g-á?,1,no_spaces
+n_l4_v1_topping_ask,npc_004,Which topping would you like?,你要加什么料？,siáⁿ-mihsî-chūnbehkhìtó-ūichhit-thô?,1,no_spaces
+n_l4_v2_adjust_ask,npc_020,Would you like more or less syrup?,糖水要多一点还是少一点？,líkámbehkhahchēia̍h-á-siiah-sīkhahchió--leh?,1,no_spaces
+n_l4_v2_complete,npc_020,Here you go. Enjoy your tofu pudding.,来！请慢用！,Hia--leh!Líkhìhiahòⁿ-hiân!Enjoyyourtofupudding!,1,no_spaces
+n_l4_v2_explain,npc_020,Which topping would you like?,欢迎！我们今天的豆花很嫩！你要加什么料？,"sīsiáⁿ-mihmi̍h-kiāⁿ,líntauêlângchiahhó-ūn.",1,no_spaces
+n_l4_v2_fine,npc_020,"It is perfect as it is, thank you.",这样就好了，谢谢！,"It-poaⁿlângkóng“sūn-līchiūsīhok-khì”,m̄-kohtùigúnchia--ê,“it-tēngbôhok-khì”khahsi̍t-chāi.Sui-jiânbôit-tēngàiphòa-pak,m̄-kohit-tànpún-tétom̄sīhok-khì,kámiáuūhok-khìthangkhoàiⁿ?",1,no_spaces
+n_l4_v2_grass_jelly,npc_020,Grass jelly please.,加仙草！,Chháu-chhè--êchhiáⁿ--lâng--oÍh!(kha̍p-thâu),1,mojibake;no_spaces
+n_l4_v2_greet,npc_020,Greatings.,老板好！,"Âng-chhunchêng,gúnhiakhuichi̍ttiûⁿbú-kongtōa-hí.Åªi-tio̍hbehkākok-ôngsoehto-siā,kok-ôngūphàilângtīhitchái-khíkāgóakóng,“Kin-á-ji̍tlánàipàng-sakit-chhè,m̄-thangkohthòÍ-lōÍ.Lánta̍k-keàihoaⁿ-hí.”M̄-koh,góam̄siong-sìniêōe,sóÍ-í,góakui-mîlóngbēkhùn-tit.Kàuhitē-poÍ,góatīkoan-chiòngêbīn-chêngsiāinêchè-hiàn,kám-siāSiōngChú—goánê",1,mojibake;no_spaces;too_long
+n_l4_v2_less_syrup,npc_020,Less syrup please.,足濟的請你著愛來食喔！,"Líêchhùi-tûnkhoah,kóng-ōebôtèthangphēng.Yourmouthisbig,andyouhavenothingtocompareitwithwhenspeaking.",1,no_spaces
+n_l4_v2_more_syrup,npc_020,More syrup please.,多放一点！,Moresyrupplease.,1,no_spaces;untranslated
+n_l4_v2_peanut,npc_020,Peanut please.,加花生！,"thô-á-nōachia̍hliáu,m̄-biánkohsé-chhiú.",1,no_spaces
+n_l4_v2_red_bean,npc_020,Red bean please and add more syrup.,加红豆！然后多放一点糖水！,âng-chhài-thâuchhiáⁿkapke-nn̄g-kochham-kakiat-huntián-lé.,1,no_spaces
+n_l4_v2_taro,npc_020,Taro please and less syrup.,加芋头！然后少放点糖水！,taropleaseandlesssyrup.,1,no_spaces;untranslated
+n_l4_v2_topping_ask,npc_020,"We have red bean, taro, peanut, and grass jelly.",我们有红豆、芋头、花生还有仙草！,"lâihaverechhài-thâu,han-chî,soāiⁿ-á,kahchháu-koaⁿ.",1,no_spaces
+n_l4_v3_complete,npc_017,Here you go stay cool.,来！消暑一下！,"chiah-nīkôaⁿ,chiah-nīkôaⁿ,chiah-nīkôaⁿ.",1,no_spaces
+n_l4_v3_explain,npc_017,What toppings would you like?,欢迎！我们的剉冰很消暑！你要加什么料？,Lísiūⁿ-behchhamsiáⁿ-mihtīm-tang-tangêchhài-thâu-sio̍k?,1,no_spaces
+n_l4_v3_full_sugar,npc_017,Full syrup please.,全糖！,kài-siāuchinchiâu-ûn.,1,no_spaces
+n_l4_v3_greet,npc_017,Hey.,老板好！,HoÍh-hoÍh-kā-kā-kiò.Cryingoutloudly.HoÍh-hoÍh-kā-kā-kiò.大聲哭出來。Shoutingandcryingloudly.HoÍh-hoÍh-kā-kā-kiò.Cryingloudly.大吼大叫的哭聲HoÍh-hoÍh-kā-kā-kiò.大聲的哭聲HoÍh-hoÍh-kā-kā-kiò.呼呼喝喝的哭聲Loudlycryingoutinpain.HoÍh-hoÍh-kā-kā-kiò.大聲的,1,mojibake;no_spaces;too_long;han_in_poj
+n_l4_v3_half_sugar,npc_017,Half syrup please.,半糖！,"pòaⁿ-poechhìn-thâu,ha̍p-lí.",1,no_spaces
+n_l4_v3_mung_bean,npc_017,Mung bean please.,加绿豆！,"Môa-chî,môa-chî,chhian-lí-nāi-poa̍t,gâusiⁿ-thòaⁿ,kohkhahsīióng-kiāⁿ,hōÍlántē-kiûbān-sètobôhoân-lóchia̍hbôpn̄g.Môa-chîmôa-chî,môa-chîmôa-chî,môa-chîmôa-chî,môa-chîmôa-chî,môa-chîmôa-chî,môa-chîmôa-chî,môa-chîmôa-chî,môa-chîmôa-chî,môa-chîmôa-chî,môa-chîmôa-chî,môa-chîmôa-chî,môa-chîmôa-chî,môa-chîm",1,mojibake;no_spaces;too_long
+n_l4_v3_no_sugar,npc_017,No syrup please.,不要糖水！,nóÍ-suh-pàiⁿlî-si-thé-phoesòaⁿ.,1,mojibake;no_spaces
+n_l4_v3_red_bean,npc_017,Red bean please.,加红豆！,Âng-chhài-thâuchhiáⁿ.,1,no_spaces
+n_l4_v3_syrup_ask,npc_017,How much syrup would you like?,你要加多少糖水？,Líkámbehchia̍hthn̂g-á-koaⁿ?,1,no_spaces
+n_l4_v3_taro_ball,npc_017,Taro balls please.,加芋圆！,Tá-ló-pòÍ-sai--ah.Línkhahsè-hàn--êchiahtōa-hàn--ah.Líbē-hiáusiūⁿ--neh?,1,mojibake;no_spaces
+n_l4_v3_topping_ask,npc_017,"We have taro balls, red bean, and mung bean.",我们有芋圆、红豆还有绿豆！,"lánbehtèr-thô-koaⁿ,âng-tāu,kahmôa-chî.",1,no_spaces

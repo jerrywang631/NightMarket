@@ -1,0 +1,27 @@
+﻿node_id,old_poj,new_poj,status,seconds
+n_l0_complete,Tē-lêng-khò oân-sêng--ah!Lí sêng-kong bé-tio̍h lí tē-it ê Tâi-oân liāu-lí--ah!,Tē-lêng-khò oân-sêng--ah! Lí sêng-kong bé-tio̍h lí tē-it ê Tâi-oân liāu-lí--ah!,ok,2.1
+n_l0_pb_root,"chhiáⁿ chioh-mn̄g,che sī siáⁿ-mih?!","chhiáⁿ chioh-mn̄g, che sī siáⁿ-mih?!",ok,0.6
+n_l0_v1_no,lí it-tēng ài chhì khòaⁿ--māi!Tâi-oân ê kiau-ngō͘!,lí it-tēng ài chhì khòaⁿ--māi! Tâi-oân ê kiau-ngō͘!,ok,0.8
+n_l0_v1_tryone,Che sī ông-lâi-so͘h!Lí kám beh chia̍h-khòaⁿ-māi?,Che sī ông-lâi-so͘h! Lí kám beh chia̍h-khòaⁿ-māi?,ok,0.9
+n_l0_v1_yes,"Sī sī sī,góa liáu-kái,góa liáu-kái,góa liáu-kái,góa liáu-kái.","Sī sī sī, góa liáu-kái, góa liáu-kái, góa liáu-kái, góa liáu-kái.",ok,1.4
+n_l1_v1_price,"Gō͘ tè chi̍t ê,cha̍p-jī tè saⁿ ê.","Gō͘ tè chi̍t ê, cha̍p-jī tè saⁿ ê.",ok,0.6
+n_l1_v2_price,"Gō͘ tè chi̍t ê,cha̍p-jī tè saⁿ ê.","Gō͘ tè chi̍t ê, cha̍p-jī tè saⁿ ê.",ok,0.6
+n_l1_v3_price,"Gō͘ tè chi̍t ê,cha̍p-jī tè saⁿ ê.","Gō͘ tè chi̍t ê, cha̍p-jī tè saⁿ ê.",ok,0.6
+n_l2_v1_complete,Lâi!To-siā hō͘-thāi!,Lâi! To-siā hō͘-thāi!,ok,0.4
+n_l2_v2_order,Hó!Góa kā lí tēng chi̍t a̍p la̍k tè.,Hó! Góa kā lí tēng chi̍t a̍p la̍k tè.,ok,0.7
+n_l2_v4_complete,Lâi!To-siā!,Lâi! To-siā!,ok,0.4
+n_l3_v1_sauce_options,"gún ū goân-bī chiàu-sio chhò͘,hoa-koan-chhì-suh,ia̍h-sī Thài-kok tiⁿ-khó͘-chiùⁿ!","gún ū goân-bī chiàu-sio chhò͘, hoa-koan-chhì-suh, ia̍h-sī Thài-kok tiⁿ-khó͘-chiùⁿ!",ok,1.4
+n_l3_v1_vendor_inside,"o-á, ke-nn̄g,tāu-hū koh ū chhài-se!","o-á, ke-nn̄g, tāu-hū koh ū chhài-se!",ok,0.7
+n_l3_v2_explain,Che sī bah-iuⁿ!Tâi-oân thoân-thóng liāu-lí.,Che sī bah-iuⁿ! Tâi-oân thoân-thóng liāu-lí.,ok,0.9
+n_l3_v2_order,Thiaⁿ kah chiok te̍k-pia̍t--ê!Góa mā beh ài chi̍t ê.,Thiaⁿ kah chiok te̍k-pia̍t--ê! Góa mā beh ài chi̍t ê.,ok,1.1
+n_l3_v3_vendor_inside,"lāi-bīn ū bah-chàng,hê-á koh ū ló͘ nn̄g!","lāi-bīn ū bah-chàng, hê-á koh ū ló͘ nn̄g!",ok,1.0
+n_l3_v4_no_allergen,"liân hái-sán to bô, kan-na ū ti-bah,tāu-iû kah hiuⁿ-liāu.","liân hái-sán to bô, kan-na ū ti-bah, tāu-iû kah hiuⁿ-liāu.",ok,1.3
+n_l3_v5_has_allergen,"Tio̍h,lāi-té ū gû-bah.Pháiⁿ-sè!","Tio̍h, lāi-té ū gû-bah. Pháiⁿ-sè!",ok,0.7
+n_l3_v6_story,"tong-jiân--lo͘h,che sī chin chē kang-chok-jîn-lâng ài tòa ê tiám-sim.","tong-jiân--lo͘h, che sī chin chē kang-chok-jîn-lâng ài tòa ê tiám-sim.",ok,1.7
+n_l4_v1_complete,Hó--lah!Lí ê chin-chu lâi--ah!,Hó--lah! Lí ê chin-chu lâi--ah!,ok,1.0
+n_l4_v1_menu,Hoan-gêng!Lí beh siáⁿ-mih?,Hoan-gêng! Lí beh siáⁿ-mih?,ok,0.6
+n_l4_v1_size_ask,Góa beh chi̍t poe chin-chu lâi-thng.Chhiáⁿ-mn̄g ū siáⁿ-mih tōa-sòe?,Góa beh chi̍t poe chin-chu lâi-thng. Chhiáⁿ-mn̄g ū siáⁿ-mih tōa-sòe?,ok,1.5
+n_l4_v2_explain,"Hoan-gêng!Lán kin-á-ji̍t ê tāu-hū chin nńg--neh,lí beh ke chham siáⁿ-mih chhài?","Hoan-gêng! Lán kin-á-ji̍t ê tāu-hū chin nńg--neh, lí beh ke chham siáⁿ-mih chhài?",ok,1.7
+n_l4_v2_topping_ask,"gún ū âng-tāu,ō͘-á,hoan-be̍h kah sian-ko!","gún ū âng-tāu, ō͘-á, hoan-be̍h kah sian-ko!",ok,1.0
+n_l4_v3_explain,Hoan-gêng! Lán ê chhoah-peng chiâⁿ siau-iāng!Lí beh ke chham siáⁿ-mih liāu?,Hoan-gêng! Lán ê chhoah-peng chiâⁿ siau-iāng! Lí beh ke chham siáⁿ-mih liāu?,ok,1.3
+n_l4_v3_topping_ask,"gún ū ō͘-ko,âng-tāu kah le̍k-tāu!","gún ū ō͘-ko, âng-tāu kah le̍k-tāu!",ok,0.8
