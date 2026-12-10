@@ -10,9 +10,12 @@ import pytest
 from main import App
 
 
+TOKEN = "test-admin-token"
+
+
 @pytest.fixture(scope="module")
 def app():
-    app = App(mode=1, skip_models=True)
+    app = App(mode=1, skip_models=True, admin_token=TOKEN)
     app.run()  # builds the Flask app and routes; does not start the server
     return app
 
@@ -24,7 +27,8 @@ def client(app):
 
 def post(client, node_id, option_id):
     return client.post(f"/api/admin/options/{node_id}",
-                       json={"option_id": option_id, "option_text": "test", "feedback_type": "quiz"})
+                       json={"option_id": option_id, "option_text": "test", "feedback_type": "quiz"},
+                       headers={"Authorization": f"Bearer {TOKEN}"})
 
 
 def test_unknown_node_rejected(client, app):
