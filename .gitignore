@@ -26,3 +26,9 @@ Thumbs.db
 
 # lesson plans insert scripts
 #populate_lesson_*.py
+
+# Regeneration backups and local server logs
+research/**/*.db
+research/**/*.wav
+research/**/*.zip
+backend/*.log
