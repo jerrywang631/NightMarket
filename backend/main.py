@@ -640,6 +640,7 @@ class App:
                         "translation_HAN": d[0][3],
                         "translation_POJ": d[0][4],
                         "audio_src": audio_src,
+                        "speaker_type": self.dialogue_manager.get_speaker_type(node[0]),
                     }
             return jsonify(
                 {
@@ -712,6 +713,7 @@ class App:
                         "translation_POJ": d[0][4],
                         "audio_src": d[0][5],
                         "npc_id": d[0][6],
+                        "speaker_type": self.dialogue_manager.get_speaker_type(node_id),
                     },
                 }
             ), 200
@@ -730,6 +732,15 @@ class App:
 
             if dialogue_text is None:
                 return jsonify({"status": "error", "message": "dialogue required"}), 400
+            # Optional: who says the line. Callers that leave it out keep the stored value;
+            # empty clears it, and Unity then guesses from turn order.
+            speaker_type = body.get("speakerType")
+            if speaker_type is not None:
+                speaker_type = str(speaker_type).strip().upper()
+                if speaker_type not in ("PLAYER", "NPC", ""):
+                    return jsonify(
+                        {"status": "error", "message": "speakerType must be PLAYER, NPC or empty"}
+                    ), 400
             # Audio is generated from the POJ, so only a POJ change invalidates it.
             existing = self.dialogue_manager.get_dialogue(node_id)
             audio_path = ""
@@ -738,6 +749,8 @@ class App:
             result = self.dialogue_manager.update_dialogue(
                 node_id, dialogue_text, translation_HAN, translation_POJ, audio_path
             )
+            if speaker_type is not None:
+                self.dialogue_manager.set_speaker_type(node_id, speaker_type)
             return jsonify({"status": "success", "data": result}), 200
 
         @self.app.route("/api/admin/options/<node_id>", methods=["GET"])

@@ -130,6 +130,7 @@ function renderNode(node, depth, rendered) {
     const translationText = esc(dialogue.translation_HAN);
     const translationPOJ = esc(dialogue.translation_POJ);
     const nodeId = esc(node.node_id);
+    const speaker = dialogue.speaker_type || '';
 
     return `
         <div style="margin-left: ${margin}px;">
@@ -147,6 +148,14 @@ function renderNode(node, depth, rendered) {
                     </div>
                 </div>
                 <div class="node-content" id="node-${node.node_id}" onclick="event.stopPropagation()">
+                    <div style="margin-bottom: 8px;">
+                        <label style="display: block; font-size: 10px; color: var(--subtext); margin-bottom: 4px;">Speaker</label>
+                        <select id="speaker-${node.node_id}" class="input" onchange="autoSave('${node.node_id}')">
+                            <option value="" ${speaker === '' ? 'selected' : ''}>Not set (Unity guesses from turn order)</option>
+                            <option value="NPC" ${speaker === 'NPC' ? 'selected' : ''}>NPC: the vendor says it</option>
+                            <option value="PLAYER" ${speaker === 'PLAYER' ? 'selected' : ''}>PLAYER: the player says it (echo line)</option>
+                        </select>
+                    </div>
                     <div style="margin-bottom: 8px;">
                         <label style="display: block; font-size: 10px; color: var(--subtext); margin-bottom: 4px;">Dialogue</label>
                         <textarea id="dialogue-${node.node_id}" class="input" rows="2" oninput="autoSave('${node.node_id}')" placeholder="Enter dialogue...">${dialogue.dialogue || ''}</textarea>
@@ -284,8 +293,9 @@ async function saveDialogue(nodeId) {
     const dialogue = document.getElementById('dialogue-' + nodeId).value;
     const translationHAN = document.getElementById('translation-' + nodeId + '-HAN').value;
     const translationPOJ = document.getElementById('translation-' + nodeId + '-POJ').value;
+    const speakerType = document.getElementById('speaker-' + nodeId)?.value;
     expandedNodes.add(nodeId);
-    await API.dialogue.updateDialogue(nodeId, { dialogue, translationHAN, translationPOJ });
+    await API.dialogue.updateDialogue(nodeId, { dialogue, translationHAN, translationPOJ, speakerType });
     loadDialogueTree();
 }
 
@@ -297,9 +307,10 @@ async function autoSave(nodeId) {
         const dialogue = document.getElementById('dialogue-' + nodeId).value;
         const translationHAN = document.getElementById('translation-' + nodeId + '-HAN').value;
         const translationPOJ = document.getElementById('translation-' + nodeId + '-POJ').value;
+        const speakerType = document.getElementById('speaker-' + nodeId)?.value;
 
         try {
-            await API.dialogue.updateDialogue(nodeId, { dialogue, translationHAN, translationPOJ });
+            await API.dialogue.updateDialogue(nodeId, { dialogue, translationHAN, translationPOJ, speakerType });
             statusEl.textContent = 'Saved';
             setTimeout(() => { if (statusEl.textContent === 'Saved') statusEl.textContent = ''; }, 2000);
         } catch (e) {
