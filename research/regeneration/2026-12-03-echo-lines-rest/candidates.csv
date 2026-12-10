@@ -1,0 +1,27 @@
+﻿option_id,echo_node,new_node,english,simplified,traditional,poj_new,poj_option_now,poj_echo_now,status,seconds
+o_l0_v1_002,n_l0_v1_no_thanks,yes,No thank you.,不用了，谢谢。,不用了，謝謝。,"M̄-bián--lah, to-siā.",,,ok,49.6
+o_l0_v1_003,n_l0_v1_will_try,yes,"Okay, I will try one.",好，我试一个。,好，我試一個。,"Hó, góa chhì chi̍t ê.",,,ok,47.5
+o_l0_v1_004,n_l0_v1_one,yes,One please.,我要一个。,我要一個。,Góa beh chi̍t ê.,Góa beh chi̍t ê.,,ok,37.0
+o_l0_v1_005,n_l0_v1_two,yes,Two please.,我要两个。,我要兩個。,Góa beh nn̄g ê.,,,ok,39.8
+o_l0_v1_006,n_l0_v1_three,yes,Three please.,我要三个。,我要三個。,Góa beh saⁿ ê.,,,ok,38.8
+o_l1_v1_002,n_l1_v1_take_one,yes,I'll take one.,我要一个。,我要一個。,Góa beh chi̍t ê.,Góa beh chi̍t ê.,,ok,37.0
+o_l1_v1_003,n_l1_v1_take_three,yes,I'll take three.,我要三个。,我要三個。,Góa beh saⁿ ê.,,,ok,38.8
+o_l1_v2_002,n_l1_v2_take_one,yes,I'll take one.,我要一个。,我要一個。,Góa beh chi̍t ê.,Góa beh chi̍t ê.,,ok,37.0
+o_l1_v2_003,n_l1_v2_take_three,yes,I'll take three.,我要三个。,我要三個。,Góa beh saⁿ ê.,,,ok,38.8
+o_l1_v3_002,n_l1_v3_take_one,yes,I'll take one.,我要一个。,我要一個。,Góa beh chi̍t ê.,Góa beh chi̍t ê.,,ok,37.0
+o_l1_v3_003,n_l1_v3_take_three,yes,I'll take three.,我要三个。,我要三個。,Góa beh saⁿ ê.,,,ok,38.8
+o_l2_v3_002,n_l2_v3_why_hsinchu,yes,That's such a moving story. Why is Hsinchu in the name?,太感人了。为什么叫新竹贡丸？,太感人了。為什麼叫新竹貢丸？,Thài kám-tōng--neh. Sī-án-chóaⁿ kiò Sin-tek ko-oân?,Thài kám-tōng--neh. Sī-án-chóaⁿ kiò Sin-tek kòng-oân?,,ok,92.6
+o_l2_v3_003,n_l2_v3_whatis,yes,What is this?,这是什么？,這是什麼？,Che sī siáⁿ-mih?,Che sī siáⁿ-mih?,,ok,48.4
+o_l2_v3_004,n_l2_v3_story_ask,yes,Is there a story behind it?,这背后有故事吗？,這背後有故事嗎？,Che pōe-āu ū kò͘-sū--bô?,Che pōe-āu ū kò͘-sū--bô?,,ok,80.8
+o_l2_v3_005,n_l2_v3_take_one,yes,It's delicious! I will take one.,好好吃！我要一份。,好好吃！我要一份。,Hó-hó chia̍h! Góa beh chi̍t tè.,Chin hó-chia̍h! Góa beh chi̍t hūn.,,ok,72.5
+o_l3_v1_001,n_l3_v1_which_sauce,yes,Which sauce do you have?,有哪些酱？,有哪些醬？,ū siáⁿ-mih chiùⁿ?,,,ok,56.0
+o_l3_v1_002,n_l3_v1_original,no,Original sauce please!,原味照烧酱！,原味照燒醬！,Goân-bī chiàu sio chhò͘!,Goân-bī chiàu sio chhò͘!,Goân-bī chiàu sio chhò͘!,ok,70.7
+o_l3_v1_003,n_l3_v1_wasabi,no,Wasabi please!,哇沙米！,哇沙米！,O͘-bah-sáng!,O͘-bah-sáng!,O͘-bah-sáng!,ok,45.3
+o_l3_v1_004,n_l3_v1_thai_chili,no,Thai sweet chili sauce please!,泰式甜辣酱！,泰式甜辣醬！,Thài-se ê tiⁿ-chhò͘!,Thài-se ê tiⁿ-chhò͘!,Thài-se ê tiⁿ-chhò͘!,ok,58.7
+o_l4_v2_001,n_l4_v2_red_bean,no,Red bean please!,加红豆！,加紅豆！,ka âng-tāu!,ka âng-tāu!,Kaâi âng-tāu! Jiân-āu ke pàng chi̍t-kóa thn̂g-chúi!,ok,37.4
+o_l4_v2_002,n_l4_v2_taro,no,Taro please!,加芋头！,加芋頭！,ka ō͘-á!,,Ka ō͘-á! Jiân-āu khah chió pàng tām-sám thn̂g-chúi!,ok,37.1
+o_l4_v2_003,n_l4_v2_peanut,no,Peanut please.,加花生！,加花生！,ka hô͘-sîn!,ka hô͘-sîn!,ka hô͘-sîn!,ok,38.7
+o_l4_v2_004,n_l4_v2_grass_jelly,no,Grass jelly please.,加仙草！,加仙草！,ka-sian-chháu!,ka-sian-chháu!,ka-sian-chháu!,ok,43.0
+o_l4_v3_004,n_l4_v3_no_sugar,no,No syrup please.,不要糖水！,不要糖水！,Mài kā góa phòng-siau!,,Mài kā góa phòng-siau!,ok,57.9
+o_l4_v3_005,n_l4_v3_half_sugar,no,Half syrup please.,半糖！,半糖！,pòaⁿ-thn̂g!,pòaⁿ-thn̂g!,pòaⁿ-thn̂g!,ok,40.3
+o_l4_v3_006,n_l4_v3_full_sugar,no,Full syrup please.,全糖！,全糖！,choân-thn̂g!,choân-thn̂g!,choân-thn̂g!,ok,37.0
