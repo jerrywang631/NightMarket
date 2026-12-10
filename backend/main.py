@@ -6,6 +6,7 @@ import re
 from flask import Flask, request, jsonify, send_from_directory
 from flask_cors import CORS
 
+from admin_auth import install_admin_auth
 from managers.dialogue_manager import (
     AUDIO_DIR,
     Dialogue_Manager,
@@ -28,9 +29,13 @@ except ImportError:
 
 
 class App:
-    def __init__(self, mode=2, skip_models=False):
+    def __init__(self, mode=2, skip_models=False, admin_token=None, allow_open_admin=False):
+        """admin_token overrides ADMIN_TOKEN; allow_open_admin leaves the admin API
+        open when no token is set (local runs only, see admin_auth.py)."""
         self.mode = mode
         self.skip_models = skip_models
+        self.admin_token = admin_token
+        self.allow_open_admin = allow_open_admin
         self.dialogue_manager = None
         self.vendor_manager = None
         self.challenge_manager = None
@@ -59,6 +64,7 @@ class App:
 
         self.app = Flask(import_name="Hokkien Game")
         CORS(self.app)
+        install_admin_auth(self.app, self.admin_token, self.allow_open_admin)
 
     def create_endpoints(self):
         print("\nStarting Flask app...")
@@ -75,57 +81,6 @@ class App:
                 },
                 "preferred_language": "hokkien",
             }
-        }
-
-        MOCK_USER_INVENTORY = {
-            "u123": {
-                "user_id": "u123",
-                "active_challenge_id": "c001",
-                "inventory": [
-                    {
-                        "item_id": "item_apple",
-                        "challenge_id": "c001",
-                        "acquired_at": "2026-03-19T20:00:00Z",
-                    },
-                    {
-                        "item_id": "item_peanut",
-                        "challenge_id": "c001",
-                        "acquired_at": "2026-03-19T20:05:00Z",
-                    },
-                ],
-            },
-            "u_4eaab2a1": {
-                "user_id": "u_4eaab2a1",
-                "active_challenge_id": "c_mock_01",
-                "inventory": [
-                    {
-                        "item_id": "item_noodle",
-                        "challenge_id": "c_mock_01",
-                        "acquired_at": "2026-03-19T20:10:00Z",
-                    },
-                    {
-                        "item_id": "item_soup",
-                        "challenge_id": "c_mock_01",
-                        "acquired_at": "2026-03-19T20:11:00Z",
-                    },
-                ],
-            },
-        }
-
-        DEFAULT_MOCK_INVENTORY = {
-            "active_challenge_id": "c_mock_01",
-            "inventory": [
-                {
-                    "item_id": "item_noodle",
-                    "challenge_id": "c_mock_01",
-                    "acquired_at": "2026-03-19T20:10:00Z",
-                },
-                {
-                    "item_id": "item_soup",
-                    "challenge_id": "c_mock_01",
-                    "acquired_at": "2026-03-19T20:11:00Z",
-                },
-            ],
         }
 
         @self.app.route("/api/v1/user/<user_id>/stats", methods=["GET"])
@@ -547,25 +502,8 @@ class App:
         @self.app.route("/api/v1/user/<user_id>/inventory", methods=["GET"])
         def get_user_inventory(user_id):
             """Returns user's full inventory and active challenge. Called on login to restore session."""
+            # A player with no rows gets an empty backpack, never sample items.
             inventory = self.challenge_manager.get_user_inventory(user_id)
-
-            # Temporary mock fallback: return hard-coded inventory when no DB data exists.
-            no_db_data = (
-                inventory.get("active_challenge_id") is None
-                and len(inventory.get("inventory", [])) == 0
-            )
-            if no_db_data:
-                inventory = MOCK_USER_INVENTORY.get(
-                    user_id,
-                    {
-                        "user_id": user_id,
-                        "active_challenge_id": DEFAULT_MOCK_INVENTORY[
-                            "active_challenge_id"
-                        ],
-                        "inventory": DEFAULT_MOCK_INVENTORY["inventory"],
-                    },
-                )
-
             return jsonify(
                 {"status": "success", "data": inventory, "meta": {"processTimeMS": 123}}
             ), 200
@@ -1137,7 +1075,8 @@ if __name__ == "__main__":
         if skip_input in ("y", "yes", "1"):
             skip_models = True
 
-    local_app = App(mode, skip_models=skip_models)
+    # Without ADMIN_TOKEN the admin API stays open here, on your own machine only.
+    local_app = App(mode, skip_models=skip_models, allow_open_admin=True)
     local_app.create_app()
     local_app.create_endpoints()
     local_app.run_local()

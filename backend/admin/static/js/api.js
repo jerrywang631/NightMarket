@@ -1,10 +1,43 @@
+// The admin API needs the server's ADMIN_TOKEN. It is asked for on the first
+// refused request and kept for this browser tab only (sessionStorage).
+const ADMIN_TOKEN_KEY = 'nightmarket.adminToken';
+
+function readAdminToken() {
+    try { return sessionStorage.getItem(ADMIN_TOKEN_KEY) || ''; } catch (e) { return ''; }
+}
+
+function storeAdminToken(token) {
+    try {
+        if (token) sessionStorage.setItem(ADMIN_TOKEN_KEY, token);
+        else sessionStorage.removeItem(ADMIN_TOKEN_KEY);
+    } catch (e) { /* storage blocked: the token is asked for again next time */ }
+}
+
 const API = {
-    async request(method, url, data = null) {
-        const options = { method, headers: { 'Content-Type': 'application/json' } };
+    async send(method, url, data, token) {
+        const headers = { 'Content-Type': 'application/json' };
+        if (token) headers['Authorization'] = 'Bearer ' + token;
+        const options = { method, headers };
         if (data) options.body = JSON.stringify(data);
         const res = await fetch(url, options);
-        const json = await res.json();
-        if (!res.ok) throw new Error(json.message || json.error);
+        let json = {};
+        try { json = await res.json(); } catch (e) { /* non-JSON error page */ }
+        return { res, json };
+    },
+
+    async request(method, url, data = null) {
+        let token = readAdminToken();
+        let { res, json } = await API.send(method, url, data, token);
+        if (res.status === 401) {
+            storeAdminToken('');
+            token = (window.prompt(token ? 'Admin token was refused. Enter the admin token:' : 'Enter the admin token:') || '').trim();
+            if (token) {
+                storeAdminToken(token);
+                ({ res, json } = await API.send(method, url, data, token));
+                if (res.status === 401) storeAdminToken('');
+            }
+        }
+        if (!res.ok) throw new Error(json.message || json.error || `HTTP ${res.status}`);
         return json;
     },
 

@@ -7,6 +7,9 @@ services:
     envVars:
       - key: DATABASE_URL
         sync: false
+      # Shared token for the admin API (/api/admin/*); without it the admin API is closed.
+      - key: ADMIN_TOKEN
+        sync: false
       - key: PYTHON_VERSION
         value: "3.11"
       - key: RUN_MODE
