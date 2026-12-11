@@ -1,0 +1,181 @@
+﻿sheet row,kind,id,English,HAN now,POJ now,HAN reviewer,POJ reviewer,HAN new,POJ new,note
+5,node,n_l0_pb_root,"Excuse me, what is this?!",請借問，這是啥物？！,"chhiáⁿ chioh-mn̄g, che sī siáⁿ-mih?!",請借問，這是啥物？！,"Chhiáⁿ chioh-mn̄g, che sī siáⁿ-mih?!",請借問，這是啥物？！,"Chhiáⁿ chioh-mn̄g, che sī siáⁿ-mih?!",
+6,node,n_l0_pb_answer,This is pineapple cake.,這是鳳梨酥。,Che sī ông-lâi-so͘.,這是鳳梨酥。,Che sī ōng-lâi-so͘.,這是鳳梨酥。,Che sī ōng-lâi-so͘.,
+7,node,n_l0_pb_where,Where did you buy it?,佗位買著的？,Tó-ūi bé--ê?,佗位買著的？,Tó-ūi bé-tio̍h--ê?,佗位買著的？,Tó-ūi bé-tio̍h--ê?,
+8,node,n_l0_pb_point,Over there at that stall!,彼爿的擔仔位，,"hit pêng ê tàⁿ-á-ūi,",佇彼爿的擔仔遐！,Tī hit-pêng ê tàⁿ-á hia!,佇彼爿的擔仔遐！,Tī hit-pêng ê tàⁿ-á hia!,
+9,node,n_l0_v1_greet,Hi.,你好。,Lí hó.,你好。,Lí-hó.,你好。,Lí-hó.,
+10,node,n_l0_v1_whatis,"Excuse me, what is this?",歹勢，這是啥？,"Pháiⁿ-sè, che sī siáⁿ?",歹勢，這是啥物？,"Pháiⁿ-sè, che sī siáⁿ-mih?",歹勢，這是啥物？,"Pháiⁿ-sè, che sī siáⁿ-mih?",
+11,node,n_l0_v1_tryone,This is pineapple cake! Would you like to try one?,这是凤梨酥！你要不要试吃看看？,Che sī ông-lâi-so͘h! Lí kám beh chia̍h-khòaⁿ-māi?,這是王梨酥！你欲試食看覓無？,Che sī ōng-lâi-so͘! Lí beh chhì-chia̍h khòaⁿ-māi bô?,這是王梨酥！你欲試食看覓無？,Che sī ōng-lâi-so͘! Lí beh chhì-chia̍h khòaⁿ-māi bô?,
+12,node,n_l0_v1_yes,Yes please!,好啊！,Hó--lah!,好，麻煩你！,"Hó, mâ-hoân--lí!",好，麻煩你！,"Hó, mâ-hoân--lí!",same line as o_l0_v1_001
+12,option,o_l0_v1_001,Yes please!,,Hó--lah!,好，麻煩你！,"Hó, mâ-hoân--lí!",好，麻煩你！,"Hó, mâ-hoân--lí!",
+13,node,n_l0_v1_no,You must try it! It is Taiwan's pride!,你一定要试试看！台湾的骄傲！,lí it-tēng ài chhì khòaⁿ--māi! Tâi-oân ê kiau-ngō͘!,你定著愛試看覓！這是台灣的驕傲！,Lí tiāⁿ-tio̍h ài chhì khòaⁿ-māi! Che sī Tâi-oân ê kiau-ngō͘!,你定著愛試看覓！這是台灣的驕傲！,Lí tiāⁿ-tio̍h ài chhì khòaⁿ-māi! Che sī Tâi-oân ê kiau-ngō͘!,
+14,node,n_l0_v1_howmany,How many would you like?,你要几个？,Lí beh kúi ê?,你欲愛幾个？,Lí beh ài kúi ê?,你欲愛幾个？,Lí beh ài kúi ê?,
+16,node,n_l0_v1_purchase,Here you go! Enjoy!,来，请慢用！,"Lâi, chhiáⁿ bān-ēng!",來，請！,"Lâi, chhiáⁿ!",來，請！,"Lâi, chhiáⁿ!",
+18,node,n_l0_complete,Lesson 0 Complete! You have successfully bought your first Taiwanese snack! Unlocked: Lesson 1 – Ordering Street Snacks.,第零课完成！你成功买到了你的第一个台湾小吃！,Tē-lêng-khò oân-sêng--ah! Lí sêng-kong bé-tio̍h lí tē-it ê Tâi-oân liāu-lí--ah!,第零課到這煞矣！你有影買著你的頭一項點心矣！,Tē lêng khò kà chia sòa--ah! Lí ū-iáⁿ bóe-tio̍h lí ê thâu chi̍t hāng tiám-sim--ah!,第零課到這煞矣！你有影買著你的頭一項點心矣！,Tē lêng khò kà chia sòa--ah! Lí ū-iáⁿ bé-tio̍h lí ê thâu chi̍t hāng tiám-sim--ah!,accent made consistent with the other lines (bóe)
+19,node,n_l1_v1_greet,"Hello, how can i help you?",你好，我能不能幫你什麼？,"Lí hó, góa kám ē-tàng kā lí tàu-saⁿ-kāng?",你好，欲愛啥物無？,"Lí-hó, beh ài siáⁿ-mih--bô?",你好，欲愛啥物無？,"Lí-hó, beh ài siáⁿ-mih--bô?",
+20,node,n_l1_v1_whatis,"Excuse me, what is this?",请问这是什么？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,
+21,node,n_l1_v1_explain,This is fried sweet rice cake!,這是菜脯粿！,Che sī chhài-pó͘-kóe!,這是菜頭粿！,Che sī chhài-thâu-kóe!,這是白糖粿！,Che sī pe̍h-thn̂g-kóe!,the item is 白糖粿 (pe̍h-thn̂g-kóe); 菜脯粿 and 菜頭粿 are radish cakes
+22,option,o_l1_v1_001,How do you sell this?,,Chit khoán mi̍h-kiāⁿ beh án-chóaⁿ bē--leh?,按怎賣？,Án-chóaⁿ bē?,怎賣？,Chóaⁿ bōe?,"short form and bōe, as in the Level 1 quiz (Chóaⁿ bōe?)"
+23,node,n_l1_v1_howsold,How do you sell this?,怎么卖？,Ná bē?,按怎賣？,Án-chóaⁿ bē?,怎賣？,Chóaⁿ bōe?,"short form and bōe, as in the Level 1 quiz (Chóaⁿ bōe?)"
+24,node,n_l1_v1_price,$5 for one or $12 for three.,五箍一个或十二箍三个。,"Gō͘ kho͘ chi̍t ê, á-sī cha̍p-jī kho͘ saⁿ ê.",一个五箍，三个算你十二箍。,"Chi̍t ê gō͘ kho͘, saⁿ ê sǹg lícha̍p-jī kho͘.",一个五箍，三个算你十二箍。,"Chi̍t ê gō͘ kho͘, saⁿ ê sǹg lí cha̍p-jī kho͘.",typo: lícha̍p-jī
+26,node,n_l1_v1_complete,Here you go! Enjoy!,来，请慢用！,"Lâi, chhiáⁿ bān-ēng!",來，請慢用！,"Lâi, chhiáⁿ bān-iōng!",來，請慢用！,"Lâi, chhiáⁿ bān-iōng!",
+27,node,n_l1_v2_greet,Hello!,你好！,Lí hó!,頭家好！,Thâu-ke hó!,頭家好！,Thâu-ke hó!,
+28,node,n_l1_v2_whatis,"Excuse me, what is this?",请问这是什么？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,
+29,node,n_l1_v2_explain,This is red bean pancake!,这是红豆饼！,Che sī âng-tāu-piáⁿ!,這是紅豆餅！,Che sī âng-tāu-piáⁿ!,這是紅豆餅！,Che sī âng-tāu-piáⁿ!,
+30,option,o_l1_v2_001,How do you sell this?,,Chit khoán mi̍h-kiāⁿ beh án-chóaⁿ bē--leh?,按怎賣？,Án-chóaⁿ bē?,怎賣？,Chóaⁿ bōe?,"short form and bōe, as in the Level 1 quiz (Chóaⁿ bōe?)"
+31,node,n_l1_v2_howsold,How do you sell this?,怎么卖？,Ná bē?,按怎賣？,Án-chóaⁿ bē?,怎賣？,Chóaⁿ bōe?,"short form and bōe, as in the Level 1 quiz (Chóaⁿ bōe?)"
+32,node,n_l1_v2_price,$5 for one or $12 for three.,五箍一个或十二箍三个。,"Gō͘ kho͘ chi̍t ê, á-sī cha̍p-jī kho͘ saⁿ ê.",一粒五箍，三粒十二箍。,"Chi̍t lia̍p  gō͘ kho͘, saⁿ lia̍p cha̍p-jī kho͘.",一粒五箍，三粒十二箍。,"Chi̍t lia̍p gō͘ kho͘, saⁿ lia̍p cha̍p-jī kho͘.",double space
+34,node,n_l1_v2_complete,Here you go.,来，请慢用！,"Lâi, chhiáⁿ bān-ēng!",你的來矣！,Lí ê lâi--ah!,你的來矣！,Lí ê lâi--ah!,
+35,node,n_l1_v3_greet,Hello!,你好！,Lí hó!,頭家好！,Thâu-ke hó!,頭家好！,Thâu-ke hó!,
+36,node,n_l1_v3_whatis,What is this?,请问这是什么？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,
+37,node,n_l1_v3_explain,This is sweet potato balls!,这是地瓜球！,Che sī han-chî-kiû!,這是番薯球！,Che sī han-chî-kiû!,這是番薯球！,Che sī han-chî-kiû!,
+38,option,o_l1_v3_001,How do you sell this?,,Chit khoán mi̍h-kiāⁿ beh án-chóaⁿ bē--leh?,按怎賣？,Án-chóaⁿ bē?,怎賣？,Chóaⁿ bōe?,"short form and bōe, as in the Level 1 quiz (Chóaⁿ bōe?)"
+39,node,n_l1_v3_howsold,How do you sell this?,怎么卖？,Ná bē?,按怎賣？,Án-chóaⁿ bē?,怎賣？,Chóaⁿ bōe?,"short form and bōe, as in the Level 1 quiz (Chóaⁿ bōe?)"
+40,node,n_l1_v3_price,$5 for one or $12 for three.,五箍一个或十二箍三个。,"Gō͘ kho͘ chi̍t ê, á-sī cha̍p-jī kho͘ saⁿ ê.",一個五箍，三個十二箍。,"Chi̍t ê gō͘ kho͘, saⁿ ê cha̍p-jī kho͘.",一個五箍，三個十二箍。,"Chi̍t ê gō͘ kho͘, saⁿ ê cha̍p-jī kho͘.",
+42,node,n_l1_v3_complete,Here you go! Enjoy!,来，请慢用！,"Lâi, chhiáⁿ bān-ēng!",來，請慢用！,"Lâi, chhiáⁿ bān-iōng!",來，請慢用！,"Lâi, chhiáⁿ bān-iōng!",
+43,node,n_l2_v1_greet,Hello!,你好！,Lí hó!,頭家你好！,Thâu-ke lú hó!,頭家你好！,Thâu-ke lí hó!,typo: lú
+44,node,n_l2_v1_howmuch,How much is this?,这个多少钱？,Chit ê kúi-chîⁿ?,這偌濟錢？,Che lōa-chōe chîⁿ?,這偌濟錢？,Che gōa-chē chîⁿ?,accent made consistent with the other lines (lōa-chōe)
+45,node,n_l2_v1_price,$6 for one.,一个卖六箍。,Chi̍t ê bē la̍k kho͘.,一個六箍。,Chi̍t ê la̍k kho͘.,一個六箍。,Chi̍t ê la̍k kho͘.,
+46,node,n_l2_v1_order,"I will take two then, thank you.",来两个吧，谢谢。,"Lâi nn̄g ê--lah, to-siā.",按呢我欲兩個，多謝。,"Án-ne góa beh nn̄g ê, to-siā.",按呢我欲兩個，多謝。,"Án-ne góa beh nn̄g ê, to-siā.",
+47,node,n_l2_v1_complete,Here you go! Thank you for your support!,来！谢谢惠顾！,Lâi! To-siā hō͘-thāi!,來！多謝喔！,Lâi! To-siā--o͘h!,來！多謝喔！,Lâi! To-siā--o͘h!,
+49,node,n_l2_v2_howmuch,How much is this?,「偌濟是這？」,“Lōa chē sī chit?”,這偌濟錢？,Che lōa-chōe chîⁿ?,這偌濟錢？,Che gōa-chē chîⁿ?,accent made consistent with the other lines (lōa-chōe)
+50,node,n_l2_v2_original,Original price is $7 each.,原本一个七箍。,Goân-pún chi̍t ê chhit kho͘.,原底是一个七箍。,"Goân-tóe sī chi̍t hê, chhit kho͘.",原底是一个七箍。,Goân-té sī chi̍t ê chhit kho͘.,"accent made consistent with the other lines (tóe, hê); stray comma"
+51,node,n_l2_v2_discount,"But if you buy a box of six, there is a 30% discount!",但你若買一盒六，有三成折扣！,"M̄-koh lí nā bé chi̍t a̍p la̍k, ū saⁿ siâⁿ khàu-pôaⁿ!",毋過你若買六粒一盒，有拍七折！,"M̄-koh lí nā bóe la̍k lia̍p chi̍t a̍h, ū phah chhit-chiat!",毋過你若買六粒一盒，有拍七折！,"M̄-koh lí nā bé la̍k lia̍p chi̍t a̍p, ū phah chhit-chiat!",accent made consistent with the other lines (bóe); 盒 is a̍p
+52,node,n_l2_v2_order,Great! I will take a box of six please.,好！我共你訂一盒六塊。,Hó! Góa kā lí tēng chi̍t a̍p la̍k tè.,好！按呢我買一盒六个。,"Hó! Án-né góa bóe chi̍t a̍h, la̍k hê.",好！按呢我買一盒六个。,Hó! Án-ne góa bé chi̍t a̍p la̍k ê.,"accent made consistent with the other lines (bóe, hê); 盒 is a̍p; án-ne as elsewhere"
+53,node,n_l2_v2_complete,Here you go!,來唷！,Lâi--ah!,來唷！生理興旺！,Lâi--iō! Seng-lí heng-ōng!,來喔！,Lâi--o͘h!,"dropped 生理興旺: that is the player's blessing in the next line, not the vendor's"
+55,node,n_l2_v3_greet,Would you like to try some? We have a deal today!,要试吃吗？今天有做活动！,Beh chia̍h-bô? Kin-á-ji̍t ū oa̍h-tāng!,欲試食無？今仔日咧做活動，買有較俗！,"Beh chhì-chia̍h bô? Kin-á-ji̍t teh chò hoa̍t-tōng! Bé, ū khah sio̍k!",欲試食無？今仔日咧做活動，買有較俗！,"Beh chhì-chia̍h--bô? Kin-á-ji̍t teh chò hoa̍t-tōng, bé ū khah sio̍k!",punctuation to match the HAN
+56,node,n_l2_v3_bogo,We have a buy one get one free deal today!,今天买一送一！,Kin-á-ji̍t bé chi̍t tō͘ sàng chi̍t tō͘!,今仔日買一件送一件！,"Kin-á-ji̍t bé chi̍t-kiāⁿ, sàng chi̍t-kiāⁿ!",今仔日買一件送一件！,"Kin-á-ji̍t bé chi̍t-kiāⁿ, sàng chi̍t-kiāⁿ!",
+57,option,o_l2_v3_001,"Yes, I will try some!",好，我试一点！,"Hó, góa chhì chi̍t-tiám!",好，我來試看！,"Hó, góa lâi chhì--khoàiⁿ!",好，我來試看！,"Hó, góa lâi chhì--khòaⁿ!",khoàiⁿ is not POJ; 看 is khòaⁿ
+58,node,n_l2_v3_try,"Yes, I will try some!",好，我试一点！,"Hó, góa chhì chi̍t-tiám!",好，我來試看！,"Hó, góa lâi chhì--khoàiⁿ!",好，我來試看！,"Hó, góa lâi chhì--khòaⁿ!",khoàiⁿ is not POJ; 看 is khòaⁿ
+60,node,n_l2_v3_explain,"This is Hsinchu pork ball, made from pork beaten into a paste.",这是新竹贡丸，用猪肉捶成肉泥做的。,"Che sī Sin-tek kòng-oân, iōng ti-bah tùi--leh chò--ê.",這是新竹貢丸，是共豬肉摃甲成糊了後捏做丸仔的。貢丸个「貢」，聽講是對台灣話的「摃」來的。,"Che sī Sin-tek kòng-oân, sī kā ti-bah kòng kà chiâⁿ kô͘ liáu-āu liap chò oân-á. Kòng-oân ê “kòng”, thiaⁿ-kóng, sī tùi Tâi-oân-ōe ê “kòng” lâi--ê.",這是新竹貢丸，是共豬肉摃甲成糊了後捏做丸仔的。,"Che sī Sin-tek kòng-oân, sī kā ti-bah kòng kà chiâⁿ kô͘ liáu-āu liap chò oân-á--ê.",the reviewer merged two lines; the name's origin goes to n_l2_v3_name
+61,node,n_l2_v3_name,"The name comes from the Hokkien word 摃 (kòng), ""to beat"".",名字来自台语的“摃”，就是捶打的意思。,"Hō-miâ sī ùi Tâi-gí ê “kòng” lâi--ê, tio̍h sī kòng-thûi ê ì-sù.",,,貢丸的「貢」，聽講是對台灣話的「摃」來的。,"Kòng-oân ê “kòng”, thiaⁿ-kóng sī tùi Tâi-oân-ōe ê “kòng” lâi--ê.",second half of the reviewer's merged row 60
+64,node,n_l2_v3_like,It is said a devoted son in Fujian made it for his blind mother.,据说是福建一位孝子为盲眼的母亲做的。,Thiaⁿ-kóng sī Hok-kiàn chi̍t ūi iú-hàu kiáⁿ ūi sit-bêng ê lāu-bú chò--ê.,當然會使！新竹貢丸的後壁是有歷史的，據講是明代一個福建的孝子，為著伊青盲的老母發明的肉丸，到清代才傳來台灣。,"Tong-jiân ē-sái! Sin-tek kòng-oân ê āu-piah sī ū le̍k-sú ê, kù-kóng sī Bêng-tāi chi̍t ê Hok-kiàn ê hàu-chú, ūi-tio̍h i chhiⁿ-mê ê lāu-bú hoat-bêng ê bah-oân, kàu Chheng-tāi chiah thoân lâi Tâi-oân.",據講是福建一个孝子，為著伊青盲的老母發明的肉丸。,"Kù-kóng sī Hok-kiàn chi̍t ê hàu-chú, ūi-tio̍h i chhiⁿ-mê ê lāu-bú hoat-bêng ê bah-oân.","the reviewer merged two lines; dropped 當然會使 (answers 'can I', not 'is there a story') and 明代 (not in the English)"
+65,node,n_l2_v3_story2,It was brought to Taiwan during the Qing dynasty.,清代传到了台湾。,Chheng-tiâu thoân kàu Tâi-oân.,,,到清代才傳來台灣。,Kàu Chheng-tāi chiah thoân lâi Tâi-oân.,second half of the reviewer's merged row 64
+67,node,n_l2_v3_order,Because Hsinchu pork balls are the most famous in Taiwan!,因为新竹的贡丸最出名！,In-ūi Sin-tek ê kòng-oân siōng chhut-miâ!,因為新竹遐的貢丸上出名！,In-ūi Sin-tek hia ê kòng-oân siōng chhut-miâ!,因為新竹遐的貢丸上出名！,In-ūi Sin-tek hia ê kòng-oân siōng chhut-miâ!,
+71,node,n_l2_v3_complete,Here you go and here is your free one too!,来！这是你的，买一送一！,"Lâi! Che sī lí ê, bé chi̍t-kóaⁿ sàng--chi̍t-kóaⁿ!",來！這你的，啊閣送你一個！,"Lâi! Che lí hê, ah koh sàng lí chi̍t hê!",來！這你的，啊閣送你一個！,"Lâi! Che lí ê, ah koh sàng lí chi̍t ê!",accent made consistent with the other lines (hê)
+72,node,n_l2_v4_greet,Greetings.,你好。,Lí hó.,頭家好！,Thâu-ke hó!,頭家好！,Thâu-ke hó!,
+73,node,n_l2_v4_howmuch,How much is this?,这个多少钱？,Chit ê kúi-chîⁿ?,這偌濟錢？,Che gōa-chē chîⁿ?,這偌濟錢？,Che gōa-chē chîⁿ?,
+74,node,n_l2_v4_price,8 dollars for one.,一个卖八箍。,Chi̍t ê bē peh kho͘.,一個八箍。,Chi̍t ê peh kho͘.,一個八箍。,Chi̍t ê peh kho͘.,
+76,node,n_l2_v4_bargain,Can it be a little cheaper?,可以便宜点吗？,ē-sái khah sio̍k--chi̍t-tiám-á--bô?,敢會使較俗一點仔？,Kám ē-sái khah sio̍k chi̍t-tiám-á?,敢會使較俗一點仔？,Kám ē-sái khah sio̍k chi̍t-tiám-á?,
+77,node,n_l2_v4_reject,"Sorry, I cannot. This is already the best price.",不行，这已经是最便宜的价格了！,"Bē-sái--lah, che í-keng sī siōng sio̍k ê kè-siàu--ah!",袂使啦，這已經是上俗的價數矣！,"Bē-sái--lah, che í-keng sī siōng sio̍k ê kè-siàu--ah!",袂使啦，這已經是上俗的價數矣！,"Bē-sái--lah, che í-keng sī siōng sio̍k ê kè-siàu--ah!",
+79,node,n_l2_v4_order,"No worries, I will take one.",没关系，我要一个。,"Bô iàu-kín, góa beh chi̍t ê.",無要緊，我欲一個。,"Bô iàu-kín, góa beh chi̍t ê.",無要緊，我欲一個。,"Bô iàu-kín, góa beh chi̍t ê.",
+80,node,n_l2_v4_complete,Here you go! Thank you!,来！谢谢！,Lâi! To-siā!,來！多謝！,Lâi! To-siā!,來！多謝！,Lâi! To-siā!,
+81,node,n_l2_v5_greet,Hello!,你好！,Lí hó!,頭家好！,Thâu-ke hó!,頭家好！,Thâu-ke hó!,
+82,node,n_l2_v5_howmuch,How much is this?,这个多少钱？,Chit ê kúi-chîⁿ?,這偌濟錢？,Che gōa-chē chîⁿ?,這偌濟錢？,Che gōa-chē chîⁿ?,
+83,node,n_l2_v5_price,$6 for one.,一个卖六箍。,Chi̍t ê bē la̍k kho͘.,一個六箍。,Chi̍t ê la̍k kho͘.,一個六箍。,Chi̍t ê la̍k kho͘.,
+84,node,n_l2_v5_bargain,Can it be a little cheaper?,可以便宜点吗？,ē-sái khah sio̍k--chi̍t-tiám-á--bô?,敢會使較俗一點仔？,Kám ē-sái khah sio̍k chi̍t-tiám-á?,敢會使較俗一點仔？,Kám ē-sái khah sio̍k chi̍t-tiám-á?,
+85,node,n_l2_v5_accept,Okay fine! 5 dollars You have a good eye.,好吧！给你五箍。你很会买东西！,Hó--lah! Hō͘ lí gō͘ kho͘. Lí chiok gâu bé mi̍h-kiāⁿ--ê!,好啦！算你五箍。你真𠢕買物件！,Hó--lah! Sǹg lí gō͘ kho͘. Lí chin gâu bé mi̍h-kiāⁿ!,好啦！算你五箍。你真𠢕買物件！,Hó--lah! Sǹg lí gō͘ kho͘. Lí chin gâu bé mi̍h-kiāⁿ!,
+86,node,n_l2_v5_order,Thank you so much.,谢谢你！,To-siā--o͘h!,真多謝你！,Chin to-siā lí!,真多謝你！,Chin to-siā lí!,
+87,node,n_l2_v5_complete,Here you go! Come back again!,来！欢迎再来！,Lâi! Hoan-gêng koh lâi--o͘h!,來！歡迎閣再來！,Lâi! Hoan-gêng koh-chài lâi!,來！歡迎閣再來！,Lâi! Hoan-gêng koh-chài lâi!,
+88,node,n_l3_v1_greet,Hello.,你好。,Lí hó.,頭家你好！,Thâu-ke lí hó!,頭家你好！,Thâu-ke lí hó!,
+89,node,n_l3_v1_whatis,What is this dish?,请问这是什么？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,
+90,node,n_l3_v1_explain,This is oyster omelette! Made with fresh oysters and egg.,这是蚵仔煎！用新鲜蚵仔和鸡蛋做的。,Che sī o-á-pêng! Iōng chhiⁿ ê o-á kah nn̄g chò--ê.,這是蚵仔煎！用上青的蚵仔𩛩卵煎的。,Che sī ô-á-chian! Iōng siōng-chhiⁿ ê ô-á kàu nn̄g chian--ê.,這是蚵仔煎！用上青的蚵仔𩛩卵煎的。,Che sī ô-á-chian! Iōng siōng-chhiⁿ ê ô-á kàu nn̄g chian--ê.,
+91,node,n_l3_v1_inside,What is inside?,里面有什么？,Lāi-té ū siáⁿ-mih?,內底有啥物？,Lāi-té ū siáⁿ-mih?,內底有啥物？,Lāi-té ū siáⁿ-mih?,
+92,node,n_l3_v1_vendor_inside,"Oysters, egg, sweet potato starch, and vegetables.",蚵仔、鸡蛋、地瓜粉还有蔬菜！,"o-á, ke-nn̄g, tāu-hū koh ū chhài-se!",蚵仔、雞卵、番薯粉閣有青菜！,"Ô-á, ke-nn̄g, han-chû-hún ah koh ū chhiⁿ-chhài!",蚵仔、雞卵、番薯粉，啊閣有青菜！,"Ô-á, ke-nn̄g, han-chî-hún, ah koh ū chhiⁿ-chhài!",accent made consistent with the other lines (han-chû); 啊 added to the HAN to match the POJ
+93,node,n_l3_v1_sauce_ask,Which sauce would you like?,你要哪种酱？,Lí beh ài siáⁿ-mih chiùⁿ?,你欲配佗一種油？,Lí beh tó chi̍t chióng chiùⁿ?,你欲佗一種醬？,Lí beh tó chi̍t chióng chiùⁿ?,"HAN said 配…油, the POJ says 醬"
+94,node,n_l3_v1_sauce_options,"We have original sauce, wasabi, or Thai sweet chili sauce!",我们有原味照烧酱、哇沙米、或泰式甜辣酱！,"gún ū goân-bī chiàu-sio chhò͘, hoa-koan-chhì-suh, ia̍h-sī Thài-kok tiⁿ-khó͘-chiùⁿ!",咱遮有招牌醬、哇沙米、佮泰國式的番薑仔醬！,"Lán chia ū chiau-pâi chiùⁿ, oa-sá-bih, kah Thài-kok-sek ê hoan-kiuⁿ-á-chiùⁿ!",阮遮有招牌醬、哇沙米，佮泰國式的甜辣仔！,"Goán chia ū chiau-pâi chiùⁿ, oa-sá-bih, kah Thài-kok-sek ê tiⁿ-loa̍h-á!","阮 (the vendor's stall, not 咱); sauce named as in the player's answer (甜辣仔)"
+95,option,o_l3_v1_002,Original sauce please!,原味照烧酱！,Goân-bī chiàu sio chhò͘!,招牌醬！,Chiau-pâi chiùⁿ!,招牌醬！,Chiau-pâi chiùⁿ!,
+96,option,o_l3_v1_003,Wasabi please!,哇沙米！,O͘-bah-sáng!,哇沙米！,Wa-sá-bih!,哇沙米！,Oa-sá-bih!,POJ has no w; oa-sá-bih as in the vendor's list
+97,option,o_l3_v1_004,Thai sweet chili sauce please!,泰式甜辣酱！,Thài-se ê tiⁿ-chhò͘!,泰國式的甜辣仔！,Thài-kok-sek ê tiⁿ-loa̍h-á!,泰國式的甜辣仔！,Thài-kok-sek ê tiⁿ-loa̍h-á!,
+98,node,n_l3_v1_complete,Here you go! Enjoy!,来！请慢用！,Lâi! Chhiáⁿ bān-ēng!,來！慢慢仔食！,Lâi! Bān-bān-á chia̍h!,來！慢慢仔食！,Lâi! Bān-bān-á chia̍h!,
+99,node,n_l3_v1_original,Original sauce please!,原味的照烧酱！,Goân-bī ê chiò-sio-chiùⁿ!,招牌醬！,Chiau-pâi chiùⁿ!,招牌醬！,Chiau-pâi chiùⁿ!,
+100,node,n_l3_v1_thai_chili,Thai sweet chili sauce please!,泰式甜辣酱！,Thài-se ê tiⁿ-chhò͘!,泰國式的甜辣仔！,Thài-kok-sek ê tiⁿ-loa̍h-á!,泰國式的甜辣仔！,Thài-kok-sek ê tiⁿ-loa̍h-á!,
+101,node,n_l3_v1_wasabi,Wasabi please!,哇沙米！,O͘-bah-sáng!,哇沙米！,Wa-sá-bih!,哇沙米！,Oa-sá-bih!,POJ has no w; oa-sá-bih as in the vendor's list
+102,node,n_l3_v2_greet,What can i get you.,欲食啥物？,beh chia̍h siáⁿ-mih?,頭家欲食啥？,Thâu-ke beh chia̍h siahⁿ?,頭家欲食啥？,Thâu-ke beh chia̍h siáⁿ?,typo: siahⁿ
+103,node,n_l3_v2_whatis,What is this dish?,请问这是什么？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,
+104,node,n_l3_v2_explain,"This is Bahwan, a traditional Taiwanese dumpling.",这是肉圆！台湾传统小吃。,Che sī bah-iuⁿ! Tâi-oân thoân-thóng liāu-lí.,這肉圓啦，台灣傳統的點心。,Che bah-oân lah! Tâi-oân thoân-thóng ê tiám-sim.,這肉圓啦，台灣傳統的點心。,"Che bah-oân--lah, Tâi-oân thoân-thóng ê tiám-sim.",particle --lah; punctuation as the HAN
+105,node,n_l3_v2_inside,What is inside?,里面有什么？,Lāi-té ū siáⁿ-mih?,內底有啥物？,Lāi-té ū sím-mi̍h?,內底有啥物？,Lāi-té ū siáⁿ-mih?,"啥物 is siáⁿ-mih, as in the other lines"
+106,node,n_l3_v2_vendor_inside,Inside there is pork and bamboo shoots! The skin is made from sweet potato starch and rice flour.,里面有猪肉和竹笋！外皮是用地瓜粉和在来米粉做的。,Lāi-bīn ū ti-bah kah tek-sún! Gōa-phôe sī iōng chhài-thâu-hún kah chāi-lâi-bí-hún chò--ê.,內底有豬肉佮筍乾！皮是怙番薯粉佮秫米粉做的。,Lāi-té ū ti-bah kah sún-koaⁿ! Phê sī kō͘ han-chû-hún kah chāi-lâi-bí-hún chò--ê.,內底有豬肉佮筍乾！皮是怙番薯粉佮在來米粉做的。,Lāi-té ū ti-bah kah sún-koaⁿ! Phê sī kō͘ han-chî-hún kah chāi-lâi-bí-hún chò--ê.,"HAN said 秫米粉 (glutinous), the POJ and English say 在來米粉; accent made consistent with the other lines (han-chû)"
+107,node,n_l3_v2_order,That sounds amazing! I will take one.,听起来很特别！我要一个。,Thiaⁿ kah chiok te̍k-pia̍t--ê! Góa mā beh ài chi̍t ê.,聽起來真特別！我欲愛一 粒。,Thiaⁿ--khí-lâi chin te̍k-pia̍t! Góa beh-ài chi̍t lia̍p.,聽起來真特別！我欲愛一粒。,Thiaⁿ--khí-lâi chin te̍k-pia̍t! Góa beh-ài chi̍t lia̍p.,stray space in the HAN
+108,node,n_l3_v2_prep_note,"Watch closely — we steam it first, then fry it until golden!",你看！先蒸过再炸到金黄色！,Lí khòaⁿ! Seng chhoe-kún chiah chian kah kim-ku̍t-á-sek--neh!,你看！先炊過才閣糋乎赤赤！,Lí khòaⁿ! Seng chhoe--kòe chiah koh chìⁿ ho͘ chhiah-chhiah!,你看！先炊過才閣糋予赤赤！,Lí khòaⁿ! Seng chhoe--kòe chiah koh chìⁿ hō͘ chhiah-chhiah!,予 / hō͘ (乎 / ho͘ is not the KIP form)
+109,node,n_l3_v2_complete,Here you go! Enjoy your Bahwan!,来！请慢用！,Lâi! Chhiáⁿ bān-ēng!,肉圓來！恁沓沓仔用唅！,Bah-oân lâi! Lín ta̍uh-ta̍uh-á ēng haⁿh!,肉圓來！恁沓沓仔用唅！,Bah-oân lâi! Lín ta̍uh-ta̍uh-á ēng--haⁿh!,particle --haⁿh
+111,node,n_l3_v3_whatis,"Excuse me, what is this dish?",请问这是什么？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,
+112,node,n_l3_v3_explain,This is danzai noodles! Thin noodles in a rich shrimp broth.,这是担仔面！细面条配上鲜美的虾汤。,Che sī tàⁿ-á-mī! Sió mī-sòaⁿ phòe chheng-bān hó-chia̍h ê hê-thng.,這是擔仔麵！幼麵配清甜的蝦仔湯。,Che sī tàⁿ-á-mī! Iù-mī phòe chheng-tiⁿ ê hê-á-thng.,這是擔仔麵！幼麵配清甜的蝦仔湯。,Che sī tàⁿ-á-mī! Iù-mī phòe chheng-tiⁿ ê hê-á-thng.,
+113,node,n_l3_v3_inside,What is inside?,里面有什么？,Lāi-té ū siáⁿ-mih?,內底有啥物？,Lāi-tóe ū siáⁿ-mi̍h?,內底有啥物？,Lāi-té ū siáⁿ-mih?,accent made consistent with the other lines (tóe); 啥物 is siáⁿ-mih
+114,node,n_l3_v3_vendor_inside,"Inside there is minced pork, shrimp, and a boiled egg!",里面有肉燥、虾子还有卤蛋！,"lāi-bīn ū bah-chàng, hê-á koh ū ló͘ nn̄g!",內底有肉燥、蝦仔閣有滷卵！,"Lāi-tóe ū bah-sò, hê-á koh ū ló͘-nn̄g!",內底有肉燥、蝦仔閣有滷卵！,"Lāi-té ū bah-sò, hê-á koh ū ló͘-nn̄g!",accent made consistent with the other lines (tóe)
+115,node,n_l3_v3_decline,It sounds delicious but I am too full. No thank you.,听起来很好吃，但是我吃太饱了。不用了，谢谢！,"Thiaⁿ kóng chin hó-chia̍h, m̄-koh góa í-keng pá liu-liu--ah. Bián--lah!",聽起來真好食，毋過我食甲傷飽矣。歹勢啦！,"Thiaⁿ--khí-lâi chin hó-chia̍h, m̄-koh góa chia̍h kah siuⁿ pá--ah. Pháiⁿ-sè-lah!",聽起來真好食，毋過我食甲傷飽矣。歹勢啦！,"Thiaⁿ--khí-lâi chin hó-chia̍h, m̄-koh góa chia̍h kah siuⁿ pá--ah. Pháiⁿ-sè--lah!",particle --lah
+116,node,n_l3_v3_end,No problem! Come back next time!,没关系！下次再来！,Bô iàu-kín! Āu-pái chiah-koh lâi!,無要緊！後擺閣來！,Bőa-kín! Āu-pái koh lâi!,無要緊！後擺閣來！,Bô iàu-kín! Āu-pái koh lâi!,Bőa-kín is not POJ; HAN is 無要緊
+117,node,n_l3_v4_greet,Hello.,你好。,Lí hó.,你好。,Lí-hó.,你好。,Lí-hó.,
+118,node,n_l3_v4_whatis,What is this dish?,请问这是什么？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī sím-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,"啥物 is siáⁿ-mih, as in the other lines"
+119,node,n_l3_v4_explain,This is minced pork rice! ,这是卤肉饭！卤猪肉配白饭。,Che sī ló͘-bah-pn̄g! Ló͘ bah phòe pe̍h-bí.,這是滷肉飯！滷豬肉配白飯。,Che sī ló͘-bah-pn̄g! Ló͘ ti-bah phòe pe̍h-pn̄g.,這是滷肉飯！滷豬肉配白飯。,Che sī ló͘-bah-pn̄g! Ló͘ ti-bah phòe pe̍h-pn̄g.,
+120,node,n_l3_v4_allergen_ask,Does this contain seafood? I am allergic to seafood.,这个里面有海鲜吗？我对海鲜过敏。,Chit lāi-té ū hái-sán--bô? Góa tùi hái-sán kòe-bín.,這內底敢有海產？我對海產過敏。,Che lāi-té kám ū hái-sán? Góa tùi hái-sán kòe-bín.,這內底敢有海產？我對海產過敏。,Che lāi-té kám ū hái-sán? Góa tùi hái-sán kòe-bín.,
+121,node,n_l3_v4_no_allergen,"No seafood at all! Just pork, soy sauce, and spices.",完全没有海鲜！只有猪肉、酱油和香料。,"liân hái-sán to bô, kan-na ū ti-bah, tāu-iû kah hiuⁿ-liāu.",海產完全攏無！干焦有豬肉、豆油佮芳料。,"Hái-sán oân-choân lóng bô! Kan-taⁿ ū tu-bah, tāu-iû kah phang-liāu.",海產完全攏無！干焦有豬肉、豆油佮芳料。,"Hái-sán oân-choân lóng bô! Kan-taⁿ ū ti-bah, tāu-iû kah phang-liāu.",typo: tu-bah
+122,node,n_l3_v4_order,Perfect! I will take one then.,太好了！那我要一个。,Thài hó--ah! Góa mā beh chi̍t ê.,真好呢！按呢我愛一个。,Chin hó--neh! Án-ne góa ài chi̍t ê.,真好呢！按呢我愛一个。,Chin hó--neh! Án-ne góa ài chi̍t ê.,
+123,node,n_l3_v4_complete,Here you go! Enjoy!,来！请慢用！,Lâi! Chhiáⁿ bān-ēng!,來！請沓沓仔用！,Lâi! Chhiáⁿ ta̍uh-ta̍uh-á ēng!,來！請沓沓仔用！,Lâi! Chhiáⁿ ta̍uh-ta̍uh-á ēng!,
+124,node,n_l3_v5_greet,Greetings.,你好。,Lí hó.,頭家啊！來喔！,Thâu-ke ah! Lâi--ooh!,頭家啊！來喔！,Thâu-ke--ah! Lâi--o͘h!,ooh is Tâi-lô; POJ is --o͘h
+125,node,n_l3_v5_whatis,"Excuse me, what is this dish?",请问这是什么？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,
+126,node,n_l3_v5_explain,This is Taiwan beef noodle soup! Our broth is simmered for 12 hours.,这是台湾牛肉面！我们的汤头熬了十二个小时。,Che sī Tâi-oân gû-bah-mī! Lán ê thng-thâu khò͘ cha̍p-jī tiám-cheng.,這是牛肉麵！阮个湯𤉙有十二點鐘呢。,Che sī Tâi-oân gû-bah-mī! Goán ê thng kûn ū cha̍p-jī tiám-cheng neh!,這是台灣牛肉麵！阮的湯𤉙有十二點鐘呢！,Che sī Tâi-oân gû-bah-mī! Goán ê thng kûn ū cha̍p-jī tiám-cheng--neh!,台灣 was in the POJ but not the HAN; possessive 的; particle --neh
+127,node,n_l3_v5_allergen_ask,Does this contain beef? I am allergic to beef.,这个里面有牛肉吗？我对牛肉过敏。,Chit lāi-té ū gû-bah--bô? Góa tùi gû-bah kòe-bín.,這內底敢有牛肉？我對牛肉過敏。,Chit lāi-té kám ū gû-bah? Góa tùi gû-bah kòe-bín.,這內底敢有牛肉？我對牛肉過敏。,Che lāi-té kám ū gû-bah? Góa tùi gû-bah kòe-bín.,"HAN is 這 (che), not chit"
+128,node,n_l3_v5_has_allergen,"Yes, it does contain beef sorry.",对，里面有牛肉。不好意思！,"Tio̍h, lāi-té ū gû-bah. Pháiⁿ-sè!",著，有牛肉。歹勢！,"Tio̍h, ū gû-bah. Pháiⁿ-sè!",著，有牛肉。歹勢！,"Tio̍h, ū gû-bah. Pháiⁿ-sè!",
+129,node,n_l3_v5_decline,No thank you then.,没关系。不用了，谢谢！,"Bô iàu-kín. Bián the̍h--lah, to-siā!",無要緊，免啦，多謝！,"Bô iàu-kín, bián--lah, to-siā!",無要緊，免啦，多謝！,"Bô iàu-kín, bián--lah, to-siā!",
+130,node,n_l3_v5_end,Sorry about that! Come back for something else!,不好意思！欢迎下次再来！,Pháiⁿ-sè! Lēng-kang chiah-koh lâi--lah!,歹勢！後擺閣來喔！,Pháiⁿ-sè! Āu-pái koh lâi--o͘!,歹勢！後擺閣來喔！,Pháiⁿ-sè! Āu-pái koh lâi--o͘h!,particle --o͘h
+136,node,n_l4_v1_greet,Greetings.,你好。,Lí hó.,頭家啊！,Thâu-ke--ah!,頭家啊！,Thâu-ke--ah!,
+137,node,n_l4_v1_menu,What would you like?,欢迎！你要什么？,Hoan-gêng! Lí beh siáⁿ-mih?,歡迎！你欲愛啥物？,Hoan-gêng! Lí beh ài siáⁿ-mih?,歡迎！你欲愛啥物？,Hoan-gêng! Lí beh ài siáⁿ-mih?,
+138,node,n_l4_v1_large,Large please.,大杯！,Tōa-poe--ê!,大杯！,Tōa-poe!,大杯！,Tōa-poe!,same line as o_l4_v1_001
+138,option,o_l4_v1_001,Large please!,大杯！,Tōa-poe--ê!,大杯！,Tōa-poe!,大杯！,Tōa-poe!,
+140,node,n_l4_v1_small,Small please.,小杯！,Sió poe!,細杯的！,Sè-poe--e!,細杯的！,Sè-poe--ê!,--e is --ê; same line as o_l4_v1_003
+140,option,o_l4_v1_003,Small please!,小杯！,Sió poe!,細杯的！,Sè-poe--e!,細杯的！,Sè-poe--ê!,--e is --ê
+141,node,n_l4_v1_sugar_ask,What sugar level would you like?,你要几分糖？,Lí beh the̍h kúi hun thn̂g?,你欲愛幾分糖？,Lí beh ài kúi-hun thn̂g?,你欲愛幾分糖？,Lí beh ài kúi-hun thn̂g?,
+142,node,n_l4_v1_no_sugar,No sugar please.,无糖！,bô thn̂g!,無糖！,Bô thn̂g!,無糖！,Bô thn̂g!,same line as o_l4_v1_004
+142,option,o_l4_v1_004,No sugar!,无糖！,bô thn̂g!,無糖！,Bô thn̂g!,無糖！,Bô thn̂g!,
+143,node,n_l4_v1_30_sugar,30% sugar please.,三分糖！,saⁿ hun thn̂g!,三分糖！,Saⁿ-hun-thn̂g!,三分糖！,Saⁿ-hun-thn̂g!,same line as o_l4_v1_005
+143,option,o_l4_v1_005,30% sugar!,三分糖！,saⁿ hun thn̂g!,三分糖！,Saⁿ-hun-thn̂g!,三分糖！,Saⁿ-hun-thn̂g!,
+144,node,n_l4_v1_50_sugar,Half sugar please.,半糖！,pòaⁿ-thn̂g!,半糖！,Pòaⁿ-thn̂g!,半糖！,Pòaⁿ-thn̂g!,same line as o_l4_v1_006
+144,option,o_l4_v1_006,Half sugar!,半糖！,pòaⁿ-thn̂g!,半糖！,Pòaⁿ-thn̂g!,半糖！,Pòaⁿ-thn̂g!,
+145,node,n_l4_v1_70_sugar,70% sugar please.,七分糖！,chhit hun thn̂g!,七分糖！,Chhit-hun-thn̂g!,七分糖！,Chhit-hun-thn̂g!,same line as o_l4_v1_007
+145,option,o_l4_v1_007,70% sugar!,七分糖！,chhit hun thn̂g!,七分糖！,Chhit-hun-thn̂g!,七分糖！,Chhit-hun-thn̂g!,
+146,node,n_l4_v1_100_sugar,Full sugar please.,全糖！,choân-thn̂g!,正常甜！,Chèng-siông tiⁿ!,正常甜！,Chèng-siông tiⁿ!,same line as o_l4_v1_008
+146,option,o_l4_v1_008,Full sugar!,全糖！,choân-thn̂g!,正常甜！,Chèng-siông tiⁿ!,正常甜！,Chèng-siông tiⁿ!,
+147,node,n_l4_v1_ice_ask,What ice level would you like.,你要几分冰？,Lí beh kúi hun peng?,你欲偌多冰角？,Lí beh lōa-chōe peng-kak?,你欲偌濟冰角？,Lí beh gōa-chē peng-kak?,HAN said 偌多; accent made consistent with the other lines (lōa-chōe)
+148,node,n_l4_v1_no_ice,No ice please.,去冰！,Khì-peng!,毋免，涼的就好！,"M̄-bián, liâng ê tio̍h hó!",毋免，涼的就好！,"M̄-bián, liâng--ê tō hó!",HAN is 就好 (tō hó); same line as o_l4_v1_009
+148,option,o_l4_v1_009,No ice!,去冰！,Khì-peng!,毋免，涼的就好！,"M̄-bián, liâng ê tio̍h hó!",毋免，涼的就好！,"M̄-bián, liâng--ê tō hó!",HAN is 就好 (tō hó)
+149,node,n_l4_v1_less_ice,Less ice please.,少冰！,Chió-peng!,少冰！,Chió peng!,少冰！,Chió peng!,same line as o_l4_v1_010
+149,option,o_l4_v1_010,Less ice!,少冰！,Chió-peng!,少冰！,Chió peng!,少冰！,Chió peng!,
+150,node,n_l4_v1_normal_ice,Normal ice please.,正常冰！,chèng-siông peng!,正常冰！,Chèng-siông peng!,正常冰！,Chèng-siông peng!,same line as o_l4_v1_011
+150,option,o_l4_v1_011,Normal ice!,正常冰！,chèng-siông peng!,正常冰！,Chèng-siông peng!,正常冰！,Chèng-siông peng!,
+151,node,n_l4_v1_extra_ice,Extra ice please.,多冰！,To-peng!,愛落冰角！,Ài lo̍h peng-kak!,冰角加較濟咧！,Peng-kak ke khah chē--leh!,"愛落冰角 means 'with ice', not 'extra ice'; same line as o_l4_v1_012"
+151,option,o_l4_v1_012,Extra ice!,多冰！,To-peng!,愛落冰角！,Ài lo̍h peng-kak!,冰角加較濟咧！,Peng-kak ke khah chē--leh!,"愛落冰角 means 'with ice', not 'extra ice'"
+152,node,n_l4_v1_topping_ask,Which topping would you like?,你要加什么料？,Lí beh chham siáⁿ-mih liāu?,你欲加啥物料？,Lí beh ke siáⁿ-mih liāu?,你欲加啥物料？,Lí beh ke siáⁿ-mih liāu?,
+153,node,n_l4_v1_pearl,Tapioca pearls please.,加珍珠！,ka chu-pó!,摻粉圓仔！,chham hún-îⁿ-á!,摻粉圓仔！,Chham hún-îⁿ-á!,capital letter; same line as o_l4_v1_013
+153,option,o_l4_v1_013,Tapioca pearls please!,加珍珠！,ka chu-pó!,摻粉圓仔！,chham hún-îⁿ-á!,摻粉圓仔！,Chham hún-îⁿ-á!,capital letter
+154,node,n_l4_v1_coconut,Coconut jelly please.,加椰果！,ka iâ-chí!,愛摻椰果！,Ài chham iâ-kó!,愛摻椰果！,Ài chham iâ-kó!,same line as o_l4_v1_014
+154,option,o_l4_v1_014,Coconut jelly please!,加椰果！,ka iâ-chí!,愛摻椰果！,Ài chham iâ-kó!,愛摻椰果！,Ài chham iâ-kó!,
+155,node,n_l4_v1_red_bean,Red bean please.,加红豆！,ka âng-tāu!,摻紅豆！,Chham âng-tāu!,摻紅豆！,Chham âng-tāu!,same line as o_l4_v1_015
+155,option,o_l4_v1_015,Red bean please!,加红豆！,ka âng-tāu!,摻紅豆！,Chham âng-tāu!,摻紅豆！,Chham âng-tāu!,
+156,node,n_l4_v1_no_topping,No toppings please.,不要加料！,Mài ka-liāng--lah!,毋免摻料！,M̄-bián chham liāu!,毋免摻料！,M̄-bián chham liāu!,same line as o_l4_v1_016
+156,option,o_l4_v1_016,No toppings!,不要加料！,Mài ka-liāng--lah!,毋免摻料！,M̄-bián chham liāu!,毋免摻料！,M̄-bián chham liāu!,
+157,node,n_l4_v1_complete,Here is your bubble tea.,好的！你的珍珠奶茶来了！,Hó--lah! Lí ê chin-chu lâi--ah!,好！你的摵仔茶來矣！,Hó! Lí ê chhe̍k-á-tê lâi--ah!,好！你的摵仔茶來矣！,Hó! Lí ê chhe̍k-á-tê lâi--ah!,
+159,node,n_l4_v2_greet,Greetings.,你好。,Lí hó.,頭家好！,Thâu-ke hó!,頭家好！,Thâu-ke hó!,
+160,node,n_l4_v2_explain,Welcome! Our tofu pudding is really soft today! Which topping would you like?,欢迎！我们今天的豆花很嫩！你要加什么料？,"Hoan-gêng! Lán kin-á-ji̍t ê tāu-hū chin nńg--neh, lí beh ke chham siáⁿ-mih chhài?",歡迎！阮今仔日的豆花真幼！你欲加啥物料？,Hoan-gêng! Goán kin-á-ji̍t ê tāu-hoe chin iù! Lí beh ke siáⁿ-mih liāu?,歡迎！阮今仔日的豆花真幼！你欲加啥物料？,Hoan-gêng! Goán kin-á-ji̍t ê tāu-hoe chin iù! Lí beh ke siáⁿ-mih liāu?,
+161,node,n_l4_v2_topping_ask,"We have red bean, taro, peanut, and grass jelly.",我们有红豆、芋头、花生还有仙草！,"gún ū âng-tāu, ō͘-á, hoan-be̍h kah sian-ko!",阮有紅豆、芋仔、土豆閣有仙草！,"Goán ū âng-tāu, ō͘-á, thô͘-tāu koh ū sian-chháu!",阮有紅豆、芋仔、土豆閣有仙草！,"Goán ū âng-tāu, ō͘-á, thô͘-tāu koh ū sian-chháu!",
+163,option,o_l4_v2_003,Peanut please!,加花生！,ka hô͘-sîn!,加土豆！,Ke thô͘-tāu!,加土豆！,Ke thô͘-tāu!,
+164,option,o_l4_v2_004,Grass jelly please!,加仙草！,ka-sian-chháu!,摻仙草！,Chham chhian-chháu!,摻仙草！,Chham sian-chháu!,仙草 is sian-chháu
+165,node,n_l4_v2_adjust_ask,Would you like more or less syrup?,糖水要多一点还是少一点？,Thn̂g-chúi ài khah chē--chi̍t-tiám-á ia̍h sī khah chió--chi̍t-tiám-á?,糖水欲加較濟抑是較少？,Thn̂g-chúi beh ke khah chē ā-sī khah chió?,糖水欲加較濟抑是較少？,Thn̂g-chúi beh ke khah chē á-sī khah chió?,抑是 is á-sī
+166,option,o_l4_v2_005,More syrup please!,糖水多放一点！,Thn̂g-chúi ke khǹg--chi̍t-sut-á!,蜜攪較濟咧！,Bi̍t kiáu khah chē--leh!,糖水加較濟咧！,Thn̂g-chúi ke khah chē--leh!,糖水 as the vendor asks it (the reviewer's own wording in row 174)
+168,node,n_l4_v2_complete,Here you go. Enjoy your tofu pudding.,来！请慢用！,Lâi! Chhiáⁿ bān-ēng!,來！你的豆花請慢用！,Lâi! Lí ê tāu-hoe chhiáⁿ bān-iōng!,來！你的豆花請慢用！,Lâi! Lí ê tāu-hoe chhiáⁿ bān-iōng!,
+169,node,n_l4_v2_fine,"It is perfect as it is, thank you.",这样就好了，谢谢！,"Án-ne tō hó--ah, to-siā!",按呢就好矣，多謝！,"Án-ne tō hó--ah, to-siā!",按呢就好矣，多謝！,"Án-ne tō hó--ah, to-siā!",
+169,option,o_l4_v2_007,"It is fine as is, thank you!",这样就好了，谢谢！,"Án-ne tō hó--ah, to-siā!",按呢就好矣，多謝！,"Án-ne tō hó--ah, to-siā!",按呢就好矣，多謝！,"Án-ne tō hó--ah, to-siā!",same line as n_l4_v2_fine
+170,node,n_l4_v2_grass_jelly,Grass jelly please.,加仙草！,ka-sian-chháu!,摻仙草！,Chham chhian-chháu!,摻仙草！,Chham sian-chháu!,仙草 is sian-chháu
+171,node,n_l4_v2_less_syrup,Less syrup please.,糖水少放一点！,Thn̂g-chúi khah chió pàng--chi̍t-sut-á!,蜜較少咧！,Bi̍t khah chió--leh!,糖水較少咧！,Thn̂g-chúi khah chió--leh!,糖水 as the vendor asks it (the reviewer's own wording in row 175)
+171,option,o_l4_v2_006,Less syrup please!,糖水少放一点！,Thn̂g-chúi khah chió pàng--chi̍t-sut-á!,蜜較少咧！,Bi̍t khah chió--leh!,糖水較少咧！,Thn̂g-chúi khah chió--leh!,糖水 as the vendor asks it (the reviewer's own wording in row 175); same line as n_l4_v2_less_syrup
+172,node,n_l4_v2_more_syrup,More syrup please.,糖水多放一点！,Thn̂g-chúi ke khǹg--chi̍t-sut-á!,蜜攪較濟咧！,Bi̍t kiáu khah chē--leh!,糖水加較濟咧！,Thn̂g-chúi ke khah chē--leh!,糖水 as the vendor asks it (the reviewer's own wording in row 174)
+173,node,n_l4_v2_peanut,Peanut please.,加花生！,ka thô͘-tāu!,加土豆！,Ke thô͘-tāu!,加土豆！,Ke thô͘-tāu!,
+174,node,n_l4_v2_red_bean,Red bean please!,加红豆！,ka âng-tāu!,加紅豆！閣糖水加較濟咧！,Ke âng-tāu! Koh thn̂g-chúi ke khah chē--leh!,加紅豆！,Ke âng-tāu!,the line now only says red bean; the syrup part was dropped on 12-03
+174,option,o_l4_v2_001,Red bean please!,加红豆！,ka âng-tāu!,加紅豆！閣糖水加較濟咧！,Ke âng-tāu! Koh thn̂g-chúi ke khah chē--leh!,加紅豆！,Ke âng-tāu!,the line now only says red bean; the syrup part was dropped on 12-03; same line as n_l4_v2_red_bean
+175,node,n_l4_v2_taro,Taro please!,加芋头！,ka ō͘-á!,加芋仔！閣糖水較少咧！,Ke ō͘-á! Koh thn̂g-chúi khah chió--leh!,加芋仔！,Ke ō͘-á!,the line now only says taro; the syrup part was dropped on 12-03
+176,node,n_l4_v3_greet,Hey.,嘿！,Heh!,頭家啊！,Thâu-ke ah!,頭家啊！,Thâu-ke--ah!,particle --ah
+177,node,n_l4_v3_explain,Welcome! Our shaved ice is really refreshing! What toppings would you like?,欢迎！我们的剉冰很消暑！你要加什么料？,Hoan-gêng! Lán ê chhoah-peng chiâⁿ siau-iāng! Lí beh ke chham siáⁿ-mih liāu?,歡迎！阮的剉冰真消暑！你欲加啥物料？,Hoan-gêng! Goán ê chhoah-peng chin siau-sú! Lí beh ke siáⁿ-mih liāu?,歡迎！阮的剉冰真消暑！你欲加啥物料？,Hoan-gêng! Goán ê chhoah-peng chin siau-sú! Lí beh ke siáⁿ-mih liāu?,
+178,node,n_l4_v3_topping_ask,"We have taro balls, red bean, and mung bean.",我们有芋圆、红豆还有绿豆！,"gún ū ō͘-ko, âng-tāu kah le̍k-tāu!",阮有芋圓、紅豆閣有綠豆！,"Goán ū ō͘-îⁿ, âng-tāu koh ū le̍k-tāu!",阮有芋圓、紅豆閣有綠豆！,"Goán ū ō͘-îⁿ, âng-tāu koh ū le̍k-tāu!",
+179,option,o_l4_v3_001,Taro balls please!,加芋圆！,ka ō͘-lián!,加芋圓！,Ke ō͘-îⁿ!,加芋圓！,Ke ō͘-îⁿ!,
+180,option,o_l4_v3_002,Red bean please!,加红豆！,ka âng-tāu!,加紅豆！,Ke âng-tāu!,加紅豆！,Ke âng-tāu!,
+181,option,o_l4_v3_003,Mung bean please!,加绿豆！,ka le̍k-tāu!,摻綠豆仔！,Chham le̍k-tāu-á!,摻綠豆仔！,Chham le̍k-tāu-á!,
+182,node,n_l4_v3_syrup_ask,How much syrup would you like?,你要加多少糖水？,Lí beh ke gōa-chē thn̂g-á-chúi?,你欲加偌濟糖水？,Lí beh ke gōa-chē thn̂g-chúi?,你欲加偌濟糖水？,Lí beh ke gōa-chē thn̂g-chúi?,
+183,option,o_l4_v3_005,Half syrup!,半糖！,pòaⁿ-thn̂g!,半糖！,Pòaⁿ-thn̂g!,半糖！,Pòaⁿ-thn̂g!,
+184,option,o_l4_v3_006,Full syrup!,全糖！,choân-thn̂g!,全糖！,Choân-thn̂g!,全糖！,Choân-thn̂g!,
+185,node,n_l4_v3_complete,Here you go stay cool.,来！消暑一下！,Lâi! Chia̍h-siau--chi̍t-ē!,來！退火一下！,Lâi! Thè-hóe chi̍t-ē!,來！退火一下！,Lâi! Thè-hóe chi̍t-ē!,
+186,node,n_l4_v3_full_sugar,Full syrup please.,全糖！,choân-thn̂g!,全糖！,Choân-thn̂g!,全糖！,Choân-thn̂g!,
+187,node,n_l4_v3_half_sugar,Half syrup please.,半糖！,pòaⁿ-thn̂g!,半糖！,Pòaⁿ-thn̂g!,半糖！,Pòaⁿ-thn̂g!,
+188,node,n_l4_v3_mung_bean,Mung bean please.,加绿豆！,ka le̍k-tāu!,摻綠豆仔！,Chham le̍k-tāu-á!,摻綠豆仔！,Chham le̍k-tāu-á!,
+189,node,n_l4_v3_no_sugar,No syrup please.,不要糖水！,Thn̂g-chúi mài--lah!,蜜毋免！,"Bi̍t, m̄-bián!",糖水毋免！,Thn̂g-chúi m̄-bián!,糖水 as the vendor asks it
+190,node,n_l4_v3_red_bean,Red bean please.,加红豆！,ka âng-tāu!,加紅豆！,Ke âng-tāu!,加紅豆！,Ke âng-tāu!,
+191,node,n_l4_v3_taro_ball,Taro balls please.,加芋圆！,ka ō͘-lián!,加芋圓！,Ke ō͘-îⁿ!,加芋圓！,Ke ō͘-îⁿ!,

@@ -1,0 +1,25 @@
+words: -0 +3
+options: -0 +3
+events: -0 +2
+vendors: -1 +1
+dialogues: -2 +10
+option_translations: -0 +2
+dialogue_nodes: -0 +8
+
+Mochi lines take the text of the line whose recording they play:
+  n_v007_bargain   可以便宜点吗？ / ē-sái khah sio̍k--chi̍t-tiám-á--bô?
+                   -> 敢會使較俗一點仔？ / Kám ē-sái khah sio̍k chi̍t-tiám-á?  (n_l2_v4_bargain)
+  n_v007_complete  来！谢谢！ / Lâi! To-siā!
+                   -> 來！多謝！ / Lâi! To-siā!  (n_l2_v4_complete)
+  n_v007_greet     你好。 / Lí hó.
+                   -> 頭家好！ / Thâu-ke hó!  (n_l2_v4_greet)
+  n_v007_howmuch   这个多少钱？ / Chit ê kúi-chîⁿ?
+                   -> 這偌濟錢？ / Che gōa-chē chîⁿ?  (n_l2_v4_howmuch)
+  n_v007_order     没关系，我要一个。 / Bô iàu-kín, góa beh chi̍t ê.
+                   -> 無要緊，我欲一個。 / Bô iàu-kín, góa beh chi̍t ê.  (n_l2_v4_order)
+  n_v007_price     一个卖八箍。 / Chi̍t ê bē peh kho͘.
+                   -> 一個八箍。 / Chi̍t ê peh kho͘.  (n_l2_v4_price)
+  n_v007_reject    不行，这已经是最便宜的价格了！ / Bē-sái--lah, che í-keng sī siōng sio̍k ê kè-siàu--ah!
+                   -> 袂使啦，這已經是上俗的價數矣！ / Bē-sái--lah, che í-keng sī siōng sio̍k ê kè-siàu--ah!  (n_l2_v4_reject)
+
+Wrote C:\Users\16367\Documents\GitHub\NightMarket\backend\database\hok_lesson_data.db

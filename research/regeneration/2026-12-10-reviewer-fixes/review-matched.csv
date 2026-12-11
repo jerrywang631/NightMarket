@@ -1,0 +1,222 @@
+,,,,,,,,,,,,
+"If a box is left unticked, pick the piece of the POJ that is wrong or unnatural in the last two columns. 若未勾選，請在最後兩欄選出錯誤或不道地的片段。",,,,,,,,,,,,
+,,,,,,,,,,,,
+Conversation 對話組,Speaker 說話人,English,Chinese (Traditional) 繁體中文,POJ,Audio 音檔,Meaning correct 意思正確,Natural / idiomatic 道地,Wrong part 錯誤片段,Unnatural part 不道地片段,Other advice / 其他建議,KIP-Hanji,POJ
+Lesson 0 · Passerby,Me 我,"Excuse me, what is this?",請借問，這是啥物？,"chhiáⁿ chioh-mn̄g, che sī siáⁿ-mih?",R005_L0_Passerby_n_l0_pb_root.wav,FALSE,FALSE,,,,請借問，這是啥物？！,"Chhiáⁿ chioh-mn̄g, che sī siáⁿ-mih?!"
+,Passerby 路人,This is pineapple cake.,這是鳳梨酥。,Che sī ông-lâi-so͘.,R006_L0_Passerby_n_l0_pb_answer.wav,FALSE,FALSE,,,,這是鳳梨酥。,Che sī ōng-lâi-so͘.
+,Me 我,Where did you buy it?,佗位買著的？,Tó-ūi bé--ê?,R007_L0_Passerby_n_l0_pb_where.wav,FALSE,FALSE,,,,佗位買著的？,Tó-ūi bé-tio̍h--ê?
+,Passerby 路人,Over there at that stall!,彼爿的擔仔位，,"hit pêng ê tàⁿ-á-ūi,",R008_L0_Passerby_n_l0_pb_point.wav,FALSE,FALSE,,,,佇彼爿的擔仔遐！,Tī hit-pêng ê tàⁿ-á hia!
+Lesson 0 · Pineapple Cake Vendor,Vendor 攤販,Hi.,你好。,Lí hó.,R009_L0_PineappleCakeVendor_n_l0_v1_greet.wav,FALSE,FALSE,,,,你好。,Lí-hó.
+,Me 我,"Excuse me, what is this?",歹勢，這是啥？,"Pháiⁿ-sè, che sī siáⁿ?",R010_L0_PineappleCakeVendor_n_l0_v1_whatis.wav,FALSE,FALSE,,,,歹勢，這是啥物？,"Pháiⁿ-sè, che sī siáⁿ-mih?"
+,Vendor 攤販,This is pineapple cake! Would you like to try one?,這是鳳梨酥！你要不要試吃看看？,Che sī ông-lâi-so͘h! Lí kám beh chia̍h-khòaⁿ-māi?,R011_L0_PineappleCakeVendor_n_l0_v1_tryone.wav,FALSE,FALSE,,,,這是王梨酥！你欲試食看覓無？,Che sī ōng-lâi-so͘! Lí beh chhì-chia̍h khòaⁿ-māi bô?
+,Me 我 · option 選項,Yes please!,好啊！,Hó--lah!,No Audio,FALSE,FALSE,,,,好，麻煩你！,"Hó, mâ-hoân--lí!"
+,Vendor 攤販,You must try it! It is Taiwan's pride!,你一定要試試看！台灣的驕傲！,lí it-tēng ài chhì khòaⁿ--māi! Tâi-oân ê kiau-ngō͘!,R013_L0_PineappleCakeVendor_n_l0_v1_no.wav,FALSE,FALSE,,,,你定著愛試看覓！這是台灣的驕傲！,Lí tiāⁿ-tio̍h ài chhì khòaⁿ-māi! Che sī Tâi-oân ê kiau-ngō͘!
+,Vendor 攤販,How many would you like?,你要幾個？,Lí beh kúi ê?,R014_L0_PineappleCakeVendor_n_l0_v1_howmany.wav,FALSE,FALSE,,,,你欲愛幾个？,Lí beh ài kúi ê?
+,Me 我 · option 選項,One please.,我要一个。,Chi̍t--ê chhiáⁿ-chē.,R026_L1_FriedSweetRiceCakeVendor_option_o_l1_v1_002.wav,FALSE,FALSE,,,,,
+,Vendor 攤販,Here you go! Enjoy!,來，請慢用！,"Lâi, chhiáⁿ bān-ēng!",R016_L0_PineappleCakeVendor_n_l0_v1_purchase.wav,FALSE,FALSE,,,,來，請！,"Lâi, chhiáⁿ!"
+,Me 我 · option 選項,Continue,,kè-sio̍k,,FALSE,FALSE,,,,,
+,Vendor 攤販,Lesson 0 Complete! You have successfully bought your first Taiwanese snack! Unlocked: Lesson 1 – Ordering Street Snacks.,第零課完成！你成功買到了你的第一個台灣小吃！,Tē-lêng-khò oân-sêng--ah! Lí sêng-kong bé-tio̍h lí tē-it ê Tâi-oân liāu-lí--ah!,R018_L0_PineappleCakeVendor_n_l0_complete.wav,FALSE,FALSE,,,,第零課到這煞矣！你有影買著你的頭一項點心矣！,Tē lêng khò kà chia sòa--ah! Lí ū-iáⁿ bóe-tio̍h lí ê thâu chi̍t hāng tiám-sim--ah!
+Lesson 1 · Fried Sweet Rice Cake Vendor,Vendor 攤販,"Hello, how can i help you?",你好，我能不能幫你什麼？,"Lí hó, góa kám ē-tàng kā lí tàu-saⁿ-kāng?",R020_L1_FriedSweetRiceCakeVendor_n_l1_v1_greet.wav,FALSE,FALSE,,,,你好，欲愛啥物無？,"Lí-hó, beh ài siáⁿ-mih--bô?"
+,Me 我,"Excuse me, what is this?",請問這是什麼？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,R021_L1_FriedSweetRiceCakeVendor_n_l1_v1_whatis.wav,FALSE,FALSE,,,,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?
+,Vendor 攤販,This is fried sweet rice cake!,這是菜脯粿！,Che sī chhài-pó͘-kóe!,R022_L1_FriedSweetRiceCakeVendor_n_l1_v1_explain.wav,FALSE,FALSE,,,,這是菜頭粿！,Che sī chhài-thâu-kóe!
+,Me 我 · option 選項,How do you sell this?,怎么卖？,Chit khoán mi̍h-kiāⁿ beh án-chóaⁿ bē--leh?,R023_L1_FriedSweetRiceCakeVendor_option_o_l1_v1_001.wav,FALSE,FALSE,,,,按怎賣？,Án-chóaⁿ bē?
+,Me 我,How do you sell this?,怎麼賣？,Ná bē?,R024_L1_FriedSweetRiceCakeVendor_n_l1_v1_howsold.wav,FALSE,FALSE,,,,按怎賣？,Án-chóaⁿ bē?
+,Vendor 攤販,$5 for one or $12 for three.,五箍一個或十二箍三個。,"Gō͘ kho͘ chi̍t ê, á-sī cha̍p-jī kho͘ saⁿ ê.",R025_L1_FriedSweetRiceCakeVendor_n_l1_v1_price.wav,FALSE,FALSE,,,,一个五箍，三个算你十二箍。,"Chi̍t ê gō͘ kho͘, saⁿ ê sǹg lícha̍p-jī kho͘."
+,Me 我 · option 選項,I'll take one.,我要一个。,Góa beh chi̍t ê.,R026_L1_FriedSweetRiceCakeVendor_option_o_l1_v1_002.wav,FALSE,FALSE,,,,,
+,Vendor 攤販,Here you go! Enjoy!,來，請慢用！,"Lâi, chhiáⁿ bān-ēng!",R027_L1_FriedSweetRiceCakeVendor_n_l1_v1_complete.wav,FALSE,FALSE,,,,來，請慢用！,"Lâi, chhiáⁿ bān-iōng!"
+Lesson 1 · Red Bean Pancake Vendor,Vendor 攤販,Hello!,你好！,Lí hó!,Same Greeting Audio,FALSE,FALSE,,,,頭家好！,Thâu-ke hó!
+,Me 我,"Excuse me, what is this?",請問這是什麼？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,Same Asking Audio,FALSE,FALSE,,,,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?
+,Vendor 攤販,This is red bean pancake!,這是紅豆餅！,Che sī âng-tāu-piáⁿ!,R030_L1_RedBeanPancakeVendor_n_l1_v2_explain.wav,FALSE,FALSE,,,,這是紅豆餅！,Che sī âng-tāu-piáⁿ!
+,Me 我 · option 選項,How do you sell this?,怎么卖？,Chit khoán mi̍h-kiāⁿ beh án-chóaⁿ bē--leh?,R031_L1_RedBeanPancakeVendor_option_o_l1_v2_001.wav,FALSE,FALSE,,,,按怎賣？,Án-chóaⁿ bē?
+,Me 我,How do you sell this?,怎麼賣？,Ná bē?,R032_L1_RedBeanPancakeVendor_n_l1_v2_howsold.wav,FALSE,FALSE,,,,按怎賣？,Án-chóaⁿ bē?
+,Vendor 攤販,$5 for one or $12 for three.,五箍一個或十二箍三個。,"Gō͘ kho͘ chi̍t ê, á-sī cha̍p-jī kho͘ saⁿ ê.",R033_L1_RedBeanPancakeVendor_n_l1_v2_price.wav,FALSE,FALSE,,,,一粒五箍，三粒十二箍。,"Chi̍t lia̍p  gō͘ kho͘, saⁿ lia̍p cha̍p-jī kho͘."
+,Me 我 · option 選項,I'll take one.,我要一个。,Góa beh chi̍t ê.,R034_L1_RedBeanPancakeVendor_option_o_l1_v2_002.wav,FALSE,FALSE,,,,,
+,Vendor 攤販,Here you go.,來，請慢用！,"Lâi, chhiáⁿ bān-ēng!",R035_L1_RedBeanPancakeVendor_n_l1_v2_complete.wav,FALSE,FALSE,,,,你的來矣！,Lí ê lâi--ah!
+Lesson 1 · Sweet Potato Ball Vendor,Vendor 攤販,Hello!,你好！,Lí hó!,Same Greeting Audio,FALSE,FALSE,,,,頭家好！,Thâu-ke hó!
+,Me 我,What is this?,請問這是什麼？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,Same Asking Audio,FALSE,FALSE,,,,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?
+,Vendor 攤販,This is sweet potato balls!,這是地瓜球！,Che sī han-chî-kiû!,R038_L1_SweetPotatoBallVendor_n_l1_v3_explain.wav,FALSE,FALSE,,,,這是番薯球！,Che sī han-chî-kiû!
+,Me 我 · option 選項,How do you sell this?,怎么卖？,Chit khoán mi̍h-kiāⁿ beh án-chóaⁿ bē--leh?,R039_L1_SweetPotatoBallVendor_option_o_l1_v3_001.wav,FALSE,FALSE,,,,按怎賣？,Án-chóaⁿ bē?
+,Me 我,How do you sell this?,怎麼賣？,Ná bē?,R040_L1_SweetPotatoBallVendor_n_l1_v3_howsold.wav,FALSE,FALSE,,,,按怎賣？,Án-chóaⁿ bē?
+,Vendor 攤販,$5 for one or $12 for three.,五箍一個或十二箍三個。,"Gō͘ kho͘ chi̍t ê, á-sī cha̍p-jī kho͘ saⁿ ê.",R041_L1_SweetPotatoBallVendor_n_l1_v3_price.wav,FALSE,FALSE,,,,一個五箍，三個十二箍。,"Chi̍t ê gō͘ kho͘, saⁿ ê cha̍p-jī kho͘."
+,Me 我 · option 選項,I'll take one.,我要一个。,Góa beh chi̍t ê.,R042_L1_SweetPotatoBallVendor_option_o_l1_v3_002.wav,FALSE,FALSE,,,,,
+,Vendor 攤販,Here you go! Enjoy!,來，請慢用！,"Lâi, chhiáⁿ bān-ēng!",R043_L1_SweetPotatoBallVendor_n_l1_v3_complete.wav,FALSE,FALSE,,,,來，請慢用！,"Lâi, chhiáⁿ bān-iōng!"
+Lesson 2 · Pepper Bun Vendor,Vendor 攤販,Hello!,你好！,Lí hó!,Same Greeting Audio,FALSE,FALSE,,,,頭家你好！,Thâu-ke lú hó!
+,Me 我,How much is this?,這個多少錢？,Chit ê kúi-chîⁿ?,R045_L2_PepperBunVendor_n_l2_v1_howmuch.wav,FALSE,FALSE,,,,這偌濟錢？,Che lōa-chōe chîⁿ?
+,Vendor 攤販,$6 for one.,一個賣六箍。,Chi̍t ê bē la̍k kho͘.,R046_L2_PepperBunVendor_n_l2_v1_price.wav,FALSE,FALSE,,,,一個六箍。,Chi̍t ê la̍k kho͘.
+,Me 我,"I will take two then, thank you.",來兩個吧，謝謝。,"Lâi nn̄g ê--lah, to-siā.",R047_L2_PepperBunVendor_n_l2_v1_order.wav,FALSE,FALSE,,,,按呢我欲兩個，多謝。,"Án-ne góa beh nn̄g ê, to-siā."
+,Vendor 攤販,Here you go! Thank you for your support!,來！謝謝惠顧！,Lâi! To-siā hō͘-thāi!,R048_L2_PepperBunVendor_n_l2_v1_complete.wav,FALSE,FALSE,,,,來！多謝喔！,Lâi! To-siā--o͘h!
+Lesson 2 · Chicken Wing Rice Roll Vendor,Vendor 攤販,How are you?,你好無？,Lí hó--bô?,R049_L2_ChickenWingRiceRollVendor_n_l2_v2_greet.wav,FALSE,FALSE,,,,你好無？,Lí hó--bô?
+,Me 我,How much is this?,「偌濟是這？」,“Lōa chē sī chit?”,R050_L2_ChickenWingRiceRollVendor_n_l2_v2_howmuch.wav,FALSE,FALSE,,,,這偌濟錢？,Che lōa-chōe chîⁿ?
+,Vendor 攤販,Original price is $7 each.,原本一個七箍。,Goân-pún chi̍t ê chhit kho͘.,R051_L2_ChickenWingRiceRollVendor_n_l2_v2_original.wav,FALSE,FALSE,,,,原底是一个七箍。,"Goân-tóe sī chi̍t hê, chhit kho͘."
+,Vendor 攤販,"But if you buy a box of six, there is a 30% discount!",但你若買一盒六，有三成折扣！,"M̄-koh lí nā bé chi̍t a̍p la̍k, ū saⁿ siâⁿ khàu-pôaⁿ!",R052_L2_ChickenWingRiceRollVendor_n_l2_v2_discount.wav,FALSE,FALSE,,,,毋過你若買六粒一盒，有拍七折！,"M̄-koh lí nā bóe la̍k lia̍p chi̍t a̍h, ū phah chhit-chiat!"
+,Me 我,Great! I will take a box of six please.,好！我共你訂一盒六塊。,Hó! Góa kā lí tēng chi̍t a̍p la̍k tè.,R053_L2_ChickenWingRiceRollVendor_n_l2_v2_order.wav,FALSE,FALSE,,,,好！按呢我買一盒六个。,"Hó! Án-né góa bóe chi̍t a̍h, la̍k hê."
+,Vendor 攤販,Here you go!,來唷！,Lâi--ah!,R054_L2_ChickenWingRiceRollVendor_n_l2_v2_complete.wav,FALSE,FALSE,,,,來唷！生理興旺！,Lâi--iō! Seng-lí heng-ōng!
+,Me 我,May your business prosper!,恭喜恁生理興旺！,Kiong-hí lín seng-lí heng-ōng!,R054b_L2_ChickenWingRiceRollVendor_n_l2_v2_bless.wav,FALSE,FALSE,,,,,
+Lesson 2 · Hsinchu Pork Ball Vendor,Vendor 攤販,Would you like to try some? We have a deal today!,要試吃嗎？今天有做活動！,Beh chia̍h-bô? Kin-á-ji̍t ū oa̍h-tāng!,R055_L2_HsinchuPorkBallVendor_n_l2_v3_greet.wav,FALSE,FALSE,,,,欲試食無？今仔日咧做活動，買有較俗！,"Beh chhì-chia̍h bô? Kin-á-ji̍t teh chò hoa̍t-tōng! Bé, ū khah sio̍k!"
+,Vendor 攤販,We have a buy one get one free deal today!,今天買一送一！,Kin-á-ji̍t bé chi̍t tō͘ sàng chi̍t tō͘!,R056_L2_HsinchuPorkBallVendor_n_l2_v3_bogo.wav,FALSE,FALSE,,,,今仔日買一件送一件！,"Kin-á-ji̍t bé chi̍t-kiāⁿ, sàng chi̍t-kiāⁿ!"
+,Me 我 · option 選項,"Yes, I will try some!",好，我試一點！,"Hó, góa chhì chi̍t-tiám!",R057_L2_HsinchuPorkBallVendor_option_o_l2_v3_001.wav,FALSE,FALSE,,,,好，我來試看！,"Hó, góa lâi chhì--khoàiⁿ!"
+,Me 我,"Yes, I will try some!",好，我試一點！,"Hó, góa chhì chi̍t-tiám!",R058_L2_HsinchuPorkBallVendor_n_l2_v3_try.wav,FALSE,FALSE,,,,好，我來試看！,"Hó, góa lâi chhì--khoàiⁿ!"
+,Me 我 · option 選項,What is this?,這是什麼？,Che sī siáⁿ-mih?,R059_L2_HsinchuPorkBallVendor_option_o_l2_v3_003.wav,FALSE,FALSE,,,,,
+,Vendor 攤販,"This is Hsinchu pork ball, made from pork beaten into a paste.",這是新竹貢丸，用豬肉捶成肉泥做的。,"Che sī Sin-tek kòng-oân, iōng ti-bah tùi--leh chò--ê.",R060_L2_HsinchuPorkBallVendor_n_l2_v3_explain.wav,FALSE,FALSE,,,,這是新竹貢丸，是共豬肉摃甲成糊了後捏做丸仔的。貢丸个「貢」，聽講是對台灣話的「摃」來的。,"Che sī Sin-tek kòng-oân, sī kā ti-bah kòng kà chiâⁿ kô͘ liáu-āu liap chò oân-á. Kòng-oân ê “kòng”, thiaⁿ-kóng, sī tùi Tâi-oân-ōe ê “kòng” lâi--ê."
+,Vendor 攤販,"The name comes from the Hokkien word 摃 (kòng), ""to beat"".",名字來自台語的“摃”，就是捶打的意思。,"Hō-miâ sī ùi Tâi-gí ê “kòng” lâi--ê, tio̍h sī kòng-thûi ê ì-sù.",R061_L2_HsinchuPorkBallVendor_n_l2_v3_name.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Can I try some please?,請問我可以試一點嗎？,Chhiáⁿ-mn̄g góa ē-sái chhì chi̍t-tiám-á--bô?,R062_L2_HsinchuPorkBallVendor_option_o_1783715242014.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Is there a story behind it?,這背後有故事嗎？,Che pōe-āu ū kò͘-sū--bô?,R063_L2_HsinchuPorkBallVendor_option_o_l2_v3_004.wav,FALSE,FALSE,,,,,
+,Vendor 攤販,It is said a devoted son in Fujian made it for his blind mother.,據說是福建一位孝子為盲眼的母親做的。,Thiaⁿ-kóng sī Hok-kiàn chi̍t ūi iú-hàu kiáⁿ ūi sit-bêng ê lāu-bú chò--ê.,R064_L2_HsinchuPorkBallVendor_n_l2_v3_like.wav,FALSE,FALSE,,,,當然會使！新竹貢丸的後壁是有歷史的，據講是明代一個福建的孝子，為著伊青盲的老母發明的肉丸，到清代才傳來台灣。,"Tong-jiân ē-sái! Sin-tek kòng-oân ê āu-piah sī ū le̍k-sú ê, kù-kóng sī Bêng-tāi chi̍t ê Hok-kiàn ê hàu-chú, ūi-tio̍h i chhiⁿ-mê ê lāu-bú hoat-bêng ê bah-oân, kàu Chheng-tāi chiah thoân lâi Tâi-oân."
+,Vendor 攤販,It was brought to Taiwan during the Qing dynasty.,清代傳到了台灣。,Chheng-tiâu thoân kàu Tâi-oân.,R065_L2_HsinchuPorkBallVendor_n_l2_v3_story2.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,That's such a moving story. Why is Hsinchu in the name?,太感人了。為什麼叫新竹貢丸？,Thài kám-tōng--neh. Sī-án-chóaⁿ kiò Sin-tek kòng-oân?,R066_L2_HsinchuPorkBallVendor_option_o_l2_v3_002.wav,FALSE,FALSE,,,,,
+,Vendor 攤販,Because Hsinchu pork balls are the most famous in Taiwan!,因為新竹的貢丸最出名！,In-ūi Sin-tek ê kòng-oân siōng chhut-miâ!,R067_L2_HsinchuPorkBallVendor_n_l2_v3_order.wav,FALSE,FALSE,,,,因為新竹遐的貢丸上出名！,In-ūi Sin-tek hia ê kòng-oân siōng chhut-miâ!
+,Me 我 · option 選項,I will take one.,我要一份。,Góa beh chi̍t hūn.,R068_L2_HsinchuPorkBallVendor_option_o_1783715620822.wav,FALSE,FALSE,,,,,
+,Vendor 攤販,"Here, have a taste!",來，嘗嘗看！,"Lâi, chia̍h-chia̍h--leh!",R069_L2_HsinchuPorkBallVendor_n_l2_v3_taste.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,It's delicious! I will take one.,好好吃！我要一份。,Chin hó-chia̍h! Góa beh chi̍t hūn.,R070_L2_HsinchuPorkBallVendor_option_o_l2_v3_005.wav,FALSE,FALSE,,,,,
+,Vendor 攤販,Here you go and here is your free one too!,來！這是你的，買一送一！,"Lâi! Che sī lí ê, bé chi̍t-kóaⁿ sàng--chi̍t-kóaⁿ!",R071_L2_HsinchuPorkBallVendor_n_l2_v3_complete.wav,FALSE,FALSE,,,,來！這你的，啊閣送你一個！,"Lâi! Che lí hê, ah koh sàng lí chi̍t hê!"
+Lesson 2 · Tube Rice Pudding Vendor,Vendor 攤販,Greetings.,你好。,Lí hó.,Same Greeting Audio,FALSE,FALSE,,,,頭家好！,Thâu-ke hó!
+,Me 我,How much is this?,這個多少錢？,Chit ê kúi-chîⁿ?,Same Asking Audio,FALSE,FALSE,,,,這偌濟錢？,Che gōa-chē chîⁿ?
+,Vendor 攤販,8 dollars for one.,一個賣八箍。,Chi̍t ê bē peh kho͘.,R074_L2_TubeRicePuddingVendor_n_l2_v4_price.wav,FALSE,FALSE,,,,一個八箍。,Chi̍t ê peh kho͘.
+,Me 我 · option 選項,Can it be cheaper?,可以便宜点吗？,Kám ē-sái khah sio̍k--leh?,,FALSE,FALSE,,,,,
+,Me 我,Can it be a little cheaper?,可以便宜點嗎？,ē-sái khah sio̍k--chi̍t-tiám-á--bô?,R076_L2_TubeRicePuddingVendor_n_l2_v4_bargain.wav,FALSE,FALSE,,,,敢會使較俗一點仔？,Kám ē-sái khah sio̍k chi̍t-tiám-á?
+,Vendor 攤販,"Sorry, I cannot. This is already the best price.",不行，這已經是最便宜的價格了！,"Bē-sái--lah, che í-keng sī siōng sio̍k ê kè-siàu--ah!",R077_L2_TubeRicePuddingVendor_n_l2_v4_reject.wav,FALSE,FALSE,,,,袂使啦，這已經是上俗的價數矣！,"Bē-sái--lah, che í-keng sī siōng sio̍k ê kè-siàu--ah!"
+,Me 我 · option 選項,"No worries, I will take one.",没关系，我要一个。,"Bô iàu-kín, góa beh the̍h chi̍t ê.",,FALSE,FALSE,,,,,
+,Me 我,"No worries, I will take one.",沒關係，我要一個。,"Bô iàu-kín, góa beh chi̍t ê.",R079_L2_TubeRicePuddingVendor_n_l2_v4_order.wav,FALSE,FALSE,,,,無要緊，我欲一個。,"Bô iàu-kín, góa beh chi̍t ê."
+,Vendor 攤販,Here you go! Thank you!,來！謝謝！,Lâi! To-siā!,R080_L2_TubeRicePuddingVendor_n_l2_v4_complete.wav,FALSE,FALSE,,,,來！多謝！,Lâi! To-siā!
+Lesson 2 · Steamed Taro Cake Vendor,Vendor 攤販,Hello!,你好！,Lí hó!,Same Greeting Audio,FALSE,FALSE,,,,頭家好！,Thâu-ke hó!
+,Me 我,How much is this?,這個多少錢？,Chit ê kúi-chîⁿ?,Same Asking Audio,FALSE,FALSE,,,,這偌濟錢？,Che gōa-chē chîⁿ?
+,Vendor 攤販,$6 for one.,一個賣六箍。,Chi̍t ê bē la̍k kho͘.,R083_L2_SteamedTaroCakeVendor_n_l2_v5_price.wav,FALSE,FALSE,,,,一個六箍。,Chi̍t ê la̍k kho͘.
+,Me 我,Can it be a little cheaper?,可以便宜點嗎？,ē-sái khah sio̍k--chi̍t-tiám-á--bô?,R084_L2_SteamedTaroCakeVendor_n_l2_v5_bargain.wav,FALSE,FALSE,,,,敢會使較俗一點仔？,Kám ē-sái khah sio̍k chi̍t-tiám-á?
+,Vendor 攤販,Okay fine! 5 dollars You have a good eye.,好吧！給你五箍。你很會買東西！,Hó--lah! Hō͘ lí gō͘ kho͘. Lí chiok gâu bé mi̍h-kiāⁿ--ê!,R085_L2_SteamedTaroCakeVendor_n_l2_v5_accept.wav,FALSE,FALSE,,,,好啦！算你五箍。你真𠢕買物件！,Hó--lah! Sǹg lí gō͘ kho͘. Lí chin gâu bé mi̍h-kiāⁿ!
+,Me 我,Thank you so much.,謝謝你！,To-siā--o͘h!,R086_L2_SteamedTaroCakeVendor_n_l2_v5_order.wav,FALSE,FALSE,,,,真多謝你！,Chin to-siā lí!
+,Vendor 攤販,Here you go! Come back again!,來！歡迎再來！,Lâi! Hoan-gêng koh lâi--o͘h!,R087_L2_SteamedTaroCakeVendor_n_l2_v5_complete.wav,FALSE,FALSE,,,,來！歡迎閣再來！,Lâi! Hoan-gêng koh-chài lâi!
+Lesson 3 · Oyster Omelette Vendor,Vendor 攤販,Hello.,你好。,Lí hó.,Same Greeting Audio,FALSE,FALSE,,,,頭家你好！,Thâu-ke lí hó!
+,Me 我,What is this dish?,請問這是什麼？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,Same Asking Audio,FALSE,FALSE,,,,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?
+,Vendor 攤販,This is oyster omelette! Made with fresh oysters and egg.,這是蚵仔煎！用新鮮蚵仔和雞蛋做的。,Che sī o-á-pêng! Iōng chhiⁿ ê o-á kah nn̄g chò--ê.,R090_L3_OysterOmeletteVendor_n_l3_v1_explain.wav,FALSE,FALSE,,,,這是蚵仔煎！用上青的蚵仔𩛩卵煎的。,Che sī ô-á-chian! Iōng siōng-chhiⁿ ê ô-á kàu nn̄g chian--ê.
+,Me 我,What is inside?,裡面有什麼？,Lāi-té ū siáⁿ-mih?,R091_L3_OysterOmeletteVendor_n_l3_v1_inside.wav,FALSE,FALSE,,,,內底有啥物？,Lāi-té ū siáⁿ-mih?
+,Vendor 攤販,"Oysters, egg, sweet potato starch, and vegetables.",蚵仔、雞蛋、地瓜粉還有蔬菜！,"o-á, ke-nn̄g, tāu-hū koh ū chhài-se!",R092_L3_OysterOmeletteVendor_n_l3_v1_vendor_inside.wav,FALSE,FALSE,,,,蚵仔、雞卵、番薯粉閣有青菜！,"Ô-á, ke-nn̄g, han-chû-hún ah koh ū chhiⁿ-chhài!"
+,Vendor 攤販,Which sauce would you like?,你要哪種醬？,Lí beh ài siáⁿ-mih chiùⁿ?,R093_L3_OysterOmeletteVendor_n_l3_v1_sauce_ask.wav,FALSE,FALSE,,,,你欲配佗一種油？,Lí beh tó chi̍t chióng chiùⁿ?
+,Vendor 攤販,"We have original sauce, wasabi, or Thai sweet chili sauce!",我們有原味照燒醬、哇沙米、或泰式甜辣醬！,"gún ū goân-bī chiàu-sio chhò͘, hoa-koan-chhì-suh, ia̍h-sī Thài-kok tiⁿ-khó͘-chiùⁿ!",R094_L3_OysterOmeletteVendor_n_l3_v1_sauce_options.wav,FALSE,FALSE,,,,咱遮有招牌醬、哇沙米、佮泰國式的番薑仔醬！,"Lán chia ū chiau-pâi chiùⁿ, oa-sá-bih, kah Thài-kok-sek ê hoan-kiuⁿ-á-chiùⁿ!"
+,Me 我 · option 選項,Original sauce please!,原味照燒醬！,Goân-bī chiàu sio chhò͘!,R095_L3_OysterOmeletteVendor_option_o_l3_v1_002.wav,FALSE,FALSE,,,,招牌醬！,Chiau-pâi chiùⁿ!
+,Me 我 · option 選項,Wasabi please!,哇沙米！,O͘-bah-sáng!,R096_L3_OysterOmeletteVendor_option_o_l3_v1_003.wav,FALSE,FALSE,,,,哇沙米！,Wa-sá-bih!
+,Me 我 · option 選項,Thai sweet chili sauce please!,泰式甜辣醬！,Thài-se ê tiⁿ-chhò͘!,R097_L3_OysterOmeletteVendor_option_o_l3_v1_004.wav,FALSE,FALSE,,,,泰國式的甜辣仔！,Thài-kok-sek ê tiⁿ-loa̍h-á!
+,Vendor 攤販,Here you go! Enjoy!,來！請慢用！,Lâi! Chhiáⁿ bān-ēng!,R098_L3_OysterOmeletteVendor_n_l3_v1_complete.wav,FALSE,FALSE,,,,來！慢慢仔食！,Lâi! Bān-bān-á chia̍h!
+,Me 我,Original sauce please!,原味照燒醬！,Goân-bī chiàu sio chhò͘!,Same audio as I95,FALSE,FALSE,,,,招牌醬！,Chiau-pâi chiùⁿ!
+,Me 我,Thai sweet chili sauce please!,泰式甜辣醬！,Thài-se ê tiⁿ-chhò͘!,Same audio as l97,FALSE,FALSE,,,,泰國式的甜辣仔！,Thài-kok-sek ê tiⁿ-loa̍h-á!
+,Me 我,Wasabi please!,哇沙米！,O͘-bah-sáng!,Same audio as l96,FALSE,FALSE,,,,哇沙米！,Wa-sá-bih!
+Lesson 3 · Bahwan Vendor,Vendor 攤販,What can i get you.,欲食啥物？,beh chia̍h siáⁿ-mih?,R102_L3_BahwanVendor_n_l3_v2_greet.wav,FALSE,FALSE,,,,頭家欲食啥？,Thâu-ke beh chia̍h siahⁿ?
+,Me 我,What is this dish?,請問這是什麼？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,R103_L3_BahwanVendor_n_l3_v2_whatis.wav,FALSE,FALSE,,,,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?
+,Vendor 攤販,"This is Bahwan, a traditional Taiwanese dumpling.",這是肉圓！台灣傳統小吃。,Che sī bah-iuⁿ! Tâi-oân thoân-thóng liāu-lí.,R104_L3_BahwanVendor_n_l3_v2_explain.wav,FALSE,FALSE,,,,這肉圓啦，台灣傳統的點心。,Che bah-oân lah! Tâi-oân thoân-thóng ê tiám-sim.
+,Me 我,What is inside?,裡面有什麼？,Lāi-té ū siáⁿ-mih?,R105_L3_BahwanVendor_n_l3_v2_inside.wav,FALSE,FALSE,,,,內底有啥物？,Lāi-té ū sím-mi̍h?
+,Vendor 攤販,Inside there is pork and bamboo shoots! The skin is made from sweet potato starch and rice flour.,裡面有豬肉和竹筍！外皮是用地瓜粉和在來米粉做的。,Lāi-bīn ū ti-bah kah tek-sún! Gōa-phôe sī iōng chhài-thâu-hún kah chāi-lâi-bí-hún chò--ê.,R106_L3_BahwanVendor_n_l3_v2_vendor_inside.wav,FALSE,FALSE,,,,內底有豬肉佮筍乾！皮是怙番薯粉佮秫米粉做的。,Lāi-té ū ti-bah kah sún-koaⁿ! Phê sī kō͘ han-chû-hún kah chāi-lâi-bí-hún chò--ê.
+,Me 我,That sounds amazing! I will take one.,聽起來很特別！我要一個。,Thiaⁿ kah chiok te̍k-pia̍t--ê! Góa mā beh ài chi̍t ê.,R107_L3_BahwanVendor_n_l3_v2_order.wav,FALSE,FALSE,,,,聽起來真特別！我欲愛一 粒。,Thiaⁿ--khí-lâi chin te̍k-pia̍t! Góa beh-ài chi̍t lia̍p.
+,Vendor 攤販,"Watch closely — we steam it first, then fry it until golden!",你看！先蒸過再炸到金黃色！,Lí khòaⁿ! Seng chhoe-kún chiah chian kah kim-ku̍t-á-sek--neh!,R108_L3_BahwanVendor_n_l3_v2_prep_note.wav,FALSE,FALSE,,,,你看！先炊過才閣糋乎赤赤！,Lí khòaⁿ! Seng chhoe--kòe chiah koh chìⁿ ho͘ chhiah-chhiah!
+,Vendor 攤販,Here you go! Enjoy your Bahwan!,來！請慢用！,Lâi! Chhiáⁿ bān-ēng!,R109_L3_BahwanVendor_n_l3_v2_complete.wav,FALSE,FALSE,,,,肉圓來！恁沓沓仔用唅！,Bah-oân lâi! Lín ta̍uh-ta̍uh-á ēng haⁿh!
+Lesson 3 · Danzai Noodles Vendor,Vendor 攤販,Hello!,你好！,Lí hó!,Same Greeting Audio,FALSE,FALSE,,,,你好！,Lí hó!
+,Me 我,"Excuse me, what is this dish?",請問這是什麼？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,Same Asking Audio,FALSE,FALSE,,,,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?
+,Vendor 攤販,This is danzai noodles! Thin noodles in a rich shrimp broth.,這是擔仔麵！細麵條配上鮮美的蝦湯。,Che sī tàⁿ-á-mī! Sió mī-sòaⁿ phòe chheng-bān hó-chia̍h ê hê-thng.,R112_L3_DanzaiNoodlesVendor_n_l3_v3_explain.wav,FALSE,FALSE,,,,這是擔仔麵！幼麵配清甜的蝦仔湯。,Che sī tàⁿ-á-mī! Iù-mī phòe chheng-tiⁿ ê hê-á-thng.
+,Me 我,What is inside?,裡面有什麼？,Lāi-té ū siáⁿ-mih?,R113_L3_DanzaiNoodlesVendor_n_l3_v3_inside.wav,FALSE,FALSE,,,,內底有啥物？,Lāi-tóe ū siáⁿ-mi̍h?
+,Vendor 攤販,"Inside there is minced pork, shrimp, and a boiled egg!",裡面有肉燥、蝦子還有滷蛋！,"lāi-bīn ū bah-chàng, hê-á koh ū ló͘ nn̄g!",R114_L3_DanzaiNoodlesVendor_n_l3_v3_vendor_inside.wav,FALSE,FALSE,,,,內底有肉燥、蝦仔閣有滷卵！,"Lāi-tóe ū bah-sò, hê-á koh ū ló͘-nn̄g!"
+,Me 我,It sounds delicious but I am too full. No thank you.,聽起來很好吃，但是我吃太飽了。不用了，謝謝！,"Thiaⁿ kóng chin hó-chia̍h, m̄-koh góa í-keng pá liu-liu--ah. Bián--lah!",R115_L3_DanzaiNoodlesVendor_n_l3_v3_decline.wav,FALSE,FALSE,,,,聽起來真好食，毋過我食甲傷飽矣。歹勢啦！,"Thiaⁿ--khí-lâi chin hó-chia̍h, m̄-koh góa chia̍h kah siuⁿ pá--ah. Pháiⁿ-sè-lah!"
+,Vendor 攤販,No problem! Come back next time!,沒關係！下次再來！,Bô iàu-kín! Āu-pái chiah-koh lâi!,R116_L3_DanzaiNoodlesVendor_n_l3_v3_end.wav,FALSE,FALSE,,,,無要緊！後擺閣來！,Bőa-kín! Āu-pái koh lâi!
+Lesson 3 · Minced Pork Rice Vendor,Vendor 攤販,Hello.,你好。,Lí hó.,Same Greeting Audio,FALSE,FALSE,,,,你好。,Lí-hó.
+,Me 我,What is this dish?,請問這是什麼？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,Same Asking Audio,FALSE,FALSE,,,,請問這是啥物？,Chhiáⁿ-mn̄g che sī sím-mih?
+,Vendor 攤販,This is minced pork rice!,這是滷肉飯！滷豬肉配白飯。,Che sī ló͘-bah-pn̄g! Ló͘ bah phòe pe̍h-bí.,R119_L3_MincedPorkRiceVendor_n_l3_v4_explain.wav,FALSE,FALSE,,,,這是滷肉飯！滷豬肉配白飯。,Che sī ló͘-bah-pn̄g! Ló͘ ti-bah phòe pe̍h-pn̄g.
+,Me 我,Does this contain seafood? I am allergic to seafood.,這個裡面有海鮮嗎？我對海鮮過敏。,Chit lāi-té ū hái-sán--bô? Góa tùi hái-sán kòe-bín.,R120_L3_MincedPorkRiceVendor_n_l3_v4_allergen_ask.wav,FALSE,FALSE,,,,這內底敢有海產？我對海產過敏。,Che lāi-té kám ū hái-sán? Góa tùi hái-sán kòe-bín.
+,Vendor 攤販,"No seafood at all! Just pork, soy sauce, and spices.",完全沒有海鮮！只有豬肉、醬油和香料。,"liân hái-sán to bô, kan-na ū ti-bah, tāu-iû kah hiuⁿ-liāu.",R121_L3_MincedPorkRiceVendor_n_l3_v4_no_allergen.wav,FALSE,FALSE,,,,海產完全攏無！干焦有豬肉、豆油佮芳料。,"Hái-sán oân-choân lóng bô! Kan-taⁿ ū tu-bah, tāu-iû kah phang-liāu."
+,Me 我,Perfect! I will take one then.,太好了！那我要一個。,Thài hó--ah! Góa mā beh chi̍t ê.,R122_L3_MincedPorkRiceVendor_n_l3_v4_order.wav,FALSE,FALSE,,,,真好呢！按呢我愛一个。,Chin hó--neh! Án-ne góa ài chi̍t ê.
+,Vendor 攤販,Here you go! Enjoy!,來！請慢用！,Lâi! Chhiáⁿ bān-ēng!,R123_L3_MincedPorkRiceVendor_n_l3_v4_complete.wav,FALSE,FALSE,,,,來！請沓沓仔用！,Lâi! Chhiáⁿ ta̍uh-ta̍uh-á ēng!
+Lesson 3 · Beef Noodle Soup Vendor,Vendor 攤販,Greetings.,你好。,Lí hó.,Same Greeting Audio,FALSE,FALSE,,,,頭家啊！來喔！,Thâu-ke ah! Lâi--ooh!
+,Me 我,"Excuse me, what is this dish?",請問這是什麼？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?,Same Asking Audio,FALSE,FALSE,,,,請問這是啥物？,Chhiáⁿ-mn̄g che sī siáⁿ-mih?
+,Vendor 攤販,This is Taiwan beef noodle soup! Our broth is simmered for 12 hours.,這是台灣牛肉麵！我們的湯頭熬了十二個小時。,Che sī Tâi-oân gû-bah-mī! Lán ê thng-thâu khò͘ cha̍p-jī tiám-cheng.,R126_L3_BeefNoodleSoupVendor_n_l3_v5_explain.wav,FALSE,FALSE,,,,這是牛肉麵！阮个湯𤉙有十二點鐘呢。,Che sī Tâi-oân gû-bah-mī! Goán ê thng kûn ū cha̍p-jī tiám-cheng neh!
+,Me 我,Does this contain beef? I am allergic to beef.,這個裡面有牛肉嗎？我對牛肉過敏。,Chit lāi-té ū gû-bah--bô? Góa tùi gû-bah kòe-bín.,R127_L3_BeefNoodleSoupVendor_n_l3_v5_allergen_ask.wav,FALSE,FALSE,,,,這內底敢有牛肉？我對牛肉過敏。,Chit lāi-té kám ū gû-bah? Góa tùi gû-bah kòe-bín.
+,Vendor 攤販,"Yes, it does contain beef sorry.",對，裡面有牛肉。不好意思！,"Tio̍h, lāi-té ū gû-bah. Pháiⁿ-sè!",R128_L3_BeefNoodleSoupVendor_n_l3_v5_has_allergen.wav,FALSE,FALSE,,,,著，有牛肉。歹勢！,"Tio̍h, ū gû-bah. Pháiⁿ-sè!"
+,Me 我,No thank you then.,沒關係。不用了，謝謝！,"Bô iàu-kín. Bián the̍h--lah, to-siā!",R129_L3_BeefNoodleSoupVendor_n_l3_v5_decline.wav,FALSE,FALSE,,,,無要緊，免啦，多謝！,"Bô iàu-kín, bián--lah, to-siā!"
+,Vendor 攤販,Sorry about that! Come back for something else!,不好意思！歡迎下次再來！,Pháiⁿ-sè! Lēng-kang chiah-koh lâi--lah!,R130_L3_BeefNoodleSoupVendor_n_l3_v5_end.wav,FALSE,FALSE,,,,歹勢！後擺閣來喔！,Pháiⁿ-sè! Āu-pái koh lâi--o͘!
+Lesson 3 · Sausage Vendor,Me 我,What is this?,這是什麼？,Che sī siáⁿ-mih?,Same Asking Audio,FALSE,FALSE,,,,,
+,Vendor 攤販,"This is small sausage in large sausage, a dish with a meat sausage placed on top of a sticky rice sausage, served with different seasonings and Taiwanese pickles.",這是大腸包小腸，大的糯米腸裡面包了小的肉腸，所以叫大腸包小腸，上面有各種調料和酸菜。,"Che sī tōa-tn̂g pau sió-tn̂g, tōa ê chu̍t-bí-kô͘ lāi-té pau sió ê bah-kô͘, só͘-í kiò-chò tōa-tn̂g pau sió-tn̂g, téng-bīn ū kok-chióng tiâu-lē kap sng-chhài.",R132_L3_SausageVendor_n_l3_v6_explain.wav,FALSE,FALSE,,,,,
+,Me 我,Sounds delicious!,聽起來很不錯！,Thiaⁿ kah chiâⁿ hó-thiaⁿ!,R133_L3_SausageVendor_n_l3_v6_like.wav,FALSE,FALSE,,,,,
+,Vendor 攤販,"Of course, this dish was commonly brought to work by laborers.",當然了，這可是很多工作的人喜歡帶的點心。,"tong-jiân--lo͘h, che sī chin chē kang-chok-jîn-lâng ài tòa ê tiám-sim.",R134_L3_SausageVendor_n_l3_v6_story.wav,FALSE,FALSE,,,,,
+,Me 我,I will have one.,我要一份。,Góa beh chi̍t tiuⁿ.,R135_L3_SausageVendor_n_l3_v6_order.wav,FALSE,FALSE,,,,,
+Lesson 4 · Bubble Tea Vendor,Vendor 攤販,Greetings.,你好。,Lí hó.,Same Greeting Audio,FALSE,FALSE,,,,頭家啊！,Thâu-ke--ah!
+,Vendor 攤販,What would you like?,歡迎！你要什麼？,Hoan-gêng! Lí beh siáⁿ-mih?,R137_L4_BubbleTeaVendor_n_l4_v1_menu.wav,FALSE,FALSE,,,,歡迎！你欲愛啥物？,Hoan-gêng! Lí beh ài siáⁿ-mih?
+,Me 我 · option 選項,Large please!,大杯！,Tōa-poe--ê!,R138_L4_BubbleTeaVendor_option_o_l4_v1_001.wav,FALSE,FALSE,,,,大杯！,Tōa-poe!
+,Me 我 · option 選項,Medium please!,中杯！,Tiong-poe!,R139_L4_BubbleTeaVendor_option_o_l4_v1_002.wav,FALSE,FALSE,,,,中杯！,Tiong-poe!
+,Me 我 · option 選項,Small please!,小杯！,Sió poe!,R140_L4_BubbleTeaVendor_option_o_l4_v1_003.wav,FALSE,FALSE,,,,細杯的！,Sè-poe--e!
+,Vendor 攤販,What sugar level would you like?,你要幾分糖？,Lí beh the̍h kúi hun thn̂g?,R141_L4_BubbleTeaVendor_n_l4_v1_sugar_ask.wav,FALSE,FALSE,,,,你欲愛幾分糖？,Lí beh ài kúi-hun thn̂g?
+,Me 我 · option 選項,No sugar!,無糖！,bô thn̂g!,R142_L4_BubbleTeaVendor_option_o_l4_v1_004.wav,FALSE,FALSE,,,,無糖！,Bô thn̂g!
+,Me 我 · option 選項,30% sugar!,三分糖！,saⁿ hun thn̂g!,R143_L4_BubbleTeaVendor_option_o_l4_v1_005.wav,FALSE,FALSE,,,,三分糖！,Saⁿ-hun-thn̂g!
+,Me 我 · option 選項,Half sugar!,半糖！,pòaⁿ-thn̂g!,R144_L4_BubbleTeaVendor_option_o_l4_v1_006.wav,FALSE,FALSE,,,,半糖！,Pòaⁿ-thn̂g!
+,Me 我 · option 選項,70% sugar!,七分糖！,chhit hun thn̂g!,R145_L4_BubbleTeaVendor_option_o_l4_v1_007.wav,FALSE,FALSE,,,,七分糖！,Chhit-hun-thn̂g!
+,Me 我 · option 選項,Full sugar!,全糖！,choân-thn̂g!,R146_L4_BubbleTeaVendor_option_o_l4_v1_008.wav,FALSE,FALSE,,,,正常甜！,Chèng-siông tiⁿ!
+,Vendor 攤販,What ice level would you like.,你要幾分冰？,Lí beh kúi hun peng?,R147_L4_BubbleTeaVendor_n_l4_v1_ice_ask.wav,FALSE,FALSE,,,,你欲偌多冰角？,Lí beh lōa-chōe peng-kak?
+,Me 我 · option 選項,No ice!,去冰！,Khì-peng!,R148_L4_BubbleTeaVendor_option_o_l4_v1_009.wav,FALSE,FALSE,,,,毋免，涼的就好！,"M̄-bián, liâng ê tio̍h hó!"
+,Me 我 · option 選項,Less ice!,少冰！,Chió-peng!,R149_L4_BubbleTeaVendor_option_o_l4_v1_010.wav,FALSE,FALSE,,,,少冰！,Chió peng!
+,Me 我 · option 選項,Normal ice!,正常冰！,chèng-siông peng!,R150_L4_BubbleTeaVendor_option_o_l4_v1_011.wav,FALSE,FALSE,,,,正常冰！,Chèng-siông peng!
+,Me 我 · option 選項,Extra ice!,多冰！,To-peng!,R151_L4_BubbleTeaVendor_option_o_l4_v1_012.wav,FALSE,FALSE,,,,愛落冰角！,Ài lo̍h peng-kak!
+,Vendor 攤販,Which topping would you like?,你要加什麼料？,Lí beh chham siáⁿ-mih liāu?,R152_L4_BubbleTeaVendor_n_l4_v1_topping_ask.wav,FALSE,FALSE,,,,你欲加啥物料？,Lí beh ke siáⁿ-mih liāu?
+,Me 我 · option 選項,Tapioca pearls please!,加珍珠！,ka chu-pó!,R153_L4_BubbleTeaVendor_option_o_l4_v1_013.wav,FALSE,FALSE,,,,摻粉圓仔！,chham hún-îⁿ-á!
+,Me 我 · option 選項,Coconut jelly please!,加椰果！,ka iâ-chí!,R154_L4_BubbleTeaVendor_option_o_l4_v1_014.wav,FALSE,FALSE,,,,愛摻椰果！,Ài chham iâ-kó!
+,Me 我 · option 選項,Red bean please!,加紅豆！,ka âng-tāu!,R155_L4_BubbleTeaVendor_option_o_l4_v1_015.wav,FALSE,FALSE,,,,摻紅豆！,Chham âng-tāu!
+,Me 我 · option 選項,No toppings!,不要加料！,Mài ka-liāng--lah!,R156_L4_BubbleTeaVendor_option_o_l4_v1_016.wav,FALSE,FALSE,,,,毋免摻料！,M̄-bián chham liāu!
+,Vendor 攤販,Here is your bubble tea.,好的！你的珍珠奶茶來了！,Hó--lah! Lí ê chin-chu lâi--ah!,R157_L4_BubbleTeaVendor_n_l4_v1_complete.wav,FALSE,FALSE,,,,好！你的摵仔茶來矣！,Hó! Lí ê chhe̍k-á-tê lâi--ah!
+,Me 我,I would like a bubble tea please. What sizes do you have?,我要一杯珍珠奶茶。請問有什麼size？,Góa beh chi̍t poe chin-chu lâi-thng. Chhiáⁿ-mn̄g ū siáⁿ-mih tōa-sòe?,R173_L4_BubbleTeaVendor_n_l4_v1_size_ask.wav,FALSE,FALSE,,,,我愛一杯奶茶。請問有分大杯細杯無？,"Góa ài chi̍t poe ling-tê. Chhiáⁿ-mn̄g ū hun tōa-poe, sè-poe--bô?"
+Lesson 4 · Tofu Vendor,Vendor 攤販,Greetings.,你好。,Lí hó.,Same Greeting Audio,FALSE,FALSE,,,,頭家好！,Thâu-ke hó!
+,Vendor 攤販,Which topping would you like?,歡迎！我們今天的豆花很嫩！你要加什麼料？,"Hoan-gêng! Lán kin-á-ji̍t ê tāu-hū chin nńg--neh, lí beh ke chham siáⁿ-mih chhài?",R176_L4_TofuVendor_n_l4_v2_explain.wav,FALSE,FALSE,,,,歡迎！阮今仔日的豆花真幼！你欲加啥物料？,Hoan-gêng! Goán kin-á-ji̍t ê tāu-hoe chin iù! Lí beh ke siáⁿ-mih liāu?
+,Vendor 攤販,"We have red bean, taro, peanut, and grass jelly.",我們有紅豆、芋頭、花生還有仙草！,"gún ū âng-tāu, ō͘-á, hoan-be̍h kah sian-ko!",R177_L4_TofuVendor_n_l4_v2_topping_ask.wav,FALSE,FALSE,,,,阮有紅豆、芋仔、土豆閣有仙草！,"Goán ū âng-tāu, ō͘-á, thô͘-tāu koh ū sian-chháu!"
+,Me 我 · option 選項,Red bean please!,加紅豆！,ka âng-tāu!,R178_L4_TofuVendor_option_o_l4_v2_001.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Peanut please!,加花生！,ka hô͘-sîn!,R179_L4_TofuVendor_option_o_l4_v2_003.wav,FALSE,FALSE,,,,加土豆！,Ke thô͘-tāu!
+,Me 我 · option 選項,Grass jelly please!,加仙草！,ka-sian-chháu!,R180_L4_TofuVendor_option_o_l4_v2_004.wav,FALSE,FALSE,,,,摻仙草！,Chham chhian-chháu!
+,Vendor 攤販,Would you like more or less syrup?,糖水要多一點還是少一點？,Thn̂g-chúi ài khah chē--chi̍t-tiám-á ia̍h sī khah chió--chi̍t-tiám-á?,R181_L4_TofuVendor_n_l4_v2_adjust_ask.wav,FALSE,FALSE,,,,糖水欲加較濟抑是較少？,Thn̂g-chúi beh ke khah chē ā-sī khah chió?
+,Me 我 · option 選項,More syrup please!,多放一點！,Khah chhun--leh!,R182_L4_TofuVendor_option_o_l4_v2_005.wav,FALSE,FALSE,,,,蜜攪較濟咧！,Bi̍t kiáu khah chē--leh!
+,Me 我 · option 選項,"It is fine as is, thank you!",這樣就好了，謝謝！,"Án-ne tō hó--ah, to-siā!",R183_L4_TofuVendor_option_o_l4_v2_007.wav,FALSE,FALSE,,,,,
+,Vendor 攤販,Here you go. Enjoy your tofu pudding.,來！請慢用！,Lâi! Chhiáⁿ bān-ēng!,R184_L4_TofuVendor_n_l4_v2_complete.wav,FALSE,FALSE,,,,來！你的豆花請慢用！,Lâi! Lí ê tāu-hoe chhiáⁿ bān-iōng!
+,Me 我,"It is perfect as it is, thank you.",這樣就好了，謝謝！,"Án-ne tō hó--ah, to-siā!",Same audio as l167,FALSE,FALSE,,,,按呢就好矣，多謝！,"Án-ne tō hó--ah, to-siā!"
+,Me 我,Grass jelly please.,加仙草！,ka-sian-chháu!,R186_L4_TofuVendor_n_l4_v2_grass_jelly.wav,FALSE,FALSE,,,,摻仙草！,Chham chhian-chháu!
+,Me 我,Less syrup please.,足濟的請你著愛來食喔！,Chiok chē--ê lí tio̍h-ài lâi chia̍h--o͘h!,R187_L4_TofuVendor_n_l4_v2_less_syrup.wav,FALSE,FALSE,,,,蜜較少咧！,Bi̍t khah chió--leh!
+,Me 我,More syrup please.,多放一點！,Khah chhun--leh!,R188_L4_TofuVendor_n_l4_v2_more_syrup.wav,FALSE,FALSE,,,,蜜攪較濟咧！,Bi̍t kiáu khah chē--leh!
+,Me 我,Peanut please.,加花生！,ka hô͘-sîn!,R189_L4_TofuVendor_n_l4_v2_peanut.wav,FALSE,FALSE,,,,加土豆！,Ke thô͘-tāu!
+,Me 我,Red bean please and add more syrup.,加紅豆！然後多放一點糖水！,Kaâi âng-tāu! Jiân-āu ke pàng chi̍t-kóa thn̂g-chúi!,R190_L4_TofuVendor_n_l4_v2_red_bean.wav,FALSE,FALSE,,,,加紅豆！閣糖水加較濟咧！,Ke âng-tāu! Koh thn̂g-chúi ke khah chē--leh!
+,Me 我,Taro please and less syrup.,加芋頭！然後少放點糖水！,Ka ō͘-á! Jiân-āu khah chió pàng tām-sám thn̂g-chúi!,R191_L4_TofuVendor_n_l4_v2_taro.wav,FALSE,FALSE,,,,加芋仔！閣糖水較少咧！,Ke ō͘-á! Koh thn̂g-chúi khah chió--leh!
+Lesson 4 · Shaved Ice Vendor,Vendor 攤販,Hey.,嘿！,Heh!,R192_L4_ShavedIceVendor_n_l4_v3_greet.wav,FALSE,FALSE,,,,頭家啊！,Thâu-ke ah!
+,Vendor 攤販,What toppings would you like?,歡迎！我們的剉冰很消暑！你要加什麼料？,Hoan-gêng! Lán ê chhoah-peng chiâⁿ siau-iāng! Lí beh ke chham siáⁿ-mih liāu?,R193_L4_ShavedIceVendor_n_l4_v3_explain.wav,FALSE,FALSE,,,,歡迎！阮的剉冰真消暑！你欲加啥物料？,Hoan-gêng! Goán ê chhoah-peng chin siau-sú! Lí beh ke siáⁿ-mih liāu?
+,Vendor 攤販,"We have taro balls, red bean, and mung bean.",我們有芋圓、紅豆還有綠豆！,"gún ū ō͘-ko, âng-tāu kah le̍k-tāu!",R194_L4_ShavedIceVendor_n_l4_v3_topping_ask.wav,FALSE,FALSE,,,,阮有芋圓、紅豆閣有綠豆！,"Goán ū ō͘-îⁿ, âng-tāu koh ū le̍k-tāu!"
+,Me 我 · option 選項,Taro balls please!,加芋圓！,ka ō͘-lián!,R195_L4_ShavedIceVendor_option_o_l4_v3_001.wav,FALSE,FALSE,,,,加芋圓！,Ke ō͘-îⁿ!
+,Me 我 · option 選項,Red bean please!,加紅豆！,ka âng-tāu!,R196_L4_ShavedIceVendor_option_o_l4_v3_002.wav,FALSE,FALSE,,,,加紅豆！,Ke âng-tāu!
+,Me 我 · option 選項,Mung bean please!,加綠豆！,ka le̍k-tāu!,R197_L4_ShavedIceVendor_option_o_l4_v3_003.wav,FALSE,FALSE,,,,摻綠豆仔！,Chham le̍k-tāu-á!
+,Vendor 攤販,How much syrup would you like?,你要加多少糖水？,Lí beh ke gōa-chē thn̂g-á-chúi?,R198_L4_ShavedIceVendor_n_l4_v3_syrup_ask.wav,FALSE,FALSE,,,,你欲加偌濟糖水？,Lí beh ke gōa-chē thn̂g-chúi?
+,Me 我 · option 選項,Half syrup!,半糖！,pòaⁿ-thn̂g!,R199_L4_ShavedIceVendor_option_o_l4_v3_005.wav,FALSE,FALSE,,,,半糖！,Pòaⁿ-thn̂g!
+,Me 我 · option 選項,Full syrup!,全糖！,choân-thn̂g!,R200_L4_ShavedIceVendor_option_o_l4_v3_006.wav,FALSE,FALSE,,,,全糖！,Choân-thn̂g!
+,Vendor 攤販,Here you go stay cool.,來！消暑一下！,Lâi! Chia̍h-siau--chi̍t-ē!,R201_L4_ShavedIceVendor_n_l4_v3_complete.wav,FALSE,FALSE,,,,來！退火一下！,Lâi! Thè-hóe chi̍t-ē!
+,Me 我,Full syrup please.,全糖！,choân-thn̂g!,R202_L4_ShavedIceVendor_n_l4_v3_full_sugar.wav,FALSE,FALSE,,,,全糖！,Choân-thn̂g!
+,Me 我,Half syrup please.,半糖！,pòaⁿ-thn̂g!,R203_L4_ShavedIceVendor_n_l4_v3_half_sugar.wav,FALSE,FALSE,,,,半糖！,Pòaⁿ-thn̂g!
+,Me 我,Mung bean please.,加綠豆！,ka le̍k-tāu!,R204_L4_ShavedIceVendor_n_l4_v3_mung_bean.wav,FALSE,FALSE,,,,摻綠豆仔！,Chham le̍k-tāu-á!
+,Me 我,No syrup please.,不要糖水！,Mài kā góa phòng-siau!,R205_L4_ShavedIceVendor_n_l4_v3_no_sugar.wav,FALSE,FALSE,,,,蜜毋免！,"Bi̍t, m̄-bián!"
+,Me 我,Red bean please.,加紅豆！,ka âng-tāu!,R206_L4_ShavedIceVendor_n_l4_v3_red_bean.wav,FALSE,FALSE,,,,加紅豆！,Ke âng-tāu!
+,Me 我,Taro balls please.,加芋圓！,ka ō͘-lián!,R207_L4_ShavedIceVendor_n_l4_v3_taro_ball.wav,FALSE,FALSE,,,,加芋圓！,Ke ō͘-îⁿ!
+Voucher Adventure · Guide,Guide 嚮導,"Want to try the Voucher Adventure? Listen to five vendors, understand each offer, and work out the price. Then use your $40 voucher to shop.",欲試看覓代用券挑戰無？聽五個頭家介紹特價，了解優惠的意思，閣算出價數。了後用四十箍的代用券買物件。,"Beh chhì-khòaⁿ-māi tāi-iōng-kǹg thiáu-chiàn bô? Thiaⁿ gō͘ ê thâu-ke kài-siāu te̍k-kè, liáu-kái iu-hūi ê ì-sù, koh sǹg-chhut kè-siàu. Liáu-āu ēng sì-cha̍p kho͘ ê tāi-iōng-kǹg bé mi̍h-kiāⁿ.",01_n_va_guide_intro.wav,FALSE,FALSE,,,,,
+Voucher Adventure · Pepper Bun Vendor,Vendor 攤販 · price A 價格 A,Fresh pepper buns are $8 each.,新鮮的胡椒餅，一個八箍。,"Sin-chhiⁿ ê hô͘-chio-piáⁿ, chi̍t ê peh kho͘.",04_n_va_v1_greet.wav,FALSE,FALSE,,,,,
+,Vendor 攤販 · price B 價格 B,Fresh pepper buns are $10 each.,新鮮的胡椒餅，一個十箍。,"Sin-chhiⁿ ê hô͘-chio-piáⁿ, chi̍t ê cha̍p kho͘.",05_n_va_v1_greet_B.wav,FALSE,FALSE,,,,,
+,Vendor 攤販 · price C 價格 C,Fresh pepper buns are $12 each.,新鮮的胡椒餅，一個十二箍。,"Sin-chhiⁿ ê hô͘-chio-piáⁿ, chi̍t ê cha̍p-jī kho͘.",06_n_va_v1_greet_C.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Do you have a special offer today?,今仔日有特價無？,,,FALSE,FALSE,,,,,
+,Vendor 攤販,Yeah—the second one is half price.,有，第二個半價。,"Ū, tē-jī ê pòaⁿ-kè.",08_n_va_v1_offer.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Thanks. I'll work out the price.,多謝，我來算看覓。,,,FALSE,FALSE,,,,,
+Voucher Adventure · Chicken Wing Rice Roll Vendor,Vendor 攤販 · price A 價格 A,Chicken wing rice rolls are normally $10 each.,雞翅包飯原價一個十箍。,Ke-si̍t pau-pn̄g goân-kè chi̍t ê cha̍p kho͘.,10_n_va_v2_greet.wav,FALSE,FALSE,,,,,
+,Vendor 攤販 · price B 價格 B,Chicken wing rice rolls are normally $20 each.,雞翅包飯原價一個二十箍。,Ke-si̍t pau-pn̄g goân-kè chi̍t ê jī-cha̍p kho͘.,11_n_va_v2_greet_B.wav,FALSE,FALSE,,,,,
+,Vendor 攤販 · price C 價格 C,Chicken wing rice rolls are normally $30 each.,雞翅包飯原價一個三十箍。,Ke-si̍t pau-pn̄g goân-kè chi̍t ê saⁿ-cha̍p kho͘.,12_n_va_v2_greet_C.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Do you have a special offer today?,今仔日有特價無？,,,FALSE,FALSE,,,,,
+,Vendor 攤販,They're 20% off today.,今仔日減兩成。,Kin-á-ji̍t kiám nn̄g-siâⁿ.,14_n_va_v2_offer.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Thanks. I'll work out the price.,多謝，我來算看覓。,,,FALSE,FALSE,,,,,
+Voucher Adventure · Hsinchu Pork Ball Vendor,Vendor 攤販 · price A 價格 A,Hsinchu pork balls are normally $10 each.,新竹貢丸原價一個十箍。,Sin-tek kòng-oân goân-kè chi̍t ê cha̍p kho͘.,16_n_va_v3_greet.wav,FALSE,FALSE,,,,,
+,Vendor 攤販 · price B 價格 B,Hsinchu pork balls are normally $20 each.,新竹貢丸原價一個二十箍。,Sin-tek kòng-oân goân-kè chi̍t ê jī-cha̍p kho͘.,17_n_va_v3_greet_B.wav,FALSE,FALSE,,,,,
+,Vendor 攤販 · price C 價格 C,Hsinchu pork balls are normally $30 each.,新竹貢丸原價一個三十箍。,Sin-tek kòng-oân goân-kè chi̍t ê saⁿ-cha̍p kho͘.,18_n_va_v3_greet_C.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Do you have a special offer today?,今仔日有特價無？,,,FALSE,FALSE,,,,,
+,Vendor 攤販,They're 30% off today.,今仔日減三成。,Kin-á-ji̍t kiám saⁿ-siâⁿ.,20_n_va_v3_offer.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Thanks. I'll work out the price.,多謝，我來算看覓。,,,FALSE,FALSE,,,,,
+Voucher Adventure · Tube Rice Pudding Vendor,Vendor 攤販 · price A 價格 A,Tube rice puddings are $6 each.,筒仔米糕一個六箍。,Tâng-á-bí-ko chi̍t ê la̍k kho͘.,22_n_va_v4_greet.wav,FALSE,FALSE,,,,,
+,Vendor 攤販 · price B 價格 B,Tube rice puddings are $8 each.,筒仔米糕一個八箍。,Tâng-á-bí-ko chi̍t ê peh kho͘.,23_n_va_v4_greet_B.wav,FALSE,FALSE,,,,,
+,Vendor 攤販 · price C 價格 C,Tube rice puddings are $10 each.,筒仔米糕一個十箍。,Tâng-á-bí-ko chi̍t ê cha̍p kho͘.,24_n_va_v4_greet_C.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,"If I buy two, is there a special offer?",若買兩個，有特價無？,,,FALSE,FALSE,,,,,
+,Vendor 攤販,"Yeah—buy one, get one free.",有，買一個送一個。,"Ū, bé chi̍t ê sàng chi̍t ê.",26_n_va_v4_offer.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Thanks. I'll work out the total price.,多謝，我來算總價。,,,FALSE,FALSE,,,,,
+Voucher Adventure · Steamed Taro Cake Vendor,Vendor 攤販 · price A 價格 A,Steamed taro cakes are $5 each.,芋粿巧一個五箍。,Ō͘-kóe-khiáu chi̍t ê gō͘ kho͘.,28_n_va_v5_greet.wav,FALSE,FALSE,,,,,
+,Vendor 攤販 · price B 價格 B,Steamed taro cakes are $7 each.,芋粿巧一個七箍。,Ō͘-kóe-khiáu chi̍t ê chhit kho͘.,29_n_va_v5_greet_B.wav,FALSE,FALSE,,,,,
+,Vendor 攤販 · price C 價格 C,Steamed taro cakes are $9 each.,芋粿巧一個九箍。,Ō͘-kóe-khiáu chi̍t ê káu kho͘.,30_n_va_v5_greet_C.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Do you have a special offer today?,今仔日有特價無？,,,FALSE,FALSE,,,,,
+,Vendor 攤販,Today they're $2 off each.,今仔日一個減兩箍。,Kin-á-ji̍t chi̍t ê kiám nn̄g kho͘.,32_n_va_v5_offer.wav,FALSE,FALSE,,,,,
+,Me 我 · option 選項,Thanks. I'll work out the price.,多謝，我來算看覓。,,,FALSE,FALSE,,,,,
